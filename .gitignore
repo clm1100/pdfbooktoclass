@@ -1,0 +1,39 @@
+# === Python ===
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.egg-info/
+dist/
+build/
+*.egg
+
+# === IDE / Editor ===
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+
+# === Project-specific ===
+
+# 工具/agent目录
+.minimax/
+
+# PDF源文件（大文件，不在版本控制中）
+*.pdf
+
+# OCR原始提取文本（可由脚本重新生成）
+extracted_text/
+
+# 章节标题页截图（临时文件，可重新生成）
+chapter_screenshots/
+
+# 临时图片文件
+toc_page.png
+toc_enhanced.png
+
+# Python脚本工具（已执行过的临时脚本可保留目录本身，但缓存忽略）
+# 但注意：核心脚本和配置要保留

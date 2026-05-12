@@ -1,0 +1,37 @@
+{
+  "chapter02": {
+    "title": "Chapter 2: The Sad Guys",
+    "pages": "29-51",
+    "vocabulary": [
+      {"word": "difference", "meaning": "区别，不同", "example": "There's a difference!"},
+      {"word": "bad", "meaning": "坏的，邪恶的", "example": "I'm a bad cat."},
+      {"word": "neighborhood", "meaning": "街区，社区", "example": "We're bustin' up crime in your neighborhood!"},
+      {"word": "freedom", "meaning": "自由", "example": "We fight for freedom."},
+      {"word": "duty", "meaning": "责任，义务", "example": "That's our duty."},
+      {"word": "adjustment", "meaning": "调整", "example": "I made some adjustments to my kitty scooter."},
+      {"word": "relief", "meaning": "欣慰，解脱", "example": "Oh good! That's a relief!"},
+      {"word": "visit", "meaning": "拜访，探望", "example": "You've got visitors."},
+      {"word": "pointless", "meaning": "无意义的", "example": "It's pointless to try to change."},
+      {"word": "understand", "meaning": "理解，明白", "example": "You don't understand."},
+      {"word": "kid", "meaning": "小孩，小家伙", "example": "Look, kid, I just can't do it."},
+      {"word": "try", "meaning": "尝试，努力", "example": "I tried. I really tried."}
+    ],
+    "phrases": [
+      {"phrase": "shake your booty", "meaning": "扭动屁股（跳舞俚语）", "example": "Everybody shake your booty!"},
+      {"phrase": "come up with", "meaning": "想出，提出", "example": "What have you been working on?"},
+      {"phrase": "give up", "meaning": "放弃", "example": "Papa, you can't give up so easy!"},
+      {"phrase": "try to change", "meaning": "努力改变", "example": "It's pointless to try to change."},
+      {"phrase": "new message", "meaning": "新消息", "example": "You have one new message."}
+    ],
+    "sentences": [
+      {"english": "I said I was trying to be good, not nice!", "chinese": "我说了我是在努力变好，不是变友善！"},
+      {"english": "We fight for freedom — that's our duty.", "chinese": "我们为自由而战——这是我们的责任。"},
+      {"english": "I made some adjustments to my kitty scooter.", "chinese": "我对我的猫咪踏板车做了一些调整。"},
+      {"english": "Oh good! That's a relief!", "chinese": "哦太好了！那我就放心了！"},
+      {"english": "Papa, you can't give up so easy!", "chinese": "爸爸，你不能这么轻易就放弃！"},
+      {"english": "But I'm bad. I'm a bad cat.", "chinese": "但我很坏。我是一只坏猫。"},
+      {"english": "It's pointless to try to change.", "chinese": "努力改变是毫无意义的。"},
+      {"english": "Look, kid, I just can't do it.", "chinese": "听着，孩子，我做不到。"}
+    ]
+  }
+}

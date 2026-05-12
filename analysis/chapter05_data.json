@@ -1,0 +1,33 @@
+{
+  "chapter05": {
+    "title": "Chapter 5: Dog Jail Blues",
+    "pages": "83-92",
+    "vocabulary": [
+      {"word": "evidence", "meaning": "证据", "example": "We have evidence that proves Dog Man is innocent!"},
+      {"word": "prove", "meaning": "证明", "example": "Evidence that proves Dog Man is innocent."},
+      {"word": "judge", "meaning": "法官", "example": "I'm a judge!"},
+      {"word": "inmate", "meaning": "囚犯，同狱者", "example": "Meet your fellow inmates."},
+      {"word": "collar", "meaning": "项圈", "example": "You won't need this collar in here."},
+      {"word": "rescue", "meaning": "营救，救援", "example": "You guys rescue the crook!"},
+      {"word": "cell", "meaning": "牢房，单元格", "example": "Here's your cell number."},
+      {"word": "tough", "meaning": "艰难的， tough", "example": "We've got a tough night ahead of us."},
+      {"word": "split", "meaning": "分开， split", "example": "Let's split into teams!"}
+    ],
+    "phrases": [
+      {"phrase": "welcome to", "meaning": "欢迎来到", "example": "Welcome to your new home, Dog Man!"},
+      {"phrase": "fit in", "meaning": "融入，合群", "example": "You don't fit in very well."},
+      {"phrase": "ahead of us", "meaning": "在我们面前", "example": "We've got a tough night ahead of us."},
+      {"phrase": "split into teams", "meaning": "分成小组", "example": "Let's split into teams!"},
+      {"phrase": "fellow inmate", "meaning": "狱友", "example": "Meet your fellow inmates."}
+    ],
+    "sentences": [
+      {"english": "We have evidence that proves Dog Man is innocent!", "chinese": "我们有证据证明Dog Man是无辜的！"},
+      {"english": "Welcome to your new home, Dog Man!", "chinese": "欢迎来到你的新家，Dog Man！"},
+      {"english": "Nobody ever leaves this place!", "chinese": "从来没有人能离开这个地方！"},
+      {"english": "It looks like you don't fit in very well.", "chinese": "看起来你不太合群。"},
+      {"english": "We've got a tough night ahead of us.", "chinese": "我们今晚可不好过。"},
+      {"english": "Let's split into teams!", "chinese": "我们分成小组吧！"},
+      {"english": "You guys rescue the crook!", "chinese": "你们去救那个坏蛋！"}
+    ]
+  }
+}

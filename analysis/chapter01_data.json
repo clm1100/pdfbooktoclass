@@ -1,0 +1,40 @@
+{
+  "chapter01": {
+    "title": "Chapter 1: Two Messages",
+    "pages": "13-28",
+    "vocabulary": [
+      {"word": "delivery", "meaning": "递送，交付", "example": "Special delivery for Chief!"},
+      {"word": "chief", "meaning": "首领，局长", "example": "Special delivery for Chief!"},
+      {"word": "special", "meaning": "特别的，特殊的", "example": "I got a very special letter."},
+      {"word": "destroy", "meaning": "破坏，摧毁", "example": "Dog Man destroyed the letter!"},
+      {"word": "envelope", "meaning": "信封", "example": "They must have been in the bottom of the envelope."},
+      {"word": "track", "meaning": "追踪，记录", "example": "I made this chart to track my good behavior."},
+      {"word": "proud", "meaning": "自豪的，骄傲的", "example": "Aw, I'm so proud of you!"},
+      {"word": "personal", "meaning": "个人的，私人的", "example": "Personal space! Back off!"},
+      {"word": "weird", "meaning": "奇怪的", "example": "Hear about the weird dream I had last night?"},
+      {"word": "villain", "meaning": "反派，恶棍", "example": "Three new evil villains came to town."},
+      {"word": "remarkable", "meaning": "非凡的，卓越的", "example": "Their remarkable robot."},
+      {"word": "delicious", "meaning": "美味的", "example": "The marshmallow was so tender and delicious."}
+    ],
+    "phrases": [
+      {"phrase": "special delivery", "meaning": "专递，特别送达", "example": "Special delivery for Chief!"},
+      {"phrase": "get out", "meaning": "出去", "example": "Get out of here, big guy!"},
+      {"phrase": "try to be good", "meaning": "努力变好", "example": "I'm trying to be good, so I made this chart."},
+      {"phrase": "most of the time", "meaning": "大多数时候", "example": "Most of the time, they're a family."},
+      {"phrase": "personal space", "meaning": "个人空间", "example": "Personal space, man! Back off!"},
+      {"phrase": "wake up", "meaning": "醒来", "example": "I woke up and my pillow was gone!"},
+      {"phrase": "hear about", "meaning": "听说", "example": "Did you hear about the weird dream I had?"},
+      {"phrase": "back off", "meaning": "退后，让开", "example": "Personal space! Back off!"}
+    ],
+    "sentences": [
+      {"english": "Special delivery for Chief!", "chinese": "局长的专递！"},
+      {"english": "Recently, three new evil villains came to town.", "chinese": "最近，三个新的邪恶反派来到了镇上。"},
+      {"english": "They call themselves 'The Fleas'.", "chinese": "他们自称'跳蚤们'。"},
+      {"english": "I got a very special letter and Dog Man destroyed it!", "chinese": "我收到一封非常特别的信，但Dog Man把它毁了！"},
+      {"english": "Well, I'm trying to be good, so I made this chart to track.", "chinese": "嗯，我在努力变好，所以我做了这个图表来记录。"},
+      {"english": "How long have you been good?", "chinese": "你变好多长时间了？"},
+      {"english": "Sixteen minutes! Aw, I'm so proud of you!", "chinese": "十六分钟！哇，我真为你骄傲！"},
+      {"english": "Get out! I thought you were trying to be nice?", "chinese": "出去！我以为你在努力变得友善？"}
+    ]
+  }
+}

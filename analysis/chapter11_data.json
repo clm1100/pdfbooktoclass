@@ -1,0 +1,31 @@
+{
+  "chapter11": {
+    "title": "Chapter 11: March of the Misfits",
+    "pages": "201-209",
+    "vocabulary": [
+      {"word": "together", "meaning": "一起，共同", "example": "Let's all walk there together!"},
+      {"word": "mean", "meaning": "刻薄的， mean", "example": "A buncha folks were mean to him today."},
+      {"word": "misfit", "meaning": "不合群的人", "example": "They called him a misfit!"},
+      {"word": "weirdo", "meaning": "怪人", "example": "I'm a total weirdo!"},
+      {"word": "pretend", "meaning": "假装", "example": "I only pretend to be perfect."},
+      {"word": "perfect", "meaning": "完美的", "example": "I only pretend to be perfect."},
+      {"word": "fool", "meaning": "欺骗，愚弄", "example": "You had us all fooled!"},
+      {"word": "truth", "meaning": "真相", "example": "The truth is, we're ALL misfits!"}
+    ],
+    "phrases": [
+      {"phrase": "feel like", "meaning": "感觉像", "example": "I feel like a misfit, too."},
+      {"phrase": "deep down inside", "meaning": "内心深处", "example": "But deep down inside, I'm a total weirdo!"},
+      {"phrase": "fit in", "meaning": "融入，合群", "example": "That means you fit in perfectly!"},
+      {"phrase": "have sb fooled", "meaning": "骗过了某人", "example": "Wow! You had us all fooled!"}
+    ],
+    "sentences": [
+      {"english": "A buncha folks were mean to him today.", "chinese": "今天很多人对他很刻薄。"},
+      {"english": "They called him a misfit!", "chinese": "他们叫他不合群的怪人！"},
+      {"english": "Don't feel bad, Dog Man. I feel like a misfit, too.", "chinese": "别难过，Dog Man。我也觉得自己不合群。"},
+      {"english": "The truth is, we're ALL misfits!", "chinese": "真相是，我们都是不合群的人！"},
+      {"english": "But deep down inside, I'm a total weirdo!", "chinese": "但在内心深处，我是个彻头彻尾的怪人！"},
+      {"english": "I only pretend to be perfect.", "chinese": "我只是假装完美而已。"},
+      {"english": "Everybody feels like a misfit!", "chinese": "每个人都觉得自己不合群！"}
+    ]
+  }
+}

@@ -1,0 +1,345 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dog Man 6 英文教学课件</title>
+  <link rel="stylesheet" href="style.css">
+  <style>
+    .book-header {
+      text-align: center;
+      padding: 60px 20px 40px;
+      background: linear-gradient(135deg, #ff6b35 0%, #ff8c5a 50%, #ffc857 100%);
+      color: white;
+      border-radius: 0 0 40px 40px;
+      margin: -32px -20px 0;
+    }
+    .book-header h1 {
+      font-family: var(--font-display);
+      font-size: 2.8rem;
+      margin-bottom: 8px;
+      text-shadow: 2px 2px 4px rgba(0,0,0,0.2);
+    }
+    .book-header .book-sub {
+      font-size: 1.2rem;
+      opacity: 0.9;
+      margin-bottom: 6px;
+    }
+    .book-header .book-author {
+      font-size: 0.95rem;
+      opacity: 0.75;
+    }
+    .book-header .book-icon {
+      font-size: 4rem;
+      margin-bottom: 16px;
+      display: block;
+    }
+
+    .toc-grid {
+      display: grid;
+      gap: 12px;
+      margin-top: 32px;
+    }
+
+    .toc-item {
+      display: flex;
+      align-items: center;
+      background: var(--card-bg);
+      border-radius: var(--radius);
+      padding: 16px 24px;
+      box-shadow: var(--shadow);
+      text-decoration: none;
+      color: var(--text);
+      transition: transform 0.2s, box-shadow 0.2s;
+      border-left: 5px solid var(--primary);
+    }
+
+    .toc-item:hover {
+      transform: translateX(6px);
+      box-shadow: 0 6px 24px rgba(0,0,0,0.12);
+    }
+
+    .toc-item .ch-number {
+      font-family: var(--font-display);
+      font-size: 1.3rem;
+      font-weight: 700;
+      color: var(--primary);
+      min-width: 80px;
+    }
+
+    .toc-item .ch-info {
+      flex: 1;
+    }
+
+    .toc-item .ch-info .ch-title {
+      font-size: 1.05rem;
+      font-weight: 600;
+    }
+
+    .toc-item .ch-info .ch-pages {
+      font-size: 0.85rem;
+      color: var(--text-light);
+    }
+
+    .toc-item .ch-arrow {
+      font-size: 1.3rem;
+      color: var(--primary);
+      opacity: 0.5;
+    }
+
+    .toc-item.completed { border-left-color: var(--success); }
+    .toc-item.completed .ch-number { color: var(--success); }
+    .toc-item.completed .ch-arrow { color: var(--success); }
+
+    .toc-item.locked { border-left-color: #ddd; opacity: 0.5; cursor: default; }
+    .toc-item.locked .ch-number { color: #bbb; }
+
+    .toc-item .status-badge {
+      font-size: 0.75rem;
+      padding: 2px 10px;
+      border-radius: 10px;
+      margin-left: 8px;
+    }
+
+    .status-badge.done {
+      background: #e8f5e9;
+      color: var(--success);
+    }
+
+    .status-badge.pending {
+      background: #fff3e0;
+      color: #e65100;
+    }
+
+    .info-cards {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+      gap: 16px;
+      margin: 40px 0;
+    }
+
+    .info-card {
+      background: var(--card-bg);
+      border-radius: var(--radius);
+      padding: 20px;
+      text-align: center;
+      box-shadow: var(--shadow);
+    }
+
+    .info-card .num {
+      font-size: 2rem;
+      font-weight: 700;
+      color: var(--primary);
+    }
+
+    .info-card .label {
+      color: var(--text-light);
+      font-size: 0.9rem;
+    }
+
+    @media (max-width: 640px) {
+      .book-header h1 { font-size: 2rem; }
+      .book-header { padding: 40px 16px 30px; margin: -20px -12px 0; }
+      .toc-item { padding: 12px 16px; }
+      .toc-item .ch-number { min-width: 60px; font-size: 1.1rem; }
+    }
+  </style>
+</head>
+<body>
+
+<div class="book-header">
+  <span class="book-icon">🐶</span>
+  <h1>Dog Man: Brawl of the Wild</h1>
+  <p class="book-sub">英文教学课件</p>
+  <p class="book-author">by Dav Pilkey · Dog Man #6</p>
+</div>
+
+<div class="container">
+
+  <div class="info-cards">
+    <div class="info-card">
+      <div class="num">225</div>
+      <div class="label">总页数</div>
+    </div>
+    <div class="info-card">
+      <div class="num">11</div>
+      <div class="label">正文章节</div>
+    </div>
+    <div class="info-card">
+      <div class="num">13</div>
+      <div class="label">✅ 全部完成</div>
+    </div>
+  </div>
+
+  <div class="section-title">
+    <span class="icon">📑</span>
+    <h2>课件目录</h2>
+  </div>
+
+  <div class="toc-grid">
+
+    <!-- Fore-Foreword -->
+    <a href="foreword/index.html" class="toc-item completed">
+      <div class="ch-number">🎬 前奏</div>
+      <div class="ch-info">
+        <div class="ch-title">Fore-Foreword: Dog Man: Behind the Profundity</div>
+        <div class="ch-pages">第5页 · 前言的前言</div>
+      </div>
+      <span class="status-badge done">✅</span>
+      <span class="ch-arrow">→</span>
+    </a>
+
+    <!-- Foreword -->
+    <a href="foreword/index.html" class="toc-item completed">
+      <div class="ch-number">📖 前言</div>
+      <div class="ch-info">
+        <div class="ch-title">Foreword: George and Harold's Recap of Our Story Thus Far</div>
+        <div class="ch-pages">第8-12页 · George和Harold的故事回顾</div>
+      </div>
+      <span class="status-badge done">✅</span>
+      <span class="ch-arrow">→</span>
+    </a>
+
+    <!-- Chapter 1 -->
+    <a href="chapter01/index.html" class="toc-item completed">
+      <div class="ch-number">① 第1章</div>
+      <div class="ch-info">
+        <div class="ch-title">Two Messages</div>
+        <div class="ch-pages">第13-28页 · 两条消息</div>
+      </div>
+      <span class="status-badge done">✅</span>
+      <span class="ch-arrow">→</span>
+    </a>
+
+    <!-- Chapter 2 -->
+    <a href="chapter02/index.html" class="toc-item completed">
+      <div class="ch-number">② 第2章</div>
+      <div class="ch-info">
+        <div class="ch-title">The Sad Guys</div>
+        <div class="ch-pages">第29-51页 · Petey努力变好，跳蚤帮出动</div>
+      </div>
+      <span class="status-badge done">✅</span>
+      <span class="ch-arrow">→</span>
+    </a>
+
+    <!-- Chapter 3 -->
+    <a href="chapter03/index.html" class="toc-item completed">
+      <div class="ch-number">③ 第3章</div>
+      <div class="ch-info">
+        <div class="ch-title">Things Get Worse!</div>
+        <div class="ch-pages">第52-66页 · Dog Man被冤枉逮捕</div>
+      </div>
+      <span class="status-badge done">✅</span>
+      <span class="ch-arrow">→</span>
+    </a>
+
+    <!-- Chapter 4 -->
+    <a href="chapter04/index.html" class="toc-item completed">
+      <div class="ch-number">④ 第4章</div>
+      <div class="ch-info">
+        <div class="ch-title">A Buncha Stuff That Happened Next</div>
+        <div class="ch-pages">第67-82页 · 审判与调查</div>
+      </div>
+      <span class="status-badge done">✅</span>
+      <span class="ch-arrow">→</span>
+    </a>
+
+    <!-- Chapter 5 -->
+    <a href="chapter05/index.html" class="toc-item completed">
+      <div class="ch-number">⑤ 第5章</div>
+      <div class="ch-info">
+        <div class="ch-title">Dog Jail Blues</div>
+        <div class="ch-pages">第83-92页 · 狗监狱生活</div>
+      </div>
+      <span class="status-badge done">✅</span>
+      <span class="ch-arrow">→</span>
+    </a>
+
+    <!-- Chapter 6 -->
+    <a href="chapter06/index.html" class="toc-item completed">
+      <div class="ch-number">⑥ 第6章</div>
+      <div class="ch-info">
+        <div class="ch-title">Even More Stuff Happens!</div>
+        <div class="ch-pages">第93-112页 · 雪橇苦役与营救计划</div>
+      </div>
+      <span class="status-badge done">✅</span>
+      <span class="ch-arrow">→</span>
+    </a>
+
+    <!-- Chapter 7 -->
+    <a href="chapter07/index.html" class="toc-item completed">
+      <div class="ch-number">⑦ 第7章</div>
+      <div class="ch-info">
+        <div class="ch-title">Girl Power!</div>
+        <div class="ch-pages">第113-121页 · 女生侦探组出动</div>
+      </div>
+      <span class="status-badge done">✅</span>
+      <span class="ch-arrow">→</span>
+    </a>
+
+    <!-- Chapter 8 -->
+    <a href="chapter08/index.html" class="toc-item completed">
+      <div class="ch-number">⑧ 第8章</div>
+      <div class="ch-info">
+        <div class="ch-title">Help Is on the Way</div>
+        <div class="ch-pages">第122-146页 · 救援在路上</div>
+      </div>
+      <span class="status-badge done">✅</span>
+      <span class="ch-arrow">→</span>
+    </a>
+
+    <!-- Chapter 9 -->
+    <a href="chapter09/index.html" class="toc-item completed">
+      <div class="ch-number">⑨ 第9章</div>
+      <div class="ch-info">
+        <div class="ch-title">Dog Man: The Major Motion Picture</div>
+        <div class="ch-pages">第147-170页 · Dog Man电影上映</div>
+      </div>
+      <span class="status-badge done">✅</span>
+      <span class="ch-arrow">→</span>
+    </a>
+
+    <!-- Chapter 10 -->
+    <a href="chapter10/index.html" class="toc-item completed">
+      <div class="ch-number">⑩ 第10章</div>
+      <div class="ch-info">
+        <div class="ch-title">The Great Cat's Bee</div>
+        <div class="ch-pages">第171-200页 · 黏土怪物与大火</div>
+      </div>
+      <span class="status-badge done">✅</span>
+      <span class="ch-arrow">→</span>
+    </a>
+
+    <!-- Chapter 11 -->
+    <a href="chapter11/index.html" class="toc-item completed">
+      <div class="ch-number">⑪ 第11章</div>
+      <div class="ch-info">
+        <div class="ch-title">March of the Misfits</div>
+        <div class="ch-pages">第201-209页 · 我们都是不合群的人</div>
+      </div>
+      <span class="status-badge done">✅</span>
+      <span class="ch-arrow">→</span>
+    </a>
+
+    <!-- Appendix -->
+    <a href="appendix/index.html" class="toc-item completed">
+      <div class="ch-number">📎 附录</div>
+      <div class="ch-info">
+        <div class="ch-title">Sarah Hatoff News Blog + How to Draw</div>
+        <div class="ch-pages">第210-225页 · 新闻+绘画教程</div>
+      </div>
+      <span class="status-badge done">✅</span>
+      <span class="ch-arrow">→</span>
+    </a>
+
+  </div>
+
+</div>
+
+<div class="footer">
+  <p>📚 Dog Man: Brawl of the Wild · 英文教学课件</p>
+  <p style="margin-top:4px;font-size:0.8rem;opacity:0.7;">使用 Tesseract OCR + PyMuPDF 提取 · 适用于小学生/初学者</p>
+</div>
+
+</body>
+</html>
