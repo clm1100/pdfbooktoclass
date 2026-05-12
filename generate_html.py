@@ -56,14 +56,14 @@ CHAPTERS = [
 
 def make_vocab(v):
     return f'''    <div class="vocab-card">
-      <div class="word">{v['word']}</div>
+      <div class="word">{v['word'].lower()}</div>
       <div class="meaning">{v['meaning']}</div>
       <div class="example">{v['example']}</div>
     </div>'''
 
 def make_phrase(p):
     return f'''    <div class="phrase-item">
-      <div class="phrase">{p['phrase']}</div>
+      <div class="phrase">{p['phrase'].lower()}</div>
       <div class="meaning">{p['meaning']}</div>
       <div class="example">{p['example']}</div>
     </div>'''
