@@ -97,7 +97,24 @@
       box-shadow: 3px 3px 0 rgba(0,0,0,0.6);
       font-size: 0.85rem;
     }
+    .home-audio-btn {
+      cursor: pointer; display: inline-block;
+      font-size: 1.2rem; margin-left: 6px;
+      transition: transform 0.2s; user-select: none;
+    }
+    .home-audio-btn:hover { transform: scale(1.3); }
+    .home-audio-title { font-size: 1.8rem; vertical-align: middle; }
   </style>
+  <script>
+    function speak(el) {
+      if (window._utterance) { window.speechSynthesis.cancel(); }
+      let text = el.getAttribute('data-text') || el.textContent;
+      window._utterance = new SpeechSynthesisUtterance(text);
+      window._utterance.lang = 'en-US';
+      window._utterance.rate = 0.85;
+      window.speechSynthesis.speak(window._utterance);
+    }
+  </script>
 </head>
 <body>
 
@@ -111,14 +128,17 @@
 <div class="container">
   <div class="book-header">
     <span class="book-icon">🐕</span>
-    <h1>Dog Man 6</h1>
+    <h1>
+      <span class="home-audio-btn home-audio-title" data-text="Dog Man 6 Brawl of the Wild" onclick="speak(this)">🔊</span>
+      Dog Man 6
+    </h1>
     <div class="book-sub">Brawl of the Wild</div>
     <div class="book-author">by Dav Pilkey</div>
   </div>
 
   <div class="toc-grid">
     <a href="foreword/index.html" class="toc-item completed">
-      <div class="ch-number">📖 前言</div>
+      <div class="ch-number">📖 前言 <span class="home-audio-btn" data-text="Foreword: George and Harold's Recap" onclick="event.stopPropagation();speak(this)">🔊</span></div>
       <div class="ch-info">
         <div class="ch-title">Foreword: George and Harold's Recap</div>
         <div class="ch-pages">第5-12页</div>
@@ -126,7 +146,7 @@
       <div class="ch-arrow">→</div>
     </a>
     <a href="chapter01/index.html" class="toc-item completed">
-      <div class="ch-number">📖 第1章</div>
+      <div class="ch-number">📖 第1章 <span class="home-audio-btn" data-text="Chapter 1: Two Messages" onclick="event.stopPropagation();speak(this)">🔊</span></div>
       <div class="ch-info">
         <div class="ch-title">Two Messages</div>
         <div class="ch-pages">第13-28页</div>
@@ -134,7 +154,7 @@
       <div class="ch-arrow">→</div>
     </a>
     <a href="chapter02/index.html" class="toc-item completed">
-      <div class="ch-number">📖 第2章</div>
+      <div class="ch-number">📖 第2章 <span class="home-audio-btn" data-text="Chapter 2: The Sad Guys" onclick="event.stopPropagation();speak(this)">🔊</span></div>
       <div class="ch-info">
         <div class="ch-title">The Sad Guys</div>
         <div class="ch-pages">第29-51页</div>
@@ -142,7 +162,7 @@
       <div class="ch-arrow">→</div>
     </a>
     <a href="chapter03/index.html" class="toc-item completed">
-      <div class="ch-number">📖 第3章</div>
+      <div class="ch-number">📖 第3章 <span class="home-audio-btn" data-text="Chapter 3: Things Get Worse" onclick="event.stopPropagation();speak(this)">🔊</span></div>
       <div class="ch-info">
         <div class="ch-title">Things Get Worse!</div>
         <div class="ch-pages">第52-66页</div>
@@ -150,7 +170,7 @@
       <div class="ch-arrow">→</div>
     </a>
     <a href="chapter04/index.html" class="toc-item completed">
-      <div class="ch-number">📖 第4章</div>
+      <div class="ch-number">📖 第4章 <span class="home-audio-btn" data-text="Chapter 4: A Buncha Stuff That Happened Next" onclick="event.stopPropagation();speak(this)">🔊</span></div>
       <div class="ch-info">
         <div class="ch-title">A Buncha Stuff That Happened Next</div>
         <div class="ch-pages">第67-82页</div>
@@ -158,7 +178,7 @@
       <div class="ch-arrow">→</div>
     </a>
     <a href="chapter05/index.html" class="toc-item completed">
-      <div class="ch-number">📖 第5章</div>
+      <div class="ch-number">📖 第5章 <span class="home-audio-btn" data-text="Chapter 5: Dog Jail Blues" onclick="event.stopPropagation();speak(this)">🔊</span></div>
       <div class="ch-info">
         <div class="ch-title">Dog Jail Blues</div>
         <div class="ch-pages">第83-92页</div>
@@ -166,7 +186,7 @@
       <div class="ch-arrow">→</div>
     </a>
     <a href="chapter06/index.html" class="toc-item completed">
-      <div class="ch-number">📖 第6章</div>
+      <div class="ch-number">📖 第6章 <span class="home-audio-btn" data-text="Chapter 6: Even More Stuff Happens" onclick="event.stopPropagation();speak(this)">🔊</span></div>
       <div class="ch-info">
         <div class="ch-title">Even More Stuff Happens!</div>
         <div class="ch-pages">第93-112页</div>
@@ -174,7 +194,7 @@
       <div class="ch-arrow">→</div>
     </a>
     <a href="chapter07/index.html" class="toc-item completed">
-      <div class="ch-number">📖 第7章</div>
+      <div class="ch-number">📖 第7章 <span class="home-audio-btn" data-text="Chapter 7: Girl Power" onclick="event.stopPropagation();speak(this)">🔊</span></div>
       <div class="ch-info">
         <div class="ch-title">Girl Power!</div>
         <div class="ch-pages">第113-121页</div>
@@ -182,7 +202,7 @@
       <div class="ch-arrow">→</div>
     </a>
     <a href="chapter08/index.html" class="toc-item completed">
-      <div class="ch-number">📖 第8章</div>
+      <div class="ch-number">📖 第8章 <span class="home-audio-btn" data-text="Chapter 8: Help Is on the Way" onclick="event.stopPropagation();speak(this)">🔊</span></div>
       <div class="ch-info">
         <div class="ch-title">Help Is on the Way</div>
         <div class="ch-pages">第122-146页</div>
@@ -190,7 +210,7 @@
       <div class="ch-arrow">→</div>
     </a>
     <a href="chapter09/index.html" class="toc-item completed">
-      <div class="ch-number">📖 第9章</div>
+      <div class="ch-number">📖 第9章 <span class="home-audio-btn" data-text="Chapter 9: Dog Man: The Major Motion Picture" onclick="event.stopPropagation();speak(this)">🔊</span></div>
       <div class="ch-info">
         <div class="ch-title">Dog Man: The Major Motion Picture</div>
         <div class="ch-pages">第147-170页</div>
@@ -198,7 +218,7 @@
       <div class="ch-arrow">→</div>
     </a>
     <a href="chapter10/index.html" class="toc-item completed">
-      <div class="ch-number">📖 第10章</div>
+      <div class="ch-number">📖 第10章 <span class="home-audio-btn" data-text="Chapter 10: The Great Cat's Bee" onclick="event.stopPropagation();speak(this)">🔊</span></div>
       <div class="ch-info">
         <div class="ch-title">The Great Cat's Bee</div>
         <div class="ch-pages">第171-200页</div>
@@ -206,7 +226,7 @@
       <div class="ch-arrow">→</div>
     </a>
     <a href="chapter11/index.html" class="toc-item completed">
-      <div class="ch-number">📖 第11章</div>
+      <div class="ch-number">📖 第11章 <span class="home-audio-btn" data-text="Chapter 11: March of the Misfits" onclick="event.stopPropagation();speak(this)">🔊</span></div>
       <div class="ch-info">
         <div class="ch-title">March of the Misfits</div>
         <div class="ch-pages">第201-209页</div>
@@ -214,7 +234,7 @@
       <div class="ch-arrow">→</div>
     </a>
     <a href="appendix/index.html" class="toc-item completed">
-      <div class="ch-number">📎 附录</div>
+      <div class="ch-number">📎 附录 <span class="home-audio-btn" data-text="Appendix: Sarah Hatoff News Blog and How to Draw" onclick="event.stopPropagation();speak(this)">🔊</span></div>
       <div class="ch-info">
         <div class="ch-title">Sarah Hatoff News Blog + How to Draw</div>
         <div class="ch-pages">第210-225页</div>
