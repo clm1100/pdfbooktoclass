@@ -171,9 +171,10 @@ body {
 }
 
 .vocab-card .word {
-  font-family: 'Bangers', cursive;
-  font-size: 1.4rem;
-  letter-spacing: 0.03em;
+  font-family: 'Fredoka', sans-serif;
+  font-size: 1.25rem;
+  font-weight: 700;
+  letter-spacing: 0.02em;
   color: var(--red);
   margin-bottom: 4px;
 }
@@ -218,9 +219,10 @@ body {
 }
 
 .phrase-item .phrase {
-  font-family: 'Bangers', cursive;
-  font-size: 1.2rem;
-  letter-spacing: 0.03em;
+  font-family: 'Fredoka', sans-serif;
+  font-size: 1.1rem;
+  font-weight: 700;
+  letter-spacing: 0.02em;
   color: var(--green);
   margin-bottom: 4px;
 }
