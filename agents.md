@@ -128,3 +128,20 @@ courseware/
 - **Git仓库**: 已初始化, 已提交42个文件
 - **.gitignore**: 忽略 *.pdf, extracted_text/, chapter_screenshots/, __pycache__/, .minimax/
 - **旧文件保留**: `teaching_guide.html`, `analysis_data.json`, `analyze.py`, `doc.md` 为之前版本遗留, 暂未删除
+
+---
+
+## Skill 集成
+
+已创建 `pdf-english-courseware` skill，用于从PDF漫画书通过OCR制作英文教学课件。
+
+### 位置
+- **VS Code Copilot agent**: `.agents/skills/pdf-english-courseware/SKILL.md`
+- **Claude Code / OpenCode / Hermes**: `.claude/skills/pdf-english-courseware/SKILL.md`
+
+### 触发关键词
+> OCR提取、英文教学、课件制作、漫画书文字提取、词汇表生成
+
+### 调用方式
+支持该格式的agent在遇到上述关键词时会自动加载 skill 指令。
+也可手动引用: 读取 `.claude/skills/pdf-english-courseware/SKILL.md` 获取完整流程。
