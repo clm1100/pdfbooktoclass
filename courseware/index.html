@@ -4,32 +4,44 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Dog Man 6 英文教学课件</title>
+  <link href="https://fonts.googleapis.com/css2?family=Bangers&family=Fredoka:wght@400;500;600;700&family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
   <style>
     .book-header {
       text-align: center;
       padding: 60px 20px 40px;
-      background: linear-gradient(135deg, #ff6b35 0%, #ff8c5a 50%, #ffc857 100%);
+      background: linear-gradient(135deg, var(--red) 0%, var(--orange) 50%, var(--purple) 100%);
       color: white;
-      border-radius: 0 0 40px 40px;
+      border-bottom: var(--border-comic);
       margin: -32px -20px 0;
+      position: relative;
+    }
+    .book-header::after {
+      content: '';
+      position: absolute;
+      bottom: 0; left: 0; right: 0; height: 30px;
+      background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1200 30'%3E%3Cpath d='M0,15 C150,25 300,5 450,15 C600,25 750,5 900,15 C1050,25 1200,5 1200,10 L1200,30 L0,30 Z' fill='%23FFF8E1'/%3E%3C/svg%3E") no-repeat bottom/cover;
     }
     .book-header h1 {
-      font-family: var(--font-display);
-      font-size: 2.8rem;
-      margin-bottom: 8px;
-      text-shadow: 2px 2px 4px rgba(0,0,0,0.2);
+      font-family: 'Bangers', cursive;
+      font-size: clamp(2.5rem, 6vw, 4rem);
+      margin-bottom: 4px;
+      text-shadow: 4px 4px 0 rgba(0,0,0,0.3), 6px 6px 0 rgba(0,0,0,0.15);
+      letter-spacing: 0.03em;
     }
     .book-header .book-sub {
+      font-family: 'Fredoka', sans-serif;
       font-size: 1.2rem;
       opacity: 0.9;
     }
     .book-header .book-icon {
       font-size: 4rem;
-      margin-bottom: 16px;
+      margin-bottom: 8px;
       display: block;
+      filter: drop-shadow(3px 3px 0 rgba(0,0,0,0.2));
     }
     .book-header .book-author {
+      font-family: 'Nunito', sans-serif;
       font-size: 0.95rem;
       opacity: 0.75;
       margin-top: 6px;
@@ -42,48 +54,48 @@
     .toc-item {
       display: flex;
       align-items: center;
-      background: var(--card-bg);
-      border-radius: var(--radius);
+      background: #fff;
+      border: var(--border-comic);
+      border-radius: var(--radius-comic);
+      box-shadow: var(--shadow-comic);
       padding: 16px 24px;
-      box-shadow: var(--shadow);
       text-decoration: none;
-      color: var(--text);
-      transition: transform 0.2s, box-shadow 0.2s;
-      border-left: 5px solid var(--primary);
+      color: var(--dark);
+      transition: transform 0.2s;
     }
     .toc-item:hover {
-      transform: translateX(6px);
-      box-shadow: 0 6px 24px rgba(0,0,0,0.12);
+      transform: translateX(8px) rotate(-0.5deg);
+      box-shadow: var(--shadow-pop);
+      background: var(--yellow);
     }
     .toc-item .ch-number {
-      font-family: var(--font-display);
-      font-size: 1.3rem;
-      font-weight: 700;
-      color: var(--primary);
+      font-family: 'Bangers', cursive;
+      font-size: 1.4rem;
+      color: var(--red);
       min-width: 80px;
+      letter-spacing: 0.05em;
     }
     .toc-item .ch-info { flex: 1; }
-    .toc-item .ch-info .ch-title { font-size: 1.05rem; font-weight: 600; }
-    .toc-item .ch-info .ch-pages { font-size: 0.85rem; color: var(--text-light); }
-    .toc-item .ch-arrow { font-size: 1.3rem; color: var(--primary); opacity: 0.5; }
-    .toc-item.completed { border-left-color: var(--success); }
-    .toc-item.completed .ch-number { color: var(--success); }
-    .toc-item.completed .ch-arrow { color: var(--success); }
+    .toc-item .ch-info .ch-title { font-family: 'Fredoka', sans-serif; font-size: 1.1rem; font-weight: 600; }
+    .toc-item .ch-info .ch-pages { font-family: 'Nunito', sans-serif; font-size: 0.85rem; color: #888; }
+    .toc-item .ch-arrow { font-family: 'Bangers', cursive; font-size: 1.5rem; color: var(--red); opacity: 0.5; }
     .toc-stats {
       text-align: center;
-      margin-top: 24px;
-      font-size: 0.9rem;
-      color: var(--text-light);
+      margin-top: 28px;
       display: flex;
       justify-content: center;
-      gap: 24px;
+      gap: 12px;
       flex-wrap: wrap;
     }
     .toc-stats span {
-      background: var(--card-bg);
+      font-family: 'Fredoka', sans-serif;
+      font-weight: 600;
+      background: #fff;
+      border: 2px solid var(--dark);
+      border-radius: 99px;
       padding: 8px 18px;
-      border-radius: 20px;
-      box-shadow: var(--shadow);
+      box-shadow: 3px 3px 0 rgba(0,0,0,0.6);
+      font-size: 0.85rem;
     }
   </style>
 </head>

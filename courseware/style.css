@@ -1,33 +1,40 @@
-/* === Dog Man Courseware - Shared Styles === */
+/* === Dog Man Courseware - Comic Style (inspired by teaching_guide.html) === */
+@import url('https://fonts.googleapis.com/css2?family=Bangers&family=Fredoka:wght@400;500;600;700&family=Nunito:wght@400;600;700;800&display=swap');
+
 :root {
-  --primary: #ff6b35;
-  --primary-light: #ff8c5a;
-  --secondary: #004e89;
-  --accent: #ffc857;
-  --success: #1a936f;
-  --bg: #fdf6ee;
-  --card-bg: #ffffff;
-  --text: #2d3436;
-  --text-light: #636e72;
-  --shadow: 0 4px 20px rgba(0,0,0,0.08);
-  --radius: 16px;
-  --font-display: 'Segoe UI', 'Comic Sans MS', cursive, sans-serif;
-  --font-body: 'Segoe UI', system-ui, -apple-system, sans-serif;
+  --red: #E53935;
+  --blue: #1E88E5;
+  --yellow: #FDD835;
+  --green: #43A047;
+  --orange: #FB8C00;
+  --purple: #8E24AA;
+  --dark: #212121;
+  --light: #FAFAFA;
+  --paper: #FFF8E1;
+  --halftone: radial-gradient(circle, rgba(0,0,0,0.06) 1px, transparent 1px);
+  --shadow-comic: 4px 4px 0 rgba(0,0,0,0.85);
+  --shadow-pop: 6px 6px 0 rgba(0,0,0,0.9);
+  --radius-comic: 12px 4px 12px 4px;
+  --border-comic: 3px solid #111;
 }
 
 * { margin: 0; padding: 0; box-sizing: border-box; }
 
+html { scroll-behavior: smooth; font-size: clamp(14px, 2vw, 18px); }
+
 body {
-  font-family: var(--font-body);
-  background: var(--bg);
-  color: var(--text);
+  font-family: 'Nunito', sans-serif;
+  color: var(--dark);
+  background: var(--paper);
+  background-image: var(--halftone);
+  background-size: 18px 18px;
   line-height: 1.7;
   min-height: 100vh;
 }
 
-/* === Header / Navigation === */
+/* === Header / Navigation (Comic Style) === */
 .top-bar {
-  background: linear-gradient(135deg, var(--primary), var(--primary-light));
+  background: linear-gradient(135deg, var(--red) 0%, var(--orange) 50%, var(--purple) 100%);
   color: white;
   padding: 16px 32px;
   display: flex;
@@ -35,32 +42,46 @@ body {
   justify-content: space-between;
   flex-wrap: wrap;
   gap: 12px;
-  box-shadow: 0 2px 12px rgba(255,107,53,0.3);
+  border-bottom: var(--border-comic);
+  position: relative;
 }
 
 .top-bar .logo {
-  font-family: var(--font-display);
-  font-size: 1.3rem;
-  font-weight: 700;
+  font-family: 'Bangers', cursive;
+  font-size: 1.5rem;
+  letter-spacing: 0.05em;
   display: flex;
   align-items: center;
   gap: 8px;
+  text-shadow: 2px 2px 0 rgba(0,0,0,0.3);
 }
 
-.top-bar .logo span { font-size: 1.5rem; }
+.top-bar .logo span { font-size: 1.6rem; }
+
+.top-bar nav { display: flex; flex-wrap: wrap; gap: 4px; }
 
 .top-bar nav a {
   color: white;
   text-decoration: none;
   padding: 6px 16px;
-  border-radius: 20px;
-  font-size: 0.9rem;
+  font-family: 'Fredoka', sans-serif;
   font-weight: 600;
-  transition: background 0.2s;
+  font-size: 0.85rem;
+  border: 2px solid rgba(255,255,255,0.4);
+  border-radius: 99px;
+  transition: all 0.2s;
 }
 
-.top-bar nav a:hover { background: rgba(255,255,255,0.2); }
-.top-bar nav a.back-home { background: rgba(255,255,255,0.15); }
+.top-bar nav a:hover {
+  background: rgba(255,255,255,0.25);
+  transform: translateY(-2px);
+  box-shadow: 3px 3px 0 rgba(0,0,0,0.3);
+}
+
+.top-bar nav a.back-home {
+  background: rgba(255,255,255,0.15);
+  border: 2px solid rgba(255,255,255,0.5);
+}
 
 /* === Main Container === */
 .container {
@@ -69,58 +90,66 @@ body {
   padding: 32px 20px;
 }
 
-/* === Hero Section === */
+/* === Hero Section (Comic Style) === */
 .hero {
   text-align: center;
   padding: 48px 20px 40px;
+  position: relative;
 }
 
 .hero .chapter-badge {
   display: inline-block;
-  background: var(--secondary);
-  color: white;
-  padding: 4px 16px;
-  border-radius: 20px;
-  font-size: 0.85rem;
-  font-weight: 600;
-  margin-bottom: 12px;
-  letter-spacing: 1px;
+  font-family: 'Bangers', cursive;
+  font-size: 1rem;
+  letter-spacing: 0.1em;
+  background: var(--yellow);
+  color: var(--dark);
+  padding: 6px 20px;
+  border: var(--border-comic);
+  box-shadow: var(--shadow-comic);
+  transform: rotate(-2deg);
+  margin-bottom: 16px;
 }
 
 .hero h1 {
-  font-family: var(--font-display);
-  font-size: 2.4rem;
-  color: var(--secondary);
+  font-family: 'Bangers', cursive;
+  font-size: clamp(2rem, 5vw, 3.2rem);
+  color: var(--dark);
+  text-shadow: 3px 3px 0 var(--yellow), 5px 5px 0 rgba(0,0,0,0.15);
+  letter-spacing: 0.03em;
+  line-height: 1.15;
   margin-bottom: 8px;
-  line-height: 1.3;
 }
 
 .hero .subtitle {
-  color: var(--text-light);
+  font-family: 'Fredoka', sans-serif;
+  color: #666;
   font-size: 1.05rem;
 }
 
-/* === Section Title === */
+/* === Section Title (Comic Style) === */
 .section-title {
   display: flex;
   align-items: center;
   gap: 12px;
   margin: 48px 0 24px;
-  padding-bottom: 12px;
-  border-bottom: 3px solid var(--accent);
+  padding: 12px 20px;
+  background: var(--dark);
+  border: var(--border-comic);
+  box-shadow: var(--shadow-comic);
+  transform: rotate(-0.5deg);
 }
 
-.section-title .icon {
-  font-size: 1.8rem;
-}
+.section-title .icon { font-size: 1.6rem; }
 
 .section-title h2 {
-  font-family: var(--font-display);
-  font-size: 1.6rem;
-  color: var(--secondary);
+  font-family: 'Bangers', cursive;
+  font-size: 1.5rem;
+  letter-spacing: 0.05em;
+  color: #fff;
 }
 
-/* === Vocabulary Grid === */
+/* === Vocabulary Grid (Comic Cards) === */
 .vocab-grid {
   display: grid;
   grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
@@ -128,36 +157,44 @@ body {
 }
 
 .vocab-card {
-  background: var(--card-bg);
-  border-radius: var(--radius);
+  background: #fff;
+  border: var(--border-comic);
+  border-radius: var(--radius-comic);
+  box-shadow: var(--shadow-comic);
   padding: 20px;
-  box-shadow: var(--shadow);
-  border-left: 4px solid var(--primary);
   transition: transform 0.2s;
 }
 
-.vocab-card:hover { transform: translateY(-2px); }
+.vocab-card:hover {
+  transform: translateY(-4px) rotate(1deg);
+  box-shadow: 6px 6px 0 rgba(0,0,0,0.9);
+}
 
 .vocab-card .word {
-  font-size: 1.2rem;
-  font-weight: 700;
-  color: var(--primary);
+  font-family: 'Bangers', cursive;
+  font-size: 1.4rem;
+  letter-spacing: 0.03em;
+  color: var(--red);
   margin-bottom: 4px;
 }
 
 .vocab-card .meaning {
+  font-family: 'Fredoka', sans-serif;
   font-size: 0.95rem;
-  color: var(--text-light);
+  color: #666;
   margin-bottom: 8px;
 }
 
 .vocab-card .example {
+  font-family: 'Nunito', sans-serif;
   font-size: 0.85rem;
-  color: var(--secondary);
-  background: #f0f7ff;
+  color: var(--blue);
+  background: #E3F2FD;
   padding: 8px 12px;
+  border: 2px solid var(--blue);
   border-radius: 8px;
   font-style: italic;
+  font-weight: 600;
 }
 
 /* === Phrases List === */
@@ -167,86 +204,116 @@ body {
 }
 
 .phrase-item {
-  background: var(--card-bg);
-  border-radius: var(--radius);
+  background: #fff;
+  border: var(--border-comic);
+  border-radius: var(--radius-comic);
+  box-shadow: var(--shadow-comic);
   padding: 20px;
-  box-shadow: var(--shadow);
-  border-left: 4px solid var(--success);
+  transition: transform 0.2s;
+}
+
+.phrase-item:hover {
+  transform: translateY(-3px) rotate(-0.5deg);
+  box-shadow: 6px 6px 0 rgba(0,0,0,0.9);
 }
 
 .phrase-item .phrase {
-  font-size: 1.1rem;
-  font-weight: 700;
-  color: var(--success);
+  font-family: 'Bangers', cursive;
+  font-size: 1.2rem;
+  letter-spacing: 0.03em;
+  color: var(--green);
   margin-bottom: 4px;
 }
 
 .phrase-item .meaning {
+  font-family: 'Fredoka', sans-serif;
   font-size: 0.95rem;
-  color: var(--text-light);
+  color: #666;
   margin-bottom: 6px;
 }
 
 .phrase-item .example {
+  font-family: 'Nunito', sans-serif;
   font-size: 0.85rem;
   color: #555;
-  background: #f0faf5;
+  background: #E8F5E9;
   padding: 8px 12px;
+  border: 2px solid var(--green);
   border-radius: 8px;
   font-style: italic;
+  font-weight: 600;
 }
 
-/* === Sentences Table === */
+/* === Sentences & Dialogues Table === */
 .sentences-table {
   width: 100%;
-  border-collapse: separate;
-  border-spacing: 0 10px;
+  border-collapse: collapse;
+  border: var(--border-comic);
+  border-radius: var(--radius-comic);
+  box-shadow: var(--shadow-comic);
+  overflow: hidden;
 }
 
 .sentences-table tr td {
-  background: var(--card-bg);
-  padding: 16px 20px;
-  box-shadow: var(--shadow);
-  border-radius: var(--radius);
+  background: #fff;
+  padding: 14px 20px;
   vertical-align: top;
+  border-bottom: 1px dashed #ddd;
+  transition: background 0.2s;
 }
 
+.sentences-table tr:last-child td { border-bottom: none; }
+.sentences-table tr:nth-child(even) td { background: #FFF9C4; }
+.sentences-table tr:hover td { background: var(--yellow); }
+
 .sentences-table .num {
+  font-family: 'Bangers', cursive;
+  font-size: 1.3rem;
+  color: var(--red);
   width: 40px;
   text-align: center;
-  font-weight: 700;
-  color: var(--secondary);
-  font-size: 1.1rem;
+  vertical-align: middle;
 }
 
 .sentences-table .eng {
+  font-family: 'Fredoka', sans-serif;
   font-weight: 600;
   font-size: 1rem;
   margin-bottom: 4px;
 }
 
 .sentences-table .cn {
-  color: var(--text-light);
-  font-size: 0.92rem;
+  font-family: 'Nunito', sans-serif;
+  color: #666;
+  font-size: 0.9rem;
 }
 
-/* === Summary Box === */
+/* === Summary Box (Comic Style) === */
 .summary-box {
-  background: linear-gradient(135deg, var(--secondary), #0066aa);
-  color: white;
-  border-radius: var(--radius);
+  background: linear-gradient(135deg, var(--red), var(--orange));
+  color: #fff;
+  border: var(--border-comic);
+  border-radius: var(--radius-comic);
+  box-shadow: var(--shadow-pop);
   padding: 32px;
   margin-top: 48px;
   text-align: center;
 }
 
 .summary-box h3 {
-  font-family: var(--font-display);
-  font-size: 1.4rem;
+  font-family: 'Bangers', cursive;
+  font-size: 1.6rem;
+  letter-spacing: 0.05em;
   margin-bottom: 12px;
+  text-shadow: 2px 2px 0 rgba(0,0,0,0.3);
 }
 
-.summary-box p { opacity: 0.9; font-size: 0.95rem; }
+.summary-box p {
+  font-family: 'Fredoka', sans-serif;
+  opacity: 0.95;
+  font-size: 1rem;
+  font-weight: 500;
+}
 
 .summary-box .key-points {
   display: flex;
@@ -257,24 +324,77 @@ body {
 }
 
 .summary-box .key-points span {
-  background: rgba(255,255,255,0.15);
+  background: rgba(255,255,255,0.2);
+  color: #fff;
+  border: 2px solid rgba(255,255,255,0.4);
   padding: 6px 16px;
-  border-radius: 20px;
+  border-radius: 99px;
+  font-family: 'Fredoka', sans-serif;
+  font-weight: 600;
   font-size: 0.85rem;
+}
+
+/* === Page Navigation === */
+.page-nav {
+  display: flex;
+  justify-content: space-between;
+  gap: 16px;
+  margin: 48px 0 16px;
+}
+
+.page-nav a {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  font-family: 'Bangers', cursive;
+  font-size: 1.1rem;
+  letter-spacing: 0.05em;
+  background: #fff;
+  border: var(--border-comic);
+  border-radius: var(--radius-comic);
+  box-shadow: var(--shadow-comic);
+  padding: 14px 28px;
+  text-decoration: none;
+  color: var(--dark);
+  transition: transform 0.2s;
+  flex: 1;
+  justify-content: center;
+}
+
+.page-nav a:hover {
+  transform: translateY(-4px);
+  box-shadow: var(--shadow-pop);
+  background: var(--yellow);
+}
+
+.page-nav a.disabled {
+  opacity: 0.3;
+  cursor: default;
+  pointer-events: none;
+  background: #eee;
 }
 
 /* === Footer === */
 .footer {
   text-align: center;
   padding: 32px;
-  color: var(--text-light);
+  background: var(--dark);
+  color: rgba(255,255,255,0.7);
+  font-family: 'Fredoka', sans-serif;
   font-size: 0.85rem;
+  border-top: var(--border-comic);
+  margin-top: 48px;
 }
 
 /* === Responsive === */
 @media (max-width: 640px) {
-  .hero h1 { font-size: 1.7rem; }
+  .hero h1 { font-size: 1.8rem; }
   .vocab-grid { grid-template-columns: 1fr; }
   .top-bar { padding: 12px 16px; flex-direction: column; text-align: center; }
   .container { padding: 20px 12px; }
+  .sentences-table { font-size: 0.85rem; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  * { transition-duration: 0.01ms !important; }
 }
