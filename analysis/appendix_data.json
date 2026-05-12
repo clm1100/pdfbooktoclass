@@ -3,29 +3,142 @@
     "title": "Appendix: Sarah Hatoff News Blog + How to Draw",
     "pages": "210-225",
     "vocabulary": [
-      {"word": "tragic", "meaning": "悲惨的", "example": "Last night's tragic fire."},
-      {"word": "theme song", "meaning": "主题曲", "example": "He forgot to sing their theme song."},
-      {"word": "brawl", "meaning": "打斗，混战", "example": "During the big brawl."},
-      {"word": "whereabouts", "meaning": "下落，行踪", "example": "Nobody knows the whereabouts of the Fleas."},
-      {"word": "vanish", "meaning": "消失", "example": "They just vanished."},
-      {"word": "vigorously", "meaning": "用力地，使劲地", "example": "Scratching vigorously."},
-      {"word": "pardon", "meaning": "赦免，原谅", "example": "The inmates were pardoned this morning."},
-      {"word": "adopt", "meaning": "收养", "example": "They were immediately adopted by nice families."},
-      {"word": "comeuppance", "meaning": "报应，应得的惩罚", "example": "Comeuppance."},
-      {"word": "reveal", "meaning": "揭示，透露", "example": "The title of this top secret book can now be revealed."}
+      {
+        "word": "tragic",
+        "meaning": "悲惨的",
+        "example": "Last night's tragic fire."
+      },
+      {
+        "word": "theme song",
+        "meaning": "主题曲",
+        "example": "He forgot to sing their theme song."
+      },
+      {
+        "word": "brawl",
+        "meaning": "打斗，混战",
+        "example": "During the big brawl."
+      },
+      {
+        "word": "whereabouts",
+        "meaning": "下落，行踪",
+        "example": "Nobody knows the whereabouts of the Fleas."
+      },
+      {
+        "word": "vanish",
+        "meaning": "消失",
+        "example": "They just vanished."
+      },
+      {
+        "word": "vigorously",
+        "meaning": "用力地，使劲地",
+        "example": "Scratching vigorously."
+      },
+      {
+        "word": "pardon",
+        "meaning": "赦免，原谅",
+        "example": "The inmates were pardoned this morning."
+      },
+      {
+        "word": "adopt",
+        "meaning": "收养",
+        "example": "They were immediately adopted by nice families."
+      },
+      {
+        "word": "comeuppance",
+        "meaning": "报应，应得的惩罚",
+        "example": "Comeuppance."
+      },
+      {
+        "word": "reveal",
+        "meaning": "揭示，透露",
+        "example": "The title of this top secret book can now be revealed."
+      }
     ],
     "phrases": [
-      {"phrase": "save the day", "meaning": "挽救局面", "example": "The Supa Buddies saved the day."},
-      {"phrase": "live happily ever after", "meaning": "从此幸福地生活", "example": "They are living happily ever after."},
-      {"phrase": "top secret", "meaning": "绝密", "example": "The title of this top secret book."},
-      {"phrase": "hear it here first", "meaning": "最先在此听到", "example": "You heard it here first, folks!"}
+      {
+        "phrase": "save the day",
+        "meaning": "挽救局面",
+        "example": "The Supa Buddies saved the day."
+      },
+      {
+        "phrase": "live happily ever after",
+        "meaning": "从此幸福地生活",
+        "example": "They are living happily ever after."
+      },
+      {
+        "phrase": "top secret",
+        "meaning": "绝密",
+        "example": "The title of this top secret book."
+      },
+      {
+        "phrase": "hear it here first",
+        "meaning": "最先在此听到",
+        "example": "You heard it here first, folks!"
+      }
     ],
     "sentences": [
-      {"english": "The Supa Buddies kept everybody safe during last night's tragic fire.", "chinese": "超级伙伴们在昨晚的悲惨火灾中保护了所有人的安全。"},
-      {"english": "Nobody knows the whereabouts of the Fleas.", "chinese": "没有人知道跳蚤们的下落。"},
-      {"english": "They were immediately adopted by a buncha nice families.", "chinese": "他们立刻被一些好心的家庭收养了。"},
-      {"english": "The new book will be called DOG MAN 11!", "chinese": "新书将叫做《Dog Man 11》！"},
-      {"english": "You heard it here first, folks!", "chinese": "各位，你们是最先听到这个消息的！"}
+      {
+        "english": "The Supa Buddies kept everybody safe during last night's tragic fire.",
+        "chinese": "超级伙伴们在昨晚的悲惨火灾中保护了所有人的安全。"
+      },
+      {
+        "english": "Nobody knows the whereabouts of the Fleas.",
+        "chinese": "没有人知道跳蚤们的下落。"
+      },
+      {
+        "english": "They were immediately adopted by a buncha nice families.",
+        "chinese": "他们立刻被一些好心的家庭收养了。"
+      },
+      {
+        "english": "The new book will be called DOG MAN 11!!! You heard it here first, folks!",
+        "chinese": "新书将叫做《Dog Man 11》！！！各位，你们是最先听到这个消息的！"
+      },
+      {
+        "english": "You heard it here first, folks!",
+        "chinese": "各位，你们是最先听到这个消息的！"
+      }
+    ],
+    "dialogues": [
+      {
+        "english": "The Supa Buddies kept everybody safe during last night tragic fire.",
+        "chinese": "超级伙伴们在昨晚的悲惨火灾中保护了所有人的安全。"
+      },
+      {
+        "english": "But they forgot to sing their theme song.",
+        "chinese": "但他们忘了唱他们的主题曲。"
+      },
+      {
+        "english": "Nobody knows the whereabouts of the Fleas.",
+        "chinese": "没有人知道跳蚤们的下落。"
+      },
+      {
+        "english": "They just vanished!",
+        "chinese": "他们就这么消失了！"
+      },
+      {
+        "english": "The seven inmates from the dog jail were pardoned this morning.",
+        "chinese": "狗监狱的七名囚犯今早被赦免了。"
+      },
+      {
+        "english": "They were immediately adopted by nice families.",
+        "chinese": "他们立刻被好心的家庭收养了。"
+      },
+      {
+        "english": "The title of this top secret book can now be revealed!",
+        "chinese": "这本绝密书的书名现在可以公开了！"
+      },
+      {
+        "english": "The new book will be called DOG MAN 11!",
+        "chinese": "新书将叫做Dog Man 11！"
+      },
+      {
+        "english": "You heard it here first, folks!",
+        "chinese": "各位，你们是最先听到这个消息的！"
+      },
+      {
+        "english": "Now let us learn how to draw!",
+        "chinese": "现在我们来学画画吧！"
+      }
     ]
   }
 }

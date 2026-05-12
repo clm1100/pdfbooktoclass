@@ -3,26 +3,128 @@
     "title": "Chapter 7: Girl Power!",
     "pages": "113-121",
     "vocabulary": [
-      {"word": "investigative", "meaning": "调查的", "example": "My investigative reporting skills led us here."},
-      {"word": "reporting", "meaning": "报道", "example": "Investigative reporting skills."},
-      {"word": "seedy", "meaning": "破旧的，肮脏的", "example": "The seedy side of the city."},
-      {"word": "charismatic", "meaning": "有魅力的", "example": "My charismatic people skills."},
-      {"word": "clue", "meaning": "线索", "example": "Do you have any clues about a dog-headed crook?"},
-      {"word": "scent", "meaning": "气味，线索", "example": "Zuzu's sniffing skills are picking up the scent."},
-      {"word": "sniff", "meaning": "嗅，闻", "example": "Zuzu's sniffing skills."},
-      {"word": "crook", "meaning": "罪犯，坏蛋", "example": "A dog-headed crook."}
+      {
+        "word": "investigative",
+        "meaning": "调查的",
+        "example": "My investigative reporting skills led us here."
+      },
+      {
+        "word": "reporting",
+        "meaning": "报道",
+        "example": "Investigative reporting skills."
+      },
+      {
+        "word": "seedy",
+        "meaning": "破旧的，肮脏的",
+        "example": "The seedy side of the city."
+      },
+      {
+        "word": "charismatic",
+        "meaning": "有魅力的",
+        "example": "My charismatic people skills."
+      },
+      {
+        "word": "clue",
+        "meaning": "线索",
+        "example": "Do you have any clues about a dog-headed crook?"
+      },
+      {
+        "word": "scent",
+        "meaning": "气味，线索",
+        "example": "Zuzu's sniffing skills are picking up the scent."
+      },
+      {
+        "word": "sniff",
+        "meaning": "嗅，闻",
+        "example": "Zuzu's sniffing skills."
+      },
+      {
+        "word": "crook",
+        "meaning": "罪犯，坏蛋",
+        "example": "A dog-headed crook."
+      }
     ],
     "phrases": [
-      {"phrase": "people skills", "meaning": "人际交往能力", "example": "My charismatic people skills."},
-      {"phrase": "pick up the scent", "meaning": "追踪气味", "example": "Zuzu is picking up the scent."},
-      {"phrase": "on the trail", "meaning": "追踪中", "example": "Yolay, Sarah, and Zuzu were on the trail."},
-      {"phrase": "booger breath", "meaning": "鼻涕虫（骂人话）", "example": "Hey, booger breath!"}
+      {
+        "phrase": "people skills",
+        "meaning": "人际交往能力",
+        "example": "My charismatic people skills."
+      },
+      {
+        "phrase": "pick up the scent",
+        "meaning": "追踪气味",
+        "example": "Zuzu is picking up the scent."
+      },
+      {
+        "phrase": "on the trail",
+        "meaning": "追踪中",
+        "example": "Yolay, Sarah, and Zuzu were on the trail."
+      },
+      {
+        "phrase": "booger breath",
+        "meaning": "鼻涕虫（骂人话）",
+        "example": "Hey, booger breath!"
+      }
     ],
     "sentences": [
-      {"english": "My investigative reporting skills led us to the seedy side of the city.", "chinese": "我的调查报道技巧把我们带到了城市的肮脏角落。"},
-      {"english": "Zuzu's sniffing skills are picking up the scent.", "chinese": "Zuzu的嗅探技能正在追踪气味。"},
-      {"english": "Now, I shall use my charismatic people skills to get clues!", "chinese": "现在，我要用我有魅力的人际技巧去获取线索！"},
-      {"english": "Do you have any clues about a dog-headed crook?", "chinese": "你有一个狗头罪犯的线索吗？"}
+      {
+        "english": "My investigative reporting skills led us to the seedy side of the city.",
+        "chinese": "我的调查报道技巧把我们带到了城市的肮脏角落。"
+      },
+      {
+        "english": "Zuzu's sniffing skills are picking up the scent.",
+        "chinese": "Zuzu的嗅探技能正在追踪气味。"
+      },
+      {
+        "english": "Now, I shall use my charismatic people skills to get clues!",
+        "chinese": "现在，我要用我有魅力的人际技巧去获取线索！"
+      },
+      {
+        "english": "Do you have any clues about a dog-headed crook?",
+        "chinese": "你有一个狗头罪犯的线索吗？"
+      }
+    ],
+    "dialogues": [
+      {
+        "english": "Did you see that? The dog-headed criminal!",
+        "chinese": "你看到了吗？那个狗头罪犯！"
+      },
+      {
+        "english": "We have to do something about this!",
+        "chinese": "我们必须对此做点什么！"
+      },
+      {
+        "english": "The police are not getting anywhere.",
+        "chinese": "警察毫无进展。"
+      },
+      {
+        "english": "Then it is up to us! Girl power!",
+        "chinese": "那就靠我们了！女孩力量！"
+      },
+      {
+        "english": "I am a reporter. I can investigate!",
+        "chinese": "我是记者。我可以调查！"
+      },
+      {
+        "english": "And I can use my nose to track the scent!",
+        "chinese": "我可以用我的鼻子追踪气味！"
+      },
+      {
+        "english": "Let us split up and look for clues!",
+        "chinese": "我们分头去找线索！"
+      },
+      {
+        "english": "Meet back here in one hour!",
+        "chinese": "一小时后在这儿碰头！"
+      },
+      {
+        "english": "We are gonna crack this case wide open!",
+        "chinese": "我们要把这个案子彻底破掉！"
+      },
+      {
+        "english": "Nobody messes with our town!",
+        "chinese": "谁也别想在我们的镇上捣乱！"
+      }
     ]
   }
 }

@@ -1,0 +1,1732 @@
+{
+  "book_title": "Dog Man: Brawl of the Wild",
+  "author": "Dav Pilkey",
+  "reading_level": "Grade 1 (Ages 6-7)",
+  "stats": {
+    "total_words": 3235,
+    "unique_words": 907,
+    "avg_word_length": 4.1
+  },
+  "top_vocabulary": [
+    {
+      "rank": 1,
+      "word": "dog",
+      "count": 43,
+      "type": "Common Word"
+    },
+    {
+      "rank": 2,
+      "word": "man",
+      "count": 39,
+      "type": "Common Word"
+    },
+    {
+      "rank": 3,
+      "word": "hey",
+      "count": 26,
+      "type": "Adjective"
+    },
+    {
+      "rank": 4,
+      "word": "get",
+      "count": 18,
+      "type": "Common Word"
+    },
+    {
+      "rank": 5,
+      "word": "got",
+      "count": 15,
+      "type": "Common Word"
+    },
+    {
+      "rank": 6,
+      "word": "good",
+      "count": 13,
+      "type": "Common Word"
+    },
+    {
+      "rank": 7,
+      "word": "gonna",
+      "count": 12,
+      "type": "Common Word"
+    },
+    {
+      "rank": 8,
+      "word": "80-hd",
+      "count": 12,
+      "type": "Common Word"
+    },
+    {
+      "rank": 9,
+      "word": "well",
+      "count": 11,
+      "type": "Common Word"
+    },
+    {
+      "rank": 10,
+      "word": "let",
+      "count": 11,
+      "type": "Common Word"
+    },
+    {
+      "rank": 11,
+      "word": "look",
+      "count": 10,
+      "type": "Common Word"
+    },
+    {
+      "rank": 12,
+      "word": "last",
+      "count": 10,
+      "type": "Common Word"
+    },
+    {
+      "rank": 13,
+      "word": "like",
+      "count": 10,
+      "type": "Common Word"
+    },
+    {
+      "rank": 14,
+      "word": "meanwhile",
+      "count": 10,
+      "type": "Common Word"
+    },
+    {
+      "rank": 15,
+      "word": "guys",
+      "count": 10,
+      "type": "Common Word"
+    },
+    {
+      "rank": 16,
+      "word": "cat",
+      "count": 9,
+      "type": "Common Word"
+    },
+    {
+      "rank": 17,
+      "word": "know",
+      "count": 9,
+      "type": "Common Word"
+    },
+    {
+      "rank": 18,
+      "word": "never",
+      "count": 9,
+      "type": "Noun"
+    },
+    {
+      "rank": 19,
+      "word": "time",
+      "count": 9,
+      "type": "Common Word"
+    },
+    {
+      "rank": 20,
+      "word": "petey",
+      "count": 9,
+      "type": "Adjective"
+    },
+    {
+      "rank": 21,
+      "word": "come",
+      "count": 9,
+      "type": "Common Word"
+    },
+    {
+      "rank": 22,
+      "word": "big",
+      "count": 9,
+      "type": "Common Word"
+    },
+    {
+      "rank": 23,
+      "word": "papa",
+      "count": 9,
+      "type": "Common Word"
+    },
+    {
+      "rank": 24,
+      "word": "new",
+      "count": 8,
+      "type": "Common Word"
+    },
+    {
+      "rank": 25,
+      "word": "us",
+      "count": 8,
+      "type": "Common Word"
+    },
+    {
+      "rank": 26,
+      "word": "ever",
+      "count": 8,
+      "type": "Noun"
+    },
+    {
+      "rank": 27,
+      "word": "one",
+      "count": 8,
+      "type": "Common Word"
+    },
+    {
+      "rank": 28,
+      "word": "night",
+      "count": 8,
+      "type": "Common Word"
+    },
+    {
+      "rank": 29,
+      "word": "bad",
+      "count": 8,
+      "type": "Common Word"
+    },
+    {
+      "rank": 30,
+      "word": "kid",
+      "count": 8,
+      "type": "Common Word"
+    },
+    {
+      "rank": 31,
+      "word": "guy",
+      "count": 7,
+      "type": "Adjective"
+    },
+    {
+      "rank": 32,
+      "word": "stuff",
+      "count": 7,
+      "type": "Common Word"
+    },
+    {
+      "rank": 33,
+      "word": "jail",
+      "count": 7,
+      "type": "Common Word"
+    },
+    {
+      "rank": 34,
+      "word": "back",
+      "count": 7,
+      "type": "Common Word"
+    },
+    {
+      "rank": 35,
+      "word": "really",
+      "count": 7,
+      "type": "Adjective"
+    },
+    {
+      "rank": 36,
+      "word": "fleas",
+      "count": 7,
+      "type": "Common Word"
+    },
+    {
+      "rank": 37,
+      "word": "said",
+      "count": 7,
+      "type": "Common Word"
+    },
+    {
+      "rank": 38,
+      "word": "ca",
+      "count": 7,
+      "type": "Common Word"
+    },
+    {
+      "rank": 39,
+      "word": "take",
+      "count": 7,
+      "type": "Common Word"
+    },
+    {
+      "rank": 40,
+      "word": "oh",
+      "count": 7,
+      "type": "Common Word"
+    },
+    {
+      "rank": 41,
+      "word": "spray",
+      "count": 7,
+      "type": "Adjective"
+    },
+    {
+      "rank": 42,
+      "word": "buncha",
+      "count": 6,
+      "type": "Common Word"
+    },
+    {
+      "rank": 43,
+      "word": "news",
+      "count": 6,
+      "type": "Common Word"
+    },
+    {
+      "rank": 44,
+      "word": "book",
+      "count": 6,
+      "type": "Common Word"
+    },
+    {
+      "rank": 45,
+      "word": "ready",
+      "count": 6,
+      "type": "Adjective"
+    },
+    {
+      "rank": 46,
+      "word": "hear",
+      "count": 6,
+      "type": "Common Word"
+    },
+    {
+      "rank": 47,
+      "word": "ok",
+      "count": 6,
+      "type": "Common Word"
+    },
+    {
+      "rank": 48,
+      "word": "make",
+      "count": 6,
+      "type": "Common Word"
+    },
+    {
+      "rank": 49,
+      "word": "haw",
+      "count": 6,
+      "type": "Common Word"
+    },
+    {
+      "rank": 50,
+      "word": "morning",
+      "count": 6,
+      "type": "Noun"
+    },
+    {
+      "rank": 51,
+      "word": "things",
+      "count": 5,
+      "type": "Common Word"
+    },
+    {
+      "rank": 52,
+      "word": "even",
+      "count": 5,
+      "type": "Verb"
+    },
+    {
+      "rank": 53,
+      "word": "help",
+      "count": 5,
+      "type": "Common Word"
+    },
+    {
+      "rank": 54,
+      "word": "great",
+      "count": 5,
+      "type": "Common Word"
+    },
+    {
+      "rank": 55,
+      "word": "sarah",
+      "count": 5,
+      "type": "Common Word"
+    },
+    {
+      "rank": 56,
+      "word": "little",
+      "count": 5,
+      "type": "Common Word"
+    },
+    {
+      "rank": 57,
+      "word": "robot",
+      "count": 5,
+      "type": "Common Word"
+    },
+    {
+      "rank": 58,
+      "word": "cops",
+      "count": 5,
+      "type": "Common Word"
+    },
+    {
+      "rank": 59,
+      "word": "chief",
+      "count": 5,
+      "type": "Common Word"
+    },
+    {
+      "rank": 60,
+      "word": "better",
+      "count": 5,
+      "type": "Noun"
+    },
+    {
+      "rank": 61,
+      "word": "made",
+      "count": 5,
+      "type": "Common Word"
+    },
+    {
+      "rank": 62,
+      "word": "see",
+      "count": 5,
+      "type": "Common Word"
+    },
+    {
+      "rank": 63,
+      "word": "go",
+      "count": 5,
+      "type": "Common Word"
+    },
+    {
+      "rank": 64,
+      "word": "flip-o-rama",
+      "count": 5,
+      "type": "Common Word"
+    },
+    {
+      "rank": 65,
+      "word": "misfit",
+      "count": 5,
+      "type": "Common Word"
+    },
+    {
+      "rank": 66,
+      "word": "much",
+      "count": 5,
+      "type": "Common Word"
+    },
+    {
+      "rank": 67,
+      "word": "dogs",
+      "count": 5,
+      "type": "Common Word"
+    },
+    {
+      "rank": 68,
+      "word": "joke",
+      "count": 5,
+      "type": "Common Word"
+    },
+    {
+      "rank": 69,
+      "word": "keep",
+      "count": 5,
+      "type": "Common Word"
+    },
+    {
+      "rank": 70,
+      "word": "living",
+      "count": 5,
+      "type": "Noun"
+    },
+    {
+      "rank": 71,
+      "word": "sad",
+      "count": 4,
+      "type": "Common Word"
+    },
+    {
+      "rank": 72,
+      "word": "next",
+      "count": 4,
+      "type": "Common Word"
+    },
+    {
+      "rank": 73,
+      "word": "misfits",
+      "count": 4,
+      "type": "Common Word"
+    },
+    {
+      "rank": 74,
+      "word": "people",
+      "count": 4,
+      "type": "Common Word"
+    },
+    {
+      "rank": 75,
+      "word": "looks",
+      "count": 4,
+      "type": "Common Word"
+    },
+    {
+      "rank": 76,
+      "word": "special",
+      "count": 4,
+      "type": "Adjective"
+    },
+    {
+      "rank": 77,
+      "word": "trying",
+      "count": 4,
+      "type": "Noun"
+    },
+    {
+      "rank": 78,
+      "word": "wanna",
+      "count": 4,
+      "type": "Common Word"
+    },
+    {
+      "rank": 79,
+      "word": "supa",
+      "count": 4,
+      "type": "Common Word"
+    },
+    {
+      "rank": 80,
+      "word": "buddies",
+      "count": 4,
+      "type": "Common Word"
+    },
+    {
+      "rank": 81,
+      "word": "maybe",
+      "count": 4,
+      "type": "Common Word"
+    },
+    {
+      "rank": 82,
+      "word": "movie",
+      "count": 4,
+      "type": "Common Word"
+    },
+    {
+      "rank": 83,
+      "word": "clay",
+      "count": 4,
+      "type": "Adjective"
+    },
+    {
+      "rank": 84,
+      "word": "claymation",
+      "count": 4,
+      "type": "Noun"
+    },
+    {
+      "rank": 85,
+      "word": "try",
+      "count": 4,
+      "type": "Adjective"
+    },
+    {
+      "rank": 86,
+      "word": "giant",
+      "count": 4,
+      "type": "Common Word"
+    },
+    {
+      "rank": 87,
+      "word": "folks",
+      "count": 4,
+      "type": "Common Word"
+    },
+    {
+      "rank": 88,
+      "word": "wait",
+      "count": 4,
+      "type": "Common Word"
+    },
+    {
+      "rank": 89,
+      "word": "save",
+      "count": 4,
+      "type": "Common Word"
+    },
+    {
+      "rank": 90,
+      "word": "always",
+      "count": 4,
+      "type": "Common Word"
+    },
+    {
+      "rank": 91,
+      "word": "costume",
+      "count": 4,
+      "type": "Common Word"
+    },
+    {
+      "rank": 92,
+      "word": "italian",
+      "count": 4,
+      "type": "Common Word"
+    },
+    {
+      "rank": 93,
+      "word": "crook",
+      "count": 4,
+      "type": "Common Word"
+    },
+    {
+      "rank": 94,
+      "word": "top",
+      "count": 4,
+      "type": "Common Word"
+    },
+    {
+      "rank": 95,
+      "word": "factory",
+      "count": 4,
+      "type": "Adjective"
+    },
+    {
+      "rank": 96,
+      "word": "zuzu",
+      "count": 4,
+      "type": "Common Word"
+    },
+    {
+      "rank": 97,
+      "word": "please",
+      "count": 4,
+      "type": "Common Word"
+    },
+    {
+      "rank": 98,
+      "word": "fire",
+      "count": 4,
+      "type": "Common Word"
+    },
+    {
+      "rank": 99,
+      "word": "george",
+      "count": 3,
+      "type": "Common Word"
+    },
+    {
+      "rank": 100,
+      "word": "harold",
+      "count": 3,
+      "type": "Common Word"
+    }
+  ],
+  "sight_words_found": [
+    {
+      "word": "you",
+      "count": 125
+    },
+    {
+      "word": "the",
+      "count": 113
+    },
+    {
+      "word": "is",
+      "count": 98
+    },
+    {
+      "word": "and",
+      "count": 74
+    },
+    {
+      "word": "it",
+      "count": 63
+    },
+    {
+      "word": "to",
+      "count": 60
+    },
+    {
+      "word": "not",
+      "count": 54
+    },
+    {
+      "word": "are",
+      "count": 49
+    },
+    {
+      "word": "of",
+      "count": 45
+    },
+    {
+      "word": "we",
+      "count": 41
+    },
+    {
+      "word": "do",
+      "count": 41
+    },
+    {
+      "word": "that",
+      "count": 32
+    },
+    {
+      "word": "this",
+      "count": 31
+    },
+    {
+      "word": "in",
+      "count": 28
+    },
+    {
+      "word": "be",
+      "count": 28
+    },
+    {
+      "word": "have",
+      "count": 27
+    },
+    {
+      "word": "up",
+      "count": 26
+    },
+    {
+      "word": "for",
+      "count": 24
+    },
+    {
+      "word": "he",
+      "count": 23
+    },
+    {
+      "word": "what",
+      "count": 23
+    },
+    {
+      "word": "they",
+      "count": 22
+    },
+    {
+      "word": "but",
+      "count": 21
+    },
+    {
+      "word": "will",
+      "count": 20
+    },
+    {
+      "word": "my",
+      "count": 19
+    },
+    {
+      "word": "get",
+      "count": 18
+    },
+    {
+      "word": "was",
+      "count": 18
+    },
+    {
+      "word": "all",
+      "count": 16
+    },
+    {
+      "word": "now",
+      "count": 15
+    },
+    {
+      "word": "just",
+      "count": 15
+    },
+    {
+      "word": "were",
+      "count": 15
+    },
+    {
+      "word": "your",
+      "count": 15
+    },
+    {
+      "word": "out",
+      "count": 15
+    },
+    {
+      "word": "there",
+      "count": 15
+    },
+    {
+      "word": "got",
+      "count": 15
+    },
+    {
+      "word": "too",
+      "count": 14
+    },
+    {
+      "word": "me",
+      "count": 13
+    },
+    {
+      "word": "so",
+      "count": 13
+    },
+    {
+      "word": "on",
+      "count": 13
+    },
+    {
+      "word": "am",
+      "count": 13
+    },
+    {
+      "word": "good",
+      "count": 13
+    },
+    {
+      "word": "with",
+      "count": 12
+    },
+    {
+      "word": "well",
+      "count": 11
+    },
+    {
+      "word": "because",
+      "count": 11
+    },
+    {
+      "word": "from",
+      "count": 11
+    },
+    {
+      "word": "at",
+      "count": 11
+    },
+    {
+      "word": "let",
+      "count": 11
+    },
+    {
+      "word": "like",
+      "count": 10
+    },
+    {
+      "word": "did",
+      "count": 10
+    },
+    {
+      "word": "look",
+      "count": 10
+    },
+    {
+      "word": "again",
+      "count": 9
+    }
+  ],
+  "characters": [
+    {
+      "name": "Dog",
+      "count": 43
+    },
+    {
+      "name": "Man",
+      "count": 39
+    },
+    {
+      "name": "Petey",
+      "count": 9
+    },
+    {
+      "name": "Cat",
+      "count": 9
+    },
+    {
+      "name": "Big",
+      "count": 9
+    },
+    {
+      "name": "Kid",
+      "count": 8
+    },
+    {
+      "name": "Fleas",
+      "count": 7
+    },
+    {
+      "name": "Sarah",
+      "count": 5
+    },
+    {
+      "name": "Chief",
+      "count": 5
+    },
+    {
+      "name": "Zuzu",
+      "count": 4
+    },
+    {
+      "name": "George",
+      "count": 3
+    },
+    {
+      "name": "Phil",
+      "count": 3
+    },
+    {
+      "name": "Bub",
+      "count": 3
+    },
+    {
+      "name": "Hatoff",
+      "count": 3
+    },
+    {
+      "name": "Harold",
+      "count": 3
+    },
+    {
+      "name": "Crunky",
+      "count": 2
+    },
+    {
+      "name": "Yolay",
+      "count": 2
+    },
+    {
+      "name": "Jim",
+      "count": 2
+    },
+    {
+      "name": "Piggy",
+      "count": 2
+    },
+    {
+      "name": "Pilkey",
+      "count": 1
+    }
+  ],
+  "sample_sentences": [
+    {
+      "word": "dog",
+      "sentence": "Dog Man: The Major Motion Picture -147-"
+    },
+    {
+      "word": "man",
+      "sentence": "and it inspired us to write a NEW Dog Man novel!"
+    },
+    {
+      "word": "hey",
+      "sentence": "They both got hurt in an explosion!"
+    },
+    {
+      "word": "get",
+      "sentence": "So get ready for another epic tale of glorious goofiness!"
+    },
+    {
+      "word": "got",
+      "sentence": "You got a special job!"
+    },
+    {
+      "word": "good",
+      "sentence": "Petey (very good-hearted)"
+    },
+    {
+      "word": "gonna",
+      "sentence": "We're George and Harold, and we're gonna convert this recap into a comic!"
+    },
+    {
+      "word": "80-hd",
+      "sentence": "and their remarkable robot pal, 80-HD."
+    }
+  ],
+  "all_word_frequencies": [
+    {
+      "word": "you",
+      "count": 125
+    },
+    {
+      "word": "the",
+      "count": 113
+    },
+    {
+      "word": "is",
+      "count": 98
+    },
+    {
+      "word": "and",
+      "count": 74
+    },
+    {
+      "word": "it",
+      "count": 63
+    },
+    {
+      "word": "to",
+      "count": 60
+    },
+    {
+      "word": "not",
+      "count": 54
+    },
+    {
+      "word": "are",
+      "count": 49
+    },
+    {
+      "word": "of",
+      "count": 45
+    },
+    {
+      "word": "dog",
+      "count": 43
+    },
+    {
+      "word": "we",
+      "count": 41
+    },
+    {
+      "word": "do",
+      "count": 41
+    },
+    {
+      "word": "man",
+      "count": 39
+    },
+    {
+      "word": "that",
+      "count": 32
+    },
+    {
+      "word": "this",
+      "count": 31
+    },
+    {
+      "word": "in",
+      "count": 28
+    },
+    {
+      "word": "be",
+      "count": 28
+    },
+    {
+      "word": "have",
+      "count": 27
+    },
+    {
+      "word": "hey",
+      "count": 26
+    },
+    {
+      "word": "up",
+      "count": 26
+    },
+    {
+      "word": "for",
+      "count": 24
+    },
+    {
+      "word": "what",
+      "count": 23
+    },
+    {
+      "word": "he",
+      "count": 23
+    },
+    {
+      "word": "they",
+      "count": 22
+    },
+    {
+      "word": "but",
+      "count": 21
+    },
+    {
+      "word": "will",
+      "count": 20
+    },
+    {
+      "word": "my",
+      "count": 19
+    },
+    {
+      "word": "get",
+      "count": 18
+    },
+    {
+      "word": "was",
+      "count": 18
+    },
+    {
+      "word": "all",
+      "count": 16
+    },
+    {
+      "word": "your",
+      "count": 15
+    },
+    {
+      "word": "there",
+      "count": 15
+    },
+    {
+      "word": "got",
+      "count": 15
+    },
+    {
+      "word": "were",
+      "count": 15
+    },
+    {
+      "word": "out",
+      "count": 15
+    },
+    {
+      "word": "just",
+      "count": 15
+    },
+    {
+      "word": "now",
+      "count": 15
+    },
+    {
+      "word": "too",
+      "count": 14
+    },
+    {
+      "word": "on",
+      "count": 13
+    },
+    {
+      "word": "so",
+      "count": 13
+    },
+    {
+      "word": "am",
+      "count": 13
+    },
+    {
+      "word": "me",
+      "count": 13
+    },
+    {
+      "word": "good",
+      "count": 13
+    },
+    {
+      "word": "with",
+      "count": 12
+    },
+    {
+      "word": "gonna",
+      "count": 12
+    },
+    {
+      "word": "80-hd",
+      "count": 12
+    },
+    {
+      "word": "because",
+      "count": 11
+    },
+    {
+      "word": "well",
+      "count": 11
+    },
+    {
+      "word": "let",
+      "count": 11
+    },
+    {
+      "word": "from",
+      "count": 11
+    },
+    {
+      "word": "at",
+      "count": 11
+    },
+    {
+      "word": "should",
+      "count": 11
+    },
+    {
+      "word": "look",
+      "count": 10
+    },
+    {
+      "word": "last",
+      "count": 10
+    },
+    {
+      "word": "like",
+      "count": 10
+    },
+    {
+      "word": "did",
+      "count": 10
+    },
+    {
+      "word": "meanwhile",
+      "count": 10
+    },
+    {
+      "word": "guys",
+      "count": 10
+    },
+    {
+      "word": "our",
+      "count": 9
+    },
+    {
+      "word": "cat",
+      "count": 9
+    },
+    {
+      "word": "know",
+      "count": 9
+    },
+    {
+      "word": "never",
+      "count": 9
+    },
+    {
+      "word": "been",
+      "count": 9
+    },
+    {
+      "word": "time",
+      "count": 9
+    },
+    {
+      "word": "petey",
+      "count": 9
+    },
+    {
+      "word": "come",
+      "count": 9
+    },
+    {
+      "word": "big",
+      "count": 9
+    },
+    {
+      "word": "here",
+      "count": 9
+    },
+    {
+      "word": "papa",
+      "count": 9
+    },
+    {
+      "word": "again",
+      "count": 9
+    },
+    {
+      "word": "over",
+      "count": 9
+    },
+    {
+      "word": "new",
+      "count": 8
+    },
+    {
+      "word": "how",
+      "count": 8
+    },
+    {
+      "word": "us",
+      "count": 8
+    },
+    {
+      "word": "ever",
+      "count": 8
+    },
+    {
+      "word": "one",
+      "count": 8
+    },
+    {
+      "word": "about",
+      "count": 8
+    },
+    {
+      "word": "night",
+      "count": 8
+    },
+    {
+      "word": "then",
+      "count": 8
+    },
+    {
+      "word": "bad",
+      "count": 8
+    },
+    {
+      "word": "kid",
+      "count": 8
+    },
+    {
+      "word": "if",
+      "count": 8
+    },
+    {
+      "word": "no",
+      "count": 8
+    },
+    {
+      "word": "guy",
+      "count": 7
+    },
+    {
+      "word": "stuff",
+      "count": 7
+    },
+    {
+      "word": "jail",
+      "count": 7
+    },
+    {
+      "word": "back",
+      "count": 7
+    },
+    {
+      "word": "really",
+      "count": 7
+    },
+    {
+      "word": "fleas",
+      "count": 7
+    },
+    {
+      "word": "said",
+      "count": 7
+    },
+    {
+      "word": "ca",
+      "count": 7
+    },
+    {
+      "word": "some",
+      "count": 7
+    },
+    {
+      "word": "take",
+      "count": 7
+    },
+    {
+      "word": "oh",
+      "count": 7
+    },
+    {
+      "word": "him",
+      "count": 7
+    },
+    {
+      "word": "spray",
+      "count": 7
+    },
+    {
+      "word": "buncha",
+      "count": 6
+    },
+    {
+      "word": "news",
+      "count": 6
+    },
+    {
+      "word": "those",
+      "count": 6
+    },
+    {
+      "word": "book",
+      "count": 6
+    },
+    {
+      "word": "ready",
+      "count": 6
+    },
+    {
+      "word": "where",
+      "count": 6
+    },
+    {
+      "word": "when",
+      "count": 6
+    },
+    {
+      "word": "hear",
+      "count": 6
+    },
+    {
+      "word": "ok",
+      "count": 6
+    },
+    {
+      "word": "make",
+      "count": 6
+    },
+    {
+      "word": "haw",
+      "count": 6
+    },
+    {
+      "word": "morning",
+      "count": 6
+    },
+    {
+      "word": "by",
+      "count": 5
+    },
+    {
+      "word": "things",
+      "count": 5
+    },
+    {
+      "word": "even",
+      "count": 5
+    },
+    {
+      "word": "help",
+      "count": 5
+    },
+    {
+      "word": "great",
+      "count": 5
+    },
+    {
+      "word": "sarah",
+      "count": 5
+    },
+    {
+      "word": "had",
+      "count": 5
+    },
+    {
+      "word": "very",
+      "count": 5
+    },
+    {
+      "word": "little",
+      "count": 5
+    },
+    {
+      "word": "robot",
+      "count": 5
+    },
+    {
+      "word": "cops",
+      "count": 5
+    },
+    {
+      "word": "chief",
+      "count": 5
+    },
+    {
+      "word": "better",
+      "count": 5
+    },
+    {
+      "word": "made",
+      "count": 5
+    },
+    {
+      "word": "see",
+      "count": 5
+    },
+    {
+      "word": "down",
+      "count": 5
+    },
+    {
+      "word": "go",
+      "count": 5
+    },
+    {
+      "word": "yourself",
+      "count": 5
+    },
+    {
+      "word": "flip-o-rama",
+      "count": 5
+    },
+    {
+      "word": "his",
+      "count": 5
+    },
+    {
+      "word": "misfit",
+      "count": 5
+    },
+    {
+      "word": "much",
+      "count": 5
+    },
+    {
+      "word": "dogs",
+      "count": 5
+    },
+    {
+      "word": "joke",
+      "count": 5
+    },
+    {
+      "word": "keep",
+      "count": 5
+    },
+    {
+      "word": "living",
+      "count": 5
+    },
+    {
+      "word": "sad",
+      "count": 4
+    },
+    {
+      "word": "next",
+      "count": 4
+    },
+    {
+      "word": "misfits",
+      "count": 4
+    },
+    {
+      "word": "people",
+      "count": 4
+    },
+    {
+      "word": "can",
+      "count": 4
+    },
+    {
+      "word": "into",
+      "count": 4
+    },
+    {
+      "word": "an",
+      "count": 4
+    },
+    {
+      "word": "their",
+      "count": 4
+    },
+    {
+      "word": "looks",
+      "count": 4
+    },
+    {
+      "word": "special",
+      "count": 4
+    },
+    {
+      "word": "trying",
+      "count": 4
+    },
+    {
+      "word": "wanna",
+      "count": 4
+    },
+    {
+      "word": "supa",
+      "count": 4
+    },
+    {
+      "word": "buddies",
+      "count": 4
+    },
+    {
+      "word": "maybe",
+      "count": 4
+    },
+    {
+      "word": "movie",
+      "count": 4
+    },
+    {
+      "word": "clay",
+      "count": 4
+    },
+    {
+      "word": "claymation",
+      "count": 4
+    },
+    {
+      "word": "try",
+      "count": 4
+    },
+    {
+      "word": "giant",
+      "count": 4
+    },
+    {
+      "word": "folks",
+      "count": 4
+    },
+    {
+      "word": "wait",
+      "count": 4
+    },
+    {
+      "word": "who",
+      "count": 4
+    },
+    {
+      "word": "as",
+      "count": 4
+    },
+    {
+      "word": "save",
+      "count": 4
+    },
+    {
+      "word": "always",
+      "count": 4
+    },
+    {
+      "word": "other",
+      "count": 4
+    },
+    {
+      "word": "costume",
+      "count": 4
+    },
+    {
+      "word": "italian",
+      "count": 4
+    },
+    {
+      "word": "crook",
+      "count": 4
+    },
+    {
+      "word": "top",
+      "count": 4
+    },
+    {
+      "word": "factory",
+      "count": 4
+    },
+    {
+      "word": "zuzu",
+      "count": 4
+    },
+    {
+      "word": "please",
+      "count": 4
+    },
+    {
+      "word": "fire",
+      "count": 4
+    },
+    {
+      "word": "george",
+      "count": 3
+    },
+    {
+      "word": "harold",
+      "count": 3
+    },
+    {
+      "word": "story",
+      "count": 3
+    },
+    {
+      "word": "two",
+      "count": 3
+    },
+    {
+      "word": "worse",
+      "count": 3
+    },
+    {
+      "word": "happened",
+      "count": 3
+    },
+    {
+      "word": "picture",
+      "count": 3
+    },
+    {
+      "word": "hatoff",
+      "count": 3
+    },
+    {
+      "word": "draw",
+      "count": 3
+    },
+    {
+      "word": "old",
+      "count": 3
+    },
+    {
+      "word": "another",
+      "count": 3
+    },
+    {
+      "word": "cop",
+      "count": 3
+    },
+    {
+      "word": "change",
+      "count": 3
+    },
+    {
+      "word": "three",
+      "count": 3
+    },
+    {
+      "word": "came",
+      "count": 3
+    },
+    {
+      "word": "call",
+      "count": 3
+    },
+    {
+      "word": "bub",
+      "count": 3
+    },
+    {
+      "word": "them",
+      "count": 3
+    },
+    {
+      "word": "would",
+      "count": 3
+    },
+    {
+      "word": "job",
+      "count": 3
+    },
+    {
+      "word": "aw",
+      "count": 3
+    },
+    {
+      "word": "perfect",
+      "count": 3
+    },
+    {
+      "word": "everybody",
+      "count": 3
+    },
+    {
+      "word": "computer",
+      "count": 3
+    },
+    {
+      "word": "heard",
+      "count": 3
+    },
+    {
+      "word": "c'mon",
+      "count": 3
+    },
+    {
+      "word": "first",
+      "count": 3
+    },
+    {
+      "word": "guess",
+      "count": 3
+    },
+    {
+      "word": "home",
+      "count": 3
+    },
+    {
+      "word": "right",
+      "count": 3
+    },
+    {
+      "word": "gang",
+      "count": 3
+    }
+  ]
+}

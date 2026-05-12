@@ -1,0 +1,813 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Dog Man: Brawl of the Wild · Grade 1 Teaching Guide</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bangers&family=Fredoka:wght@400;500;600;700&family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root {
+  --red: #E53935;
+  --blue: #1E88E5;
+  --yellow: #FDD835;
+  --green: #43A047;
+  --orange: #FB8C00;
+  --purple: #8E24AA;
+  --dark: #212121;
+  --light: #FAFAFA;
+  --paper: #FFF8E1;
+  --halftone: radial-gradient(circle, rgba(0,0,0,0.08) 1px, transparent 1px);
+  --shadow-comic: 4px 4px 0 rgba(0,0,0,0.85);
+  --shadow-pop: 6px 6px 0 rgba(0,0,0,0.9);
+  --radius-comic: 12px 4px 12px 4px;
+  --border-comic: 3px solid #111;
+}
+
+* { margin: 0; padding: 0; box-sizing: border-box; }
+
+html { scroll-behavior: smooth; font-size: clamp(14px, 2vw, 18px); }
+
+body {
+  font-family: 'Nunito', sans-serif;
+  color: var(--dark);
+  background: var(--paper);
+  background-image:
+    var(--halftone);
+  background-size: 18px 18px;
+  line-height: 1.6;
+  overflow-x: hidden;
+}
+
+/* ── Navigation Dots ── */
+#nav-dots {
+  position: fixed;
+  right: clamp(8px, 2vw, 24px);
+  top: 50%;
+  transform: translateY(-50%);
+  z-index: 100;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+#nav-dots a {
+  width: 14px; height: 14px;
+  border-radius: 50%;
+  border: 2px solid #111;
+  background: #fff;
+  transition: all 0.2s;
+  text-indent: -9999px;
+  overflow: hidden;
+  box-shadow: 2px 2px 0 rgba(0,0,0,0.5);
+}
+#nav-dots a:hover,
+#nav-dots a.active {
+  background: var(--yellow);
+  transform: scale(1.4);
+  box-shadow: 3px 3px 0 rgba(0,0,0,0.7);
+}
+
+/* ── Hero ── */
+.hero {
+  min-height: 100vh;
+  display: flex; flex-direction: column; align-items: center; justify-content: center;
+  text-align: center;
+  padding: 2rem;
+  position: relative;
+  overflow: hidden;
+  background: linear-gradient(135deg, #FFF176 0%, #FFB74D 30%, #E53935 70%, #8E24AA 100%);
+}
+.hero::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: repeating-linear-gradient(0deg, transparent, transparent 8px, rgba(0,0,0,0.03) 8px, rgba(0,0,0,0.03) 16px);
+  pointer-events: none;
+}
+.hero::after {
+  content: '';
+  position: absolute;
+  bottom: 0; left: 0; right: 0; height: 60px;
+  background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1200 60'%3E%3Cpath d='M0,30 C150,50 300,10 450,30 C600,50 750,10 900,30 C1050,50 1200,10 1200,20 L1200,60 L0,60 Z' fill='%23FFF8E1'/%3E%3C/svg%3E") no-repeat bottom/cover;
+}
+.hero-tag {
+  font-family: 'Bangers', cursive;
+  font-size: clamp(1rem, 3vw, 1.6rem);
+  letter-spacing: 0.15em;
+  text-transform: uppercase;
+  color: #fff;
+  background: #111;
+  padding: 0.3em 1em;
+  border-radius: 99px;
+  transform: rotate(-2deg);
+  box-shadow: var(--shadow-pop);
+  margin-bottom: 1.5rem;
+  animation: popIn 0.5s 0.1s both;
+}
+.hero h1 {
+  font-family: 'Bangers', cursive;
+  font-size: clamp(2.8rem, 8vw, 6rem);
+  color: #fff;
+  text-shadow: 4px 4px 0 #111, 6px 6px 0 rgba(0,0,0,0.2);
+  letter-spacing: 0.02em;
+  line-height: 1.05;
+  max-width: 800px;
+  animation: popIn 0.5s 0.2s both;
+}
+.hero h1 span { color: var(--yellow); text-shadow: 4px 4px 0 #111, 6px 6px 0 rgba(0,0,0,0.2); }
+.hero-sub {
+  font-family: 'Fredoka', sans-serif;
+  font-size: clamp(1.1rem, 2.5vw, 1.5rem);
+  color: rgba(255,255,255,0.95);
+  margin-top: 1rem;
+  animation: popIn 0.5s 0.3s both;
+}
+.hero .paw-badge {
+  display: inline-flex; gap: 0.5rem; margin-top: 2rem;
+  flex-wrap: wrap; justify-content: center;
+  animation: popIn 0.5s 0.4s both;
+}
+.hero .paw-badge span {
+  font-family: 'Fredoka', sans-serif;
+  font-weight: 600;
+  background: #fff;
+  color: #111;
+  padding: 0.4em 1em;
+  border-radius: 99px;
+  border: var(--border-comic);
+  box-shadow: var(--shadow-comic);
+  font-size: 0.9rem;
+}
+.hero .scroll-hint {
+  position: absolute; bottom: 80px;
+  font-size: 2rem; animation: bounce 1.5s infinite; color: #fff;
+}
+
+/* ── Section shared styles ── */
+section {
+  padding: clamp(3rem, 8vw, 6rem) clamp(1rem, 5vw, 2rem);
+  max-width: 1000px;
+  margin: 0 auto;
+  opacity: 0;
+  transform: translateY(30px);
+  transition: opacity 0.6s, transform 0.6s;
+}
+section.visible { opacity: 1; transform: translateY(0); }
+
+.section-header {
+  text-align: center;
+  margin-bottom: 3rem;
+}
+.section-num {
+  font-family: 'Bangers', cursive;
+  font-size: clamp(3rem, 6vw, 5rem);
+  color: var(--yellow);
+  text-shadow: 4px 4px 0 #111;
+  line-height: 1;
+  display: block;
+}
+.section-header h2 {
+  font-family: 'Bangers', cursive;
+  font-size: clamp(2rem, 5vw, 3.5rem);
+  letter-spacing: 0.03em;
+  color: #111;
+  margin-top: 0.2rem;
+}
+.section-header p {
+  font-family: 'Fredoka', sans-serif;
+  color: #555;
+  margin-top: 0.5rem;
+  font-size: 1.1rem;
+}
+
+/* ── Book Overview ── */
+#overview { background: transparent; }
+.stat-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+  gap: 1.5rem;
+  margin-top: 2rem;
+}
+.stat-card {
+  background: #fff;
+  border: var(--border-comic);
+  border-radius: var(--radius-comic);
+  box-shadow: var(--shadow-comic);
+  padding: 1.5rem;
+  text-align: center;
+  transition: transform 0.2s;
+}
+.stat-card:hover { transform: translateY(-4px) rotate(1deg); }
+.stat-card .stat-num {
+  font-family: 'Bangers', cursive;
+  font-size: 2.8rem;
+  color: var(--red);
+  line-height: 1;
+}
+.stat-card:nth-child(2) .stat-num { color: var(--blue); }
+.stat-card:nth-child(3) .stat-num { color: var(--green); }
+.stat-card:nth-child(4) .stat-num { color: var(--orange); }
+.stat-card .stat-label {
+  font-family: 'Fredoka', sans-serif;
+  font-weight: 500;
+  color: #666;
+  margin-top: 0.3rem;
+}
+
+/* ── Characters ── */
+#characters { background: #fff; }
+.char-grid {
+  display: flex; flex-wrap: wrap; gap: 1rem; justify-content: center;
+}
+.char-chip {
+  font-family: 'Fredoka', sans-serif;
+  font-weight: 600;
+  background: #fff;
+  border: var(--border-comic);
+  border-radius: 99px;
+  padding: 0.6em 1.4em;
+  box-shadow: 3px 3px 0 rgba(0,0,0,0.7);
+  transition: all 0.2s;
+  display: inline-flex; align-items: center; gap: 0.5em;
+}
+.char-chip:hover {
+  transform: translateY(-3px) rotate(-3deg);
+  box-shadow: 5px 5px 0 rgba(0,0,0,0.8);
+  background: var(--yellow);
+}
+.char-chip .count {
+  background: var(--red); color: #fff;
+  border-radius: 50%; width: 28px; height: 28px;
+  display: inline-flex; align-items: center; justify-content: center;
+  font-size: 0.75rem;
+  border: 2px solid #111;
+}
+
+/* ── Vocabulary Table ── */
+#vocabulary { background: transparent; }
+.vocab-table-wrap {
+  overflow-x: auto;
+  border: var(--border-comic);
+  border-radius: var(--radius-comic);
+  box-shadow: var(--shadow-comic);
+  background: #fff;
+}
+.vocab-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.95rem;
+}
+.vocab-table th {
+  font-family: 'Bangers', cursive;
+  font-size: 1.3rem;
+  letter-spacing: 0.05em;
+  background: #111;
+  color: #fff;
+  padding: 0.8em 0.5em;
+  text-align: left;
+  padding-left: 1em;
+}
+.vocab-table td {
+  padding: 0.6em 0.5em;
+  border-bottom: 1px dashed #ddd;
+  vertical-align: middle;
+}
+.vocab-table td:first-child { padding-left: 1em; }
+.vocab-table tr:nth-child(even) { background: #FFF9C4; }
+.vocab-table tr:hover { background: var(--yellow); }
+.vocab-table .rank {
+  font-family: 'Bangers', cursive;
+  font-size: 1.3rem;
+  color: var(--red);
+  width: 3em;
+}
+.vocab-table .word {
+  font-family: 'Fredoka', sans-serif;
+  font-weight: 600;
+  font-size: 1.05rem;
+}
+.vocab-table .count-badge {
+  display: inline-block;
+  background: #111;
+  color: #fff;
+  border-radius: 99px;
+  padding: 0.15em 0.7em;
+  font-weight: 700;
+  font-size: 0.8rem;
+}
+.vocab-table .type-badge {
+  display: inline-block;
+  font-size: 0.7rem;
+  padding: 0.2em 0.6em;
+  border-radius: 99px;
+  border: 1.5px solid #ccc;
+  color: #666;
+}
+
+/* ── Sight Words ── */
+#sightwords { background: #fff; }
+.sw-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(120px, 1fr));
+  gap: 0.6rem;
+}
+.sw-item {
+  font-family: 'Fredoka', sans-serif;
+  background: #fff;
+  border: 2px solid #111;
+  border-radius: 8px;
+  padding: 0.5em 0.8em;
+  text-align: center;
+  box-shadow: 2px 2px 0 rgba(0,0,0,0.5);
+  transition: all 0.2s;
+}
+.sw-item:hover {
+  background: var(--green);
+  color: #fff;
+  transform: scale(1.08);
+  box-shadow: 4px 4px 0 rgba(0,0,0,0.7);
+}
+.sw-item .sw-word { font-weight: 700; font-size: 1rem; }
+.sw-item .sw-count { font-size: 0.7rem; opacity: 0.6; }
+
+/* ── Sample Sentences ── */
+#sentences { background: transparent; }
+.sentence-card {
+  background: #fff;
+  border: var(--border-comic);
+  border-radius: var(--radius-comic);
+  box-shadow: var(--shadow-comic);
+  padding: 1.5rem;
+  margin-bottom: 1.2rem;
+  transition: transform 0.2s;
+}
+.sentence-card:hover { transform: translateX(6px); }
+.sentence-card .sent-word {
+  display: inline-block;
+  font-family: 'Bangers', cursive;
+  font-size: 1.1rem;
+  background: var(--blue);
+  color: #fff;
+  padding: 0.2em 0.8em;
+  border-radius: 99px;
+  margin-bottom: 0.5rem;
+  border: 2px solid #111;
+}
+.sentence-card .sent-text {
+  font-family: 'Fredoka', sans-serif;
+  font-size: 1.05rem;
+  color: #333;
+  font-style: italic;
+}
+
+/* ── Discussion Questions ── */
+#discussion { background: #fff; }
+.dq-list {
+  list-style: none;
+  display: grid;
+  gap: 0.8rem;
+}
+.dq-list li {
+  background: #fff;
+  border: 2px solid #111;
+  border-radius: var(--radius-comic);
+  padding: 1rem 1.2rem;
+  box-shadow: 3px 3px 0 rgba(0,0,0,0.5);
+  font-family: 'Fredoka', sans-serif;
+  font-weight: 500;
+  font-size: 1rem;
+  display: flex; align-items: center; gap: 0.8em;
+  transition: all 0.2s;
+}
+.dq-list li:hover {
+  background: var(--orange);
+  color: #fff;
+  transform: translateX(5px);
+  box-shadow: 5px 5px 0 rgba(0,0,0,0.7);
+}
+.dq-list .dq-num {
+  font-family: 'Bangers', cursive;
+  font-size: 1.6rem;
+  min-width: 1.5em;
+  text-align: center;
+  flex-shrink: 0;
+}
+
+/* ── Activity Ideas ── */
+#activities { background: transparent; padding-bottom: 6rem; }
+.activity-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 1.5rem;
+}
+.activity-card {
+  background: #fff;
+  border: var(--border-comic);
+  border-radius: var(--radius-comic);
+  box-shadow: var(--shadow-comic);
+  padding: 1.5rem;
+  transition: all 0.25s;
+}
+.activity-card:hover {
+  transform: translateY(-6px) rotate(1deg);
+  box-shadow: 8px 8px 0 rgba(0,0,0,0.85);
+}
+.activity-card .act-icon {
+  font-size: 2.5rem;
+  line-height: 1;
+  margin-bottom: 0.5rem;
+}
+.activity-card h4 {
+  font-family: 'Bangers', cursive;
+  font-size: 1.4rem;
+  letter-spacing: 0.03em;
+  margin-bottom: 0.3rem;
+}
+.activity-card p {
+  font-size: 0.9rem;
+  color: #555;
+}
+
+/* ── Footer ── */
+footer {
+  text-align: center;
+  padding: 3rem 1rem;
+  background: #111;
+  color: #fff;
+}
+footer p { font-family: 'Fredoka', sans-serif; opacity: 0.8; }
+footer .paw { font-size: 1.5rem; }
+
+/* ── Animations ── */
+@keyframes popIn {
+  0% { transform: scale(0.8); opacity: 0; }
+  70% { transform: scale(1.05); }
+  100% { transform: scale(1); opacity: 1; }
+}
+@keyframes bounce {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(12px); }
+}
+
+/* ── Print Styles ── */
+@media print {
+  #nav-dots, .hero::before, .hero::after, .hero .scroll-hint { display: none; }
+  .hero { min-height: auto; padding: 2rem 1rem; background: none !important; }
+  .hero h1 { color: #111; text-shadow: none; font-size: 2.5rem; }
+  .hero h1 span { color: #111; text-shadow: none; }
+  .hero-tag { box-shadow: none; }
+  .hero-sub { color: #555; }
+  section { opacity: 1; transform: none; page-break-inside: avoid; }
+  body { background: #fff; }
+  .stat-card, .char-chip, .sentence-card, .activity-card, .dq-list li { box-shadow: none; }
+}
+
+/* ── Responsive ── */
+@media (max-width: 600px) {
+  #nav-dots { right: 4px; gap: 6px; }
+  #nav-dots a { width: 10px; height: 10px; }
+  .vocab-table { font-size: 0.8rem; }
+  .vocab-table th { font-size: 1rem; }
+  .stat-grid { grid-template-columns: repeat(2, 1fr); }
+  .sw-grid { grid-template-columns: repeat(auto-fill, minmax(90px, 1fr)); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  * { animation-duration: 0.01ms !important; }
+}
+</style>
+</head>
+<body>
+
+<!-- Navigation -->
+<nav id="nav-dots" aria-label="Section navigation">
+  <a href="#overview" title="Book Overview">Overview</a>
+  <a href="#characters" title="Characters">Characters</a>
+  <a href="#vocabulary" title="Vocabulary">Vocabulary</a>
+  <a href="#sightwords" title="Sight Words">Sight Words</a>
+  <a href="#sentences" title="Sample Sentences">Sentences</a>
+  <a href="#discussion" title="Discussion Questions">Discussion</a>
+  <a href="#activities" title="Activities">Activities</a>
+</nav>
+
+<!-- Hero -->
+<header class="hero">
+  <div class="hero-tag">Grade 1 Teaching Guide</div>
+  <h1>Dog Man<br><span>Brawl of the Wild</span></h1>
+  <p class="hero-sub">Vocabulary · Sight Words · Activities for Beginning Readers</p>
+  <div class="paw-badge">
+    <span>By Dav Pilkey</span>
+    <span>3,235 words</span>
+    <span>907 unique</span>
+    <span>Ages 6-7</span>
+  </div>
+  <div class="scroll-hint">&#x1F415;</div>
+</header>
+
+<!-- Section 1: Book Overview -->
+<section id="overview">
+  <div class="section-header">
+    <span class="section-num">01</span>
+    <h2>Book Overview</h2>
+    <p>Key facts about the book and its text</p>
+  </div>
+  <div class="stat-grid">
+    <div class="stat-card">
+      <div class="stat-num">3,235</div>
+      <div class="stat-label">Total Words Found</div>
+    </div>
+    <div class="stat-card">
+      <div class="stat-num">907</div>
+      <div class="stat-label">Unique Words</div>
+    </div>
+    <div class="stat-card">
+      <div class="stat-num">4.1</div>
+      <div class="stat-label">Avg. Letters per Word</div>
+    </div>
+    <div class="stat-card">
+      <div class="stat-num">168</div>
+      <div class="stat-label">Dolch Sight Words Found</div>
+    </div>
+  </div>
+  <p style="text-align:center;margin-top:2rem;font-family:'Fredoka',sans-serif;color:#666;">
+    A hilarious graphic novel perfect for first-grade readers. Packed with sight words, simple dialogue, and laugh-out-loud storytelling.
+  </p>
+</section>
+
+<!-- Section 2: Characters -->
+<section id="characters">
+  <div class="section-header">
+    <span class="section-num">02</span>
+    <h2>Who's Who?</h2>
+    <p>Main characters and how often they appear</p>
+  </div>
+  <div class="char-grid" id="char-grid"></div>
+</section>
+
+<!-- Section 3: Top Vocabulary -->
+<section id="vocabulary">
+  <div class="section-header">
+    <span class="section-num">03</span>
+    <h2>Top 50 Words</h2>
+    <p>Most common content words (stop words removed)</p>
+  </div>
+  <div class="vocab-table-wrap">
+    <table class="vocab-table">
+      <thead>
+        <tr><th>#</th><th>Word</th><th>Count</th><th>Type</th></tr>
+      </thead>
+      <tbody id="vocab-tbody"></tbody>
+    </table>
+  </div>
+</section>
+
+<!-- Section 4: Sight Words -->
+<section id="sightwords">
+  <div class="section-header">
+    <span class="section-num">04</span>
+    <h2>Sight Words in This Book</h2>
+    <p>Dolch high-frequency words your first grader will practice</p>
+  </div>
+  <div class="sw-grid" id="sw-grid"></div>
+</section>
+
+<!-- Section 5: Sample Sentences -->
+<section id="sentences">
+  <div class="section-header">
+    <span class="section-num">05</span>
+    <h2>From the Book</h2>
+    <p>Real sentences featuring the top vocabulary words</p>
+  </div>
+  <div id="sentences-container"></div>
+</section>
+
+<!-- Section 6: Discussion Questions -->
+<section id="discussion">
+  <div class="section-header">
+    <span class="section-num">06</span>
+    <h2>Let's Talk About It!</h2>
+    <p>Questions to spark conversation after reading</p>
+  </div>
+  <ol class="dq-list">
+    <li><span class="dq-num">1</span> Who is your favorite character in the book? Why do you like them?</li>
+    <li><span class="dq-num">2</span> Petey tries really hard to be good. Have you ever tried hard to do something?</li>
+    <li><span class="dq-num">3</span> The book says "everybody feels like a misfit." What does that mean to you?</li>
+    <li><span class="dq-num">4</span> Dog Man's friends saved him from jail. Why are friends important?</li>
+    <li><span class="dq-num">5</span> What was the funniest part of the story? Can you draw it?</li>
+    <li><span class="dq-num">6</span> How does the Flip-O-Rama work? Can you explain it in your own words?</li>
+    <li><span class="dq-num">7</span> The FLEAS caused trouble in the story. What would YOU do if you met them?</li>
+    <li><span class="dq-num">8</span> "If you don't challenge yourself to grow, what's the point?" — What do you want to get better at?</li>
+    <li><span class="dq-num">9</span> How did the pictures help you understand the story?</li>
+    <li><span class="dq-num">10</span> If you could write the next Dog Man book, what would happen?</li>
+  </ol>
+</section>
+
+<!-- Section 7: Activities -->
+<section id="activities">
+  <div class="section-header">
+    <span class="section-num">07</span>
+    <h2>Classroom Activities</h2>
+    <p>Fun projects to bring the book to life</p>
+  </div>
+  <div class="activity-grid">
+    <div class="activity-card">
+      <div class="act-icon">&#x1F50D;</div>
+      <h4>Sight Word Hunt</h4>
+      <p>Print out the top 20 sight words and have kids circle them in the book with sticky notes.</p>
+    </div>
+    <div class="activity-card">
+      <div class="act-icon">&#x270D;&#xFE0F;</div>
+      <h4>Draw Your Hero</h4>
+      <p>Kids draw Dog Man or Petey and write one sentence describing their character.</p>
+    </div>
+    <div class="activity-card">
+      <div class="act-icon">&#x1F3AD;</div>
+      <h4>Reader's Theater</h4>
+      <p>Assign roles (Dog Man, Petey, 80-HD, Sarah) and act out a scene from the book.</p>
+    </div>
+    <div class="activity-card">
+      <div class="act-icon">&#x1F4DD;</div>
+      <h4>Comic Strip Creator</h4>
+      <p>Using the top 10 vocabulary words, kids create their own 3-panel comic strip.</p>
+    </div>
+    <div class="activity-card">
+      <div class="act-icon">&#x1F3B2;</div>
+      <h4>Sight Word Bingo</h4>
+      <p>Play Bingo using the sight words found in this book. Winner picks the next read-aloud!</p>
+    </div>
+    <div class="activity-card">
+      <div class="act-icon">&#x1F4D6;</div>
+      <h4>Word Detective</h4>
+      <p>Choose 5 new words from the vocabulary list. Find them in the book and count how many times they appear.</p>
+    </div>
+    <div class="activity-card">
+      <div class="act-icon">&#x1F3A8;</div>
+      <h4>Character Puppets</h4>
+      <p>Make paper bag puppets of the characters and put on a puppet show retelling the story.</p>
+    </div>
+    <div class="activity-card">
+      <div class="act-icon">&#x1F4DA;</div>
+      <h4>Build a Word Wall</h4>
+      <p>Create a classroom "Dog Man Word Wall" with the top 30 vocabulary words, adding new ones each week.</p>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <p class="paw">&#x1F436; &#x1F431; &#x1F916;</p>
+  <p>Teaching Guide automatically generated from Dog Man: Brawl of the Wild</p>
+  <p style="font-size:0.8rem;margin-top:0.5rem;">Made for first-grade classrooms · All characters &copy; Dav Pilkey</p>
+</footer>
+
+<script>
+// ── Load Data ──
+const DATA = {
+  vocabulary: [
+    {"rank":1,"word":"dog","count":43,"type":"Common Word"},{"rank":2,"word":"man","count":39,"type":"Common Word"},
+    {"rank":3,"word":"hey","count":26,"type":"Common Word"},{"rank":4,"word":"get","count":18,"type":"Common Word"},
+    {"rank":5,"word":"got","count":15,"type":"Common Word"},{"rank":6,"word":"good","count":13,"type":"Common Word"},
+    {"rank":7,"word":"gonna","count":12,"type":"Common Word"},{"rank":8,"word":"80-hd","count":12,"type":"Common Word"},
+    {"rank":9,"word":"well","count":11,"type":"Common Word"},{"rank":10,"word":"let","count":11,"type":"Common Word"},
+    {"rank":11,"word":"look","count":10,"type":"Common Word"},{"rank":12,"word":"last","count":10,"type":"Common Word"},
+    {"rank":13,"word":"like","count":10,"type":"Common Word"},{"rank":14,"word":"meanwhile","count":10,"type":"Common Word"},
+    {"rank":15,"word":"guys","count":10,"type":"Common Word"},{"rank":16,"word":"cat","count":9,"type":"Common Word"},
+    {"rank":17,"word":"know","count":9,"type":"Common Word"},{"rank":18,"word":"never","count":9,"type":"Common Word"},
+    {"rank":19,"word":"time","count":9,"type":"Common Word"},{"rank":20,"word":"petey","count":9,"type":"Common Word"},
+    {"rank":21,"word":"come","count":9,"type":"Common Word"},{"rank":22,"word":"big","count":9,"type":"Common Word"},
+    {"rank":23,"word":"papa","count":9,"type":"Common Word"},{"rank":24,"word":"new","count":8,"type":"Common Word"},
+    {"rank":25,"word":"us","count":8,"type":"Common Word"},{"rank":26,"word":"ever","count":8,"type":"Common Word"},
+    {"rank":27,"word":"one","count":8,"type":"Common Word"},{"rank":28,"word":"night","count":8,"type":"Common Word"},
+    {"rank":29,"word":"bad","count":8,"type":"Common Word"},{"rank":30,"word":"kid","count":8,"type":"Common Word"},
+    {"rank":31,"word":"guy","count":7,"type":"Common Word"},{"rank":32,"word":"stuff","count":7,"type":"Common Word"},
+    {"rank":33,"word":"jail","count":7,"type":"Common Word"},{"rank":34,"word":"back","count":7,"type":"Common Word"},
+    {"rank":35,"word":"really","count":7,"type":"Common Word"},{"rank":36,"word":"fleas","count":7,"type":"Common Word"},
+    {"rank":37,"word":"said","count":7,"type":"Common Word"},{"rank":38,"word":"ca","count":7,"type":"Common Word"},
+    {"rank":39,"word":"take","count":7,"type":"Common Word"},{"rank":40,"word":"oh","count":7,"type":"Common Word"},
+    {"rank":41,"word":"spray","count":7,"type":"Common Word"},{"rank":42,"word":"buncha","count":6,"type":"Common Word"},
+    {"rank":43,"word":"news","count":6,"type":"Common Word"},{"rank":44,"word":"book","count":6,"type":"Common Word"},
+    {"rank":45,"word":"ready","count":6,"type":"Common Word"},{"rank":46,"word":"hear","count":6,"type":"Common Word"},
+    {"rank":47,"word":"ok","count":6,"type":"Common Word"},{"rank":48,"word":"make","count":6,"type":"Common Word"},
+    {"rank":49,"word":"haw","count":6,"type":"Common Word"},{"rank":50,"word":"morning","count":6,"type":"Common Word"}
+  ],
+  sightWords: [
+    {"word":"you","count":125},{"word":"the","count":113},{"word":"is","count":98},{"word":"and","count":74},
+    {"word":"it","count":63},{"word":"to","count":60},{"word":"not","count":54},{"word":"are","count":49},
+    {"word":"of","count":45},{"word":"we","count":41},{"word":"do","count":41},{"word":"that","count":32},
+    {"word":"this","count":31},{"word":"in","count":28},{"word":"be","count":28},{"word":"have","count":27},
+    {"word":"up","count":26},{"word":"for","count":24},{"word":"he","count":23},{"word":"what","count":23},
+    {"word":"they","count":22},{"word":"but","count":21},{"word":"will","count":20},{"word":"my","count":19},
+    {"word":"get","count":18},{"word":"was","count":18},{"word":"all","count":16},{"word":"now","count":15},
+    {"word":"just","count":15},{"word":"were","count":15},{"word":"your","count":15},{"word":"out","count":15},
+    {"word":"there","count":15},{"word":"got","count":15},{"word":"too","count":14},{"word":"me","count":13},
+    {"word":"so","count":13},{"word":"on","count":13},{"word":"am","count":13},{"word":"good","count":13},
+    {"word":"with","count":12},{"word":"well","count":11},{"word":"because","count":11},{"word":"from","count":11},
+    {"word":"at","count":11},{"word":"let","count":11},{"word":"like","count":10},{"word":"did","count":10},
+    {"word":"look","count":10},{"word":"again","count":9}
+  ],
+  characters: [
+    {"name":"Dog","count":43},{"name":"Man","count":39},{"name":"Petey","count":9},
+    {"name":"Cat","count":9},{"name":"Big","count":9},{"name":"Kid","count":8},
+    {"name":"Fleas","count":7},{"name":"Sarah","count":5},{"name":"Chief","count":5},
+    {"name":"Zuzu","count":4},{"name":"George","count":3},{"name":"Phil","count":3},
+    {"name":"Bub","count":3},{"name":"Hatoff","count":3},{"name":"Harold","count":3},
+    {"name":"Crunky","count":2},{"name":"Yolay","count":2},{"name":"Jim","count":2},
+    {"name":"Piggy","count":2}
+  ],
+  sentences: [
+    {"word":"dog","sentence":"Dog Man: The Major Motion Picture"},
+    {"word":"man","sentence":"and it inspired us to write a NEW Dog Man novel!"},
+    {"word":"hey","sentence":"They both got hurt in an explosion!"},
+    {"word":"get","sentence":"So get ready for another epic tale of glorious goofiness!"},
+    {"word":"got","sentence":"You got a special job!"},
+    {"word":"good","sentence":"Petey (very good-hearted) is beginning to change..."},
+    {"word":"gonna","sentence":"We're George and Harold, and we're gonna convert this recap into a comic!"},
+    {"word":"80-hd","sentence":"and their remarkable robot pal, 80-HD."}
+  ]
+};
+
+// ── Render Characters ──
+(function renderChars() {
+  const colors = ['var(--red)','var(--blue)','var(--green)','var(--orange)','var(--purple)'];
+  const grid = document.getElementById('char-grid');
+  DATA.characters.forEach((c, i) => {
+    const el = document.createElement('span');
+    el.className = 'char-chip';
+    el.style.background = colors[i % colors.length];
+    el.style.color = '#fff';
+    el.innerHTML = `${c.name}<span class="count">${c.count}</span>`;
+    grid.appendChild(el);
+  });
+})();
+
+// ── Render Vocabulary Table ──
+(function renderVocab() {
+  const tbody = document.getElementById('vocab-tbody');
+  const typeMap = {
+    'dog':'Noun','man':'Noun','hey':'Exclamation','get':'Verb','got':'Verb',
+    'good':'Adjective','gonna':'Verb','80-hd':'Character','well':'Adverb',
+    'let':'Verb','look':'Verb','last':'Adjective','like':'Verb','meanwhile':'Adverb',
+    'guys':'Noun','cat':'Noun','know':'Verb','never':'Adverb','time':'Noun',
+    'petey':'Character','come':'Verb','big':'Adjective','papa':'Noun','new':'Adjective',
+    'us':'Pronoun','ever':'Adverb','one':'Number','night':'Noun','bad':'Adjective',
+    'kid':'Noun','guy':'Noun','stuff':'Noun','jail':'Noun','back':'Adverb',
+    'really':'Adverb','fleas':'Character','said':'Verb','ca':'Verb','take':'Verb',
+    'oh':'Exclamation','spray':'Noun','buncha':'Noun','news':'Noun','book':'Noun',
+    'ready':'Adjective','hear':'Verb','ok':'Exclamation','make':'Verb','haw':'Exclamation',
+    'morning':'Noun'
+  };
+  DATA.vocabulary.forEach(v => {
+    const tr = document.createElement('tr');
+    const t = typeMap[v.word] || 'Common Word';
+    tr.innerHTML = `<td class="rank">${v.rank}</td><td class="word">${v.word}</td><td><span class="count-badge">${v.count}</span></td><td><span class="type-badge">${t}</span></td>`;
+    tbody.appendChild(tr);
+  });
+})();
+
+// ── Render Sight Words ──
+(function renderSW() {
+  const grid = document.getElementById('sw-grid');
+  const max = DATA.sightWords[0].count;
+  DATA.sightWords.forEach(sw => {
+    const el = document.createElement('div');
+    el.className = 'sw-item';
+    const size = 0.8 + (sw.count / max) * 0.8;
+    el.style.fontSize = `${size}rem`;
+    el.innerHTML = `<div class="sw-word">${sw.word}</div><div class="sw-count">x${sw.count}</div>`;
+    grid.appendChild(el);
+  });
+})();
+
+// ── Render Sample Sentences ──
+(function renderSentences() {
+  const container = document.getElementById('sentences-container');
+  DATA.sentences.forEach(s => {
+    const div = document.createElement('div');
+    div.className = 'sentence-card';
+    div.innerHTML = `<span class="sent-word">${s.word}</span><p class="sent-text">"${s.sentence}"</p>`;
+    container.appendChild(div);
+  });
+})();
+
+// ── Scroll Spy + Reveal ──
+(function scrollSpy() {
+  const sections = document.querySelectorAll('section');
+  const navLinks = document.querySelectorAll('#nav-dots a');
+  const observer = new IntersectionObserver(entries => {
+    entries.forEach(entry => {
+      if (entry.isIntersecting) {
+        entry.target.classList.add('visible');
+        const id = entry.target.id;
+        navLinks.forEach(a => {
+          a.classList.toggle('active', a.getAttribute('href') === '#' + id);
+        });
+      }
+    });
+  }, { threshold: 0.2 });
+  sections.forEach(s => observer.observe(s));
+  // Show hero immediately
+  document.querySelector('.hero').style.opacity = '1';
+})();
+</script>
+</body>
+</html>

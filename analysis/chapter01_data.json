@@ -3,38 +3,228 @@
     "title": "Chapter 1: Two Messages",
     "pages": "13-28",
     "vocabulary": [
-      {"word": "delivery", "meaning": "递送，交付", "example": "Special delivery for Chief!"},
-      {"word": "chief", "meaning": "首领，局长", "example": "Special delivery for Chief!"},
-      {"word": "special", "meaning": "特别的，特殊的", "example": "I got a very special letter."},
-      {"word": "destroy", "meaning": "破坏，摧毁", "example": "Dog Man destroyed the letter!"},
-      {"word": "envelope", "meaning": "信封", "example": "They must have been in the bottom of the envelope."},
-      {"word": "track", "meaning": "追踪，记录", "example": "I made this chart to track my good behavior."},
-      {"word": "proud", "meaning": "自豪的，骄傲的", "example": "Aw, I'm so proud of you!"},
-      {"word": "personal", "meaning": "个人的，私人的", "example": "Personal space! Back off!"},
-      {"word": "weird", "meaning": "奇怪的", "example": "Hear about the weird dream I had last night?"},
-      {"word": "villain", "meaning": "反派，恶棍", "example": "Three new evil villains came to town."},
-      {"word": "remarkable", "meaning": "非凡的，卓越的", "example": "Their remarkable robot."},
-      {"word": "delicious", "meaning": "美味的", "example": "The marshmallow was so tender and delicious."}
+      {
+        "word": "delivery",
+        "meaning": "n. 递送，交付",
+        "example": "\"Special delivery for Chief!!!\""
+      },
+      {
+        "word": "chief",
+        "meaning": "n. 首领，局长",
+        "example": "\"Special delivery for Chief!!!\""
+      },
+      {
+        "word": "special",
+        "meaning": "adj. 特别的，特殊的",
+        "example": "\"I got a very special letter.\""
+      },
+      {
+        "word": "destroy",
+        "meaning": "v. 破坏，摧毁",
+        "example": "\"I got a very special letter and Dog Man destroyed it!\""
+      },
+      {
+        "word": "envelope",
+        "meaning": "n. 信封",
+        "example": "\"They must have been in the bottom of the envelope!!!\""
+      },
+      {
+        "word": "track",
+        "meaning": "v. 追踪，记录",
+        "example": "\"I made this chart to track my progress.\""
+      },
+      {
+        "word": "proud",
+        "meaning": "adj. 自豪的，骄傲的",
+        "example": "\"Aw, I'm so proud of you, Pete!!!\""
+      },
+      {
+        "word": "personal",
+        "meaning": "adj. 个人的，私人的",
+        "example": "\"Personal space, man! Hands off the merchandise!\""
+      },
+      {
+        "word": "weird",
+        "meaning": "adj. 奇怪的",
+        "example": "\"Hey, do ya wanna hear about the weird dream I had?\""
+      },
+      {
+        "word": "villain",
+        "meaning": "n. 反派，恶棍",
+        "example": "\"Recently, three new evil villains came to town.\""
+      },
+      {
+        "word": "remarkable",
+        "meaning": "adj. 非凡的，卓越的",
+        "example": "\"...and their remarkable robot pal, 80-HD.\""
+      },
+      {
+        "word": "delicious",
+        "meaning": "adj. 美味的",
+        "example": "\"It was so tender and fluffy and delicious...\""
+      }
     ],
     "phrases": [
-      {"phrase": "special delivery", "meaning": "专递，特别送达", "example": "Special delivery for Chief!"},
-      {"phrase": "get out", "meaning": "出去", "example": "Get out of here, big guy!"},
-      {"phrase": "try to be good", "meaning": "努力变好", "example": "I'm trying to be good, so I made this chart."},
-      {"phrase": "most of the time", "meaning": "大多数时候", "example": "Most of the time, they're a family."},
-      {"phrase": "personal space", "meaning": "个人空间", "example": "Personal space, man! Back off!"},
-      {"phrase": "wake up", "meaning": "醒来", "example": "I woke up and my pillow was gone!"},
-      {"phrase": "hear about", "meaning": "听说", "example": "Did you hear about the weird dream I had?"},
-      {"phrase": "back off", "meaning": "退后，让开", "example": "Personal space! Back off!"}
+      {
+        "phrase": "special delivery",
+        "meaning": "专递，特别送达",
+        "example": "\"Special delivery for Chief!!!\""
+      },
+      {
+        "phrase": "get out of here",
+        "meaning": "出去，滚开",
+        "example": "\"Get out of here, Big Jim!\""
+      },
+      {
+        "phrase": "try to be good",
+        "meaning": "努力变好",
+        "example": "\"Well, I'm trying to be good, so I made this chart.\""
+      },
+      {
+        "phrase": "most of the time",
+        "meaning": "大多数时候",
+        "example": "\"Most of the time, they're a family.\""
+      },
+      {
+        "phrase": "personal space",
+        "meaning": "个人空间",
+        "example": "\"Personal space, man! Hands off the merchandise!\""
+      },
+      {
+        "phrase": "wake up",
+        "meaning": "醒来",
+        "example": "\"...when I woke up, my pillow was gone!\""
+      },
+      {
+        "phrase": "hear about",
+        "meaning": "听说",
+        "example": "\"Hey, do ya wanna hear about the weird dream I had?\""
+      },
+      {
+        "phrase": "hands off",
+        "meaning": "手拿开，别碰",
+        "example": "\"Personal space, man! Hands off the merchandise!\""
+      }
     ],
     "sentences": [
-      {"english": "Special delivery for Chief!", "chinese": "局长的专递！"},
-      {"english": "Recently, three new evil villains came to town.", "chinese": "最近，三个新的邪恶反派来到了镇上。"},
-      {"english": "They call themselves 'The Fleas'.", "chinese": "他们自称'跳蚤们'。"},
-      {"english": "I got a very special letter and Dog Man destroyed it!", "chinese": "我收到一封非常特别的信，但Dog Man把它毁了！"},
-      {"english": "Well, I'm trying to be good, so I made this chart to track.", "chinese": "嗯，我在努力变好，所以我做了这个图表来记录。"},
-      {"english": "How long have you been good?", "chinese": "你变好多长时间了？"},
-      {"english": "Sixteen minutes! Aw, I'm so proud of you!", "chinese": "十六分钟！哇，我真为你骄傲！"},
-      {"english": "Get out! I thought you were trying to be nice?", "chinese": "出去！我以为你在努力变得友善？"}
+      {
+        "english": "Special delivery for Chief!!!",
+        "chinese": "局长的专递！！！"
+      },
+      {
+        "english": "Recently, three new evil villains came to town.",
+        "chinese": "最近，三个新的邪恶反派来到了镇上。"
+      },
+      {
+        "english": "They call themselves 'The Fleas'.",
+        "chinese": "他们自称'跳蚤们'。"
+      },
+      {
+        "english": "I got a very special letter and Dog Man destroyed it!",
+        "chinese": "我收到一封非常特别的信，但Dog Man把它毁了！"
+      },
+      {
+        "english": "Well, I'm trying to be good, so I made this chart to track my progress.",
+        "chinese": "嗯，我在努力变好，所以我做了这个图表来记录进度。"
+      },
+      {
+        "english": "Sixteen minutes! Aw, I'm so proud of you, Pete!!!",
+        "chinese": "十六分钟！哇，我真为你骄傲，Pete！"
+      },
+      {
+        "english": "Get out! I thought you were trying to be nice!",
+        "chinese": "出去！我以为你在努力变得友善！"
+      },
+      {
+        "english": "I said I was trying to be good, not nice! There's a difference!",
+        "chinese": "我说了我是在努力变好，不是变友善！这是有区别的！"
+      }
+    ],
+    "dialogues": [
+      {
+        "english": "Special delivery for Chief!",
+        "chinese": "局长的专递！"
+      },
+      {
+        "english": "Hey, Chief! You got a special, uh...",
+        "chinese": "嘿，局长！你有一个特别的，呃……"
+      },
+      {
+        "english": "You better knock next time ya come into my office!",
+        "chinese": "下次进我办公室最好敲门！"
+      },
+      {
+        "english": "We were doing important cop stuff!",
+        "chinese": "我们在做重要的警察工作！"
+      },
+      {
+        "english": "Gimme that! And do not slam the door.",
+        "chinese": "给我！还有别摔门。"
+      },
+      {
+        "english": "Chief! What happened?!",
+        "chinese": "局长！发生什么了？！"
+      },
+      {
+        "english": "I got a very special letter and Dog Man DESTROYED IT!",
+        "chinese": "我收到一封非常特别的信，但Dog Man把它毁了！"
+      },
+      {
+        "english": "Hey! It is from Yolay Caprese!",
+        "chinese": "嘿！是Yolay Caprese寄来的！"
+      },
+      {
+        "english": "We finally finished making the Dog Man Movie.",
+        "chinese": "我们终于完成了Dog Man电影的制作。"
+      },
+      {
+        "english": "But where are the tickets? They must have been in the bottom of the envelope!",
+        "chinese": "但票在哪里？它们一定在信封底部！"
+      },
+      {
+        "english": "Hiya, Petey! What are you doing?",
+        "chinese": "嘿，Petey！你在干嘛？"
+      },
+      {
+        "english": "Well, I am trying to be good, so I made this chart to track my progress.",
+        "chinese": "嗯，我在努力变好，所以我做了这个图表来记录进度。"
+      },
+      {
+        "english": "Sixteen minutes! Aw, I am so proud of you, Pete!",
+        "chinese": "十六分钟！哇，我真为你骄傲，Pete！"
+      },
+      {
+        "english": "Personal space, man! Hands off the merchandise!",
+        "chinese": "个人空间，老兄！别碰我的东西！"
+      },
+      {
+        "english": "Hey, do ya wanna hear about the weird dream I had last night?",
+        "chinese": "嘿，你想听我昨晚做的奇怪的梦吗？"
+      },
+      {
+        "english": "I dreamed I was eating a really, really, really big marshmallow.",
+        "chinese": "我梦见我在吃一个非常大、非常大、非常大的棉花糖。"
+      },
+      {
+        "english": "When I woke up, my pillow was gone!",
+        "chinese": "当我醒来时，我的枕头不见了！"
+      },
+      {
+        "english": "GET OUT OF HERE, BIG JIM!",
+        "chinese": "滚出去，Big Jim！"
+      },
+      {
+        "english": "I thought you were trying to be nice!",
+        "chinese": "我以为你在努力变得友善！"
+      },
+      {
+        "english": "I SAID I WAS TRYING TO BE GOOD, NOT NICE! There is a difference!",
+        "chinese": "我说了我在努力变好，不是变友善！这是有区别的！"
+      },
+      {
+        "english": "Dear Li l Petey, I am sorry I cannot C U today. I am a bad cat.",
+        "chinese": "亲爱的小Petey，抱歉今天不能见你。我是一只坏猫。"
+      }
     ]
   }
 }

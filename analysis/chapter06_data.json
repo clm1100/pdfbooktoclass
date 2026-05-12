@@ -3,31 +3,155 @@
     "title": "Chapter 6: Even More Stuff Happens!",
     "pages": "93-112",
     "vocabulary": [
-      {"word": "centimeter", "meaning": "厘米", "example": "This part should be centimeters, not millimeters."},
-      {"word": "millimeter", "meaning": "毫米", "example": "This part should be centimeters, not millimeters."},
-      {"word": "adjustment", "meaning": "调整", "example": "I guess I'll make some adjustments!"},
-      {"word": "sneaky", "meaning": "狡猾的，鬼鬼祟祟的", "example": "I've come up with a very sneaky scheme!"},
-      {"word": "scheme", "meaning": "阴谋，计划", "example": "A very sneaky scheme!"},
-      {"word": "fertilizer", "meaning": "肥料", "example": "I sell it to this fertilizer factory."},
-      {"word": "dangerous", "meaning": "危险的", "example": "That's dangerous!"},
-      {"word": "irresponsible", "meaning": "不负责任的", "example": "That's irresponsible!"},
-      {"word": "illegal", "meaning": "非法的", "example": "That's illegal!"},
-      {"word": "joke", "meaning": "笑话", "example": "Do ya wanna hear another joke?"}
+      {
+        "word": "centimeter",
+        "meaning": "厘米",
+        "example": "This part should be centimeters, not millimeters."
+      },
+      {
+        "word": "millimeter",
+        "meaning": "毫米",
+        "example": "This part should be centimeters, not millimeters."
+      },
+      {
+        "word": "adjustment",
+        "meaning": "调整",
+        "example": "I guess I'll make some adjustments!"
+      },
+      {
+        "word": "sneaky",
+        "meaning": "狡猾的，鬼鬼祟祟的",
+        "example": "I've come up with a very sneaky scheme!"
+      },
+      {
+        "word": "scheme",
+        "meaning": "阴谋，计划",
+        "example": "A very sneaky scheme!"
+      },
+      {
+        "word": "fertilizer",
+        "meaning": "肥料",
+        "example": "I sell it to this fertilizer factory."
+      },
+      {
+        "word": "dangerous",
+        "meaning": "危险的",
+        "example": "That's dangerous!"
+      },
+      {
+        "word": "irresponsible",
+        "meaning": "不负责任的",
+        "example": "That's irresponsible!"
+      },
+      {
+        "word": "illegal",
+        "meaning": "非法的",
+        "example": "That's illegal!"
+      },
+      {
+        "word": "joke",
+        "meaning": "笑话",
+        "example": "Do ya wanna hear another joke?"
+      }
     ],
     "phrases": [
-      {"phrase": "come up with", "meaning": "想出，提出", "example": "I've come up with a very sneaky scheme!"},
-      {"phrase": "once a week", "meaning": "每周一次", "example": "Once a week, I collect all the dog poop."},
-      {"phrase": "go against the law", "meaning": "违法", "example": "It goes against every law I've sworn to uphold!"},
-      {"phrase": "bust out", "meaning": "救出，使逃脱", "example": "Help ya bust Dog Man out of jail?"},
-      {"phrase": "be sworn to", "meaning": "宣誓要……", "example": "Every law I've sworn to uphold."}
+      {
+        "phrase": "come up with",
+        "meaning": "想出，提出",
+        "example": "I've come up with a very sneaky scheme!"
+      },
+      {
+        "phrase": "once a week",
+        "meaning": "每周一次",
+        "example": "Once a week, I collect all the dog poop."
+      },
+      {
+        "phrase": "go against the law",
+        "meaning": "违法",
+        "example": "It goes against every law I've sworn to uphold!"
+      },
+      {
+        "phrase": "bust out",
+        "meaning": "救出，使逃脱",
+        "example": "Help ya bust Dog Man out of jail?"
+      },
+      {
+        "phrase": "be sworn to",
+        "meaning": "宣誓要……",
+        "example": "Every law I've sworn to uphold."
+      }
     ],
     "sentences": [
-      {"english": "This part should be centimeters, not millimeters.", "chinese": "这部分应该是厘米，不是毫米。"},
-      {"english": "Hey, Papa, do ya wanna hear a joke?", "chinese": "嘿，爸爸，你想听个笑话吗？"},
-      {"english": "I've come up with a very sneaky scheme!", "chinese": "我想出了一个非常狡猾的诡计！"},
-      {"english": "Once a week, I collect all the dog poop from the jail.", "chinese": "每周一次，我收集监狱里所有的狗屎。"},
-      {"english": "You'll never be a real man! You're too much of a dog!", "chinese": "你永远成不了真正的男人！你太像一条狗了！"},
-      {"english": "That goes against every law I've sworn to uphold!", "chinese": "这违背了我宣誓维护的每一条法律！"}
+      {
+        "english": "This part should be centimeters, not millimeters.",
+        "chinese": "这部分应该是厘米，不是毫米。"
+      },
+      {
+        "english": "Hey, Papa, do ya wanna hear a joke?",
+        "chinese": "嘿，爸爸，你想听个笑话吗？"
+      },
+      {
+        "english": "I've come up with a very sneaky scheme!",
+        "chinese": "我想出了一个非常狡猾的诡计！"
+      },
+      {
+        "english": "Once a week, I collect all the dog poop from the jail... and then you guys pull it up the mountain.",
+        "chinese": "每周一次，我收集监狱里所有的狗屎……然后你们把它拉上山。"
+      },
+      {
+        "english": "You'll never be a real man! You're too much of a dog!",
+        "chinese": "你永远成不了真正的男人！你太像一条狗了！"
+      },
+      {
+        "english": "That goes against every law I've sworn to uphold!!!",
+        "chinese": "这违背了我宣誓维护的每一条法律！！！"
+      }
+    ],
+    "dialogues": [
+      {
+        "english": "Once a week, I collect all the dog poop from the jail...",
+        "chinese": "每周一次，我收集监狱里所有的狗屎……"
+      },
+      {
+        "english": "And then you guys pull this sled up the hill!",
+        "chinese": "然后你们拉这个雪橇上山！"
+      },
+      {
+        "english": "This is SO disgusting!",
+        "chinese": "这太恶心了！"
+      },
+      {
+        "english": "Petey! What are you doing here?",
+        "chinese": "Petey！你在这儿干嘛？"
+      },
+      {
+        "english": "I am here to rescue you, obviously!",
+        "chinese": "我来救你，显然的！"
+      },
+      {
+        "english": "Why are you helping me? You know I am the bad guy, right?",
+        "chinese": "你为什么帮我？你知道我是坏人吧？"
+      },
+      {
+        "english": "No, you are not!",
+        "chinese": "不，你不是！"
+      },
+      {
+        "english": "Yes, I AM!",
+        "chinese": "我是！"
+      },
+      {
+        "english": "You are not! We think you are changing!",
+        "chinese": "你不是！我们觉得你在改变！"
+      },
+      {
+        "english": "Okay, what do ya get when you cross a chicken with a monkey?",
+        "chinese": "好吧，你把一只鸡和一只猴子杂交会得到什么？"
+      },
+      {
+        "english": "THAT DOES NOT EVEN MAKE SENSE!",
+        "chinese": "那根本说不通！"
+      }
     ]
   }
 }

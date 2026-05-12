@@ -3,32 +3,159 @@
     "title": "Chapter 10: The Great Cat's Bee",
     "pages": "171-200",
     "vocabulary": [
-      {"word": "trick", "meaning": "欺骗，诡计", "example": "You're trying to trick me!"},
-      {"word": "strive", "meaning": "努力，奋斗", "example": "Strive to be a great cat!"},
-      {"word": "interrupt", "meaning": "打断，中断", "example": "We interrupt the beginning of this new chapter!"},
-      {"word": "sensational", "meaning": "轰动的，极好的", "example": "A supa sensational news story!"},
-      {"word": "celebrate", "meaning": "庆祝", "example": "Why are you guys celebrating?"},
-      {"word": "trapped", "meaning": "被困的", "example": "There's still a buncha people trapped down there!"},
-      {"word": "voluminous", "meaning": "大量的，巨大的", "example": "Dog Man's voluminous vomit saved us all!"},
-      {"word": "vomit", "meaning": "呕吐物", "example": "Dog Man's voluminous vomit!"},
-      {"word": "court", "meaning": "法庭", "example": "I'll see you all in my court!"},
-      {"word": "witness", "meaning": "证人", "example": "They're all gonna be witnesses against them!"}
+      {
+        "word": "trick",
+        "meaning": "欺骗，诡计",
+        "example": "You're trying to trick me!"
+      },
+      {
+        "word": "strive",
+        "meaning": "努力，奋斗",
+        "example": "Strive to be a great cat!"
+      },
+      {
+        "word": "interrupt",
+        "meaning": "打断，中断",
+        "example": "We interrupt the beginning of this new chapter!"
+      },
+      {
+        "word": "sensational",
+        "meaning": "轰动的，极好的",
+        "example": "A supa sensational news story!"
+      },
+      {
+        "word": "celebrate",
+        "meaning": "庆祝",
+        "example": "Why are you guys celebrating?"
+      },
+      {
+        "word": "trapped",
+        "meaning": "被困的",
+        "example": "There's still a buncha people trapped down there!"
+      },
+      {
+        "word": "voluminous",
+        "meaning": "大量的，巨大的",
+        "example": "Dog Man's voluminous vomit saved us all!"
+      },
+      {
+        "word": "vomit",
+        "meaning": "呕吐物",
+        "example": "Dog Man's voluminous vomit!"
+      },
+      {
+        "word": "court",
+        "meaning": "法庭",
+        "example": "I'll see you all in my court!"
+      },
+      {
+        "word": "witness",
+        "meaning": "证人",
+        "example": "They're all gonna be witnesses against them!"
+      }
     ],
     "phrases": [
-      {"phrase": "do something well", "meaning": "把某事做好", "example": "If you're going to do something, you should do it well!"},
-      {"phrase": "come to life", "meaning": "活过来", "example": "A clay monster guy came to life."},
-      {"phrase": "take care of", "meaning": "处理，对付", "example": "Dog Man and I will take care of Claymation Philly!"},
-      {"phrase": "out of control", "meaning": "失控", "example": "This fire is out of control!"},
-      {"phrase": "save the day", "meaning": "挽救局面", "example": "Dog Man saved the day!"}
+      {
+        "phrase": "do something well",
+        "meaning": "把某事做好",
+        "example": "If you're going to do something, you should do it well!"
+      },
+      {
+        "phrase": "come to life",
+        "meaning": "活过来",
+        "example": "A clay monster guy came to life."
+      },
+      {
+        "phrase": "take care of",
+        "meaning": "处理，对付",
+        "example": "Dog Man and I will take care of Claymation Philly!"
+      },
+      {
+        "phrase": "out of control",
+        "meaning": "失控",
+        "example": "This fire is out of control!"
+      },
+      {
+        "phrase": "save the day",
+        "meaning": "挽救局面",
+        "example": "Dog Man saved the day!"
+      }
     ],
     "sentences": [
-      {"english": "If you're going to do something, you should do it well!", "chinese": "如果你要做一件事，就应该把它做好！"},
-      {"english": "Because you should always strive to be a great cat!", "chinese": "因为你应该始终努力成为一只伟大的猫！"},
-      {"english": "A clay monster guy came to life!", "chinese": "一个黏土怪物活了过来！"},
-      {"english": "Why are you guys celebrating? There's still people trapped down there!", "chinese": "你们为什么在庆祝？还有很多人被困在下面！"},
-      {"english": "This fire is out of control!", "chinese": "火势失控了！"},
-      {"english": "Wow! Dog Man's voluminous vomit saved us all!", "chinese": "哇！Dog Man的大量呕吐物救了大家！"},
-      {"english": "I'll see you all in my court!", "chinese": "我们法庭上见！"}
+      {
+        "english": "If you're going to do something, you should do it well!",
+        "chinese": "如果你要做一件事，就应该把它做好！"
+      },
+      {
+        "english": "Because you should always strive to be a great cat!!!",
+        "chinese": "因为你应该始终努力成为一只伟大的猫！！！"
+      },
+      {
+        "english": "A clay monster guy came to life!",
+        "chinese": "一个黏土怪物活了过来！"
+      },
+      {
+        "english": "Why are you guys celebrating? There's still people trapped down there!",
+        "chinese": "你们为什么在庆祝？还有很多人被困在下面！"
+      },
+      {
+        "english": "This fire is out of control!!!",
+        "chinese": "火势失控了！！！"
+      },
+      {
+        "english": "Wow! Dog Man's voluminous vomit saved us all!!!",
+        "chinese": "哇！Dog Man的大量呕吐物救了大家！！！"
+      },
+      {
+        "english": "I'll see you all in my court!",
+        "chinese": "我们法庭上见！"
+      }
+    ],
+    "dialogues": [
+      {
+        "english": "You are trying to TRICK ME!",
+        "chinese": "你想骗我！"
+      },
+      {
+        "english": "Look here, Mister I am the BAD GUY!",
+        "chinese": "听着，先生——我是坏蛋！"
+      },
+      {
+        "english": "That is all I have ever been!",
+        "chinese": "我一直都是！"
+      },
+      {
+        "english": "You cannot keep doing the same dumb things over and over again.",
+        "chinese": "你不能一直重复做同样的蠢事。"
+      },
+      {
+        "english": "If you are going to do something, you should do it well!",
+        "chinese": "如果你要做一件事，就应该把它做好！"
+      },
+      {
+        "english": "You should always strive to be a GREAT cat!",
+        "chinese": "你应该努力成为一只伟大的猫！"
+      },
+      {
+        "english": "Right, Papa?",
+        "chinese": "对吧，爸爸？"
+      },
+      {
+        "english": "We interrupt this chapter with a sensational news story!",
+        "chinese": "我们插播一条轰动的新闻！"
+      },
+      {
+        "english": "There he is, Papa! And he has got Chief!",
+        "chinese": "他在那儿，爸爸！他抓住了局长！"
+      },
+      {
+        "english": "You did it, Papa!",
+        "chinese": "你做到了，爸爸！"
+      },
+      {
+        "english": "Claymation Philly has come to life!",
+        "chinese": "黏土动画Philly活过来了！"
+      }
     ]
   }
 }

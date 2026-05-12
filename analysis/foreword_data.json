@@ -3,33 +3,177 @@
     "title": "Foreword: George and Harold's Recap of Our Story Thus Far",
     "pages": "5-12",
     "vocabulary": [
-      {"word": "profundity", "meaning": "深奥，深刻", "example": "Behind the profundity of this story..."},
-      {"word": "recap", "meaning": "回顾，概述", "example": "George and Harold's recap of our story thus far."},
-      {"word": "mature", "meaning": "成熟的", "example": "We're totally mature now."},
-      {"word": "merriment", "meaning": "欢乐，快乐", "example": "Do you miss those childhood days of laughter and merriment?"},
-      {"word": "callow", "meaning": "年轻无经验的，稚嫩的", "example": "We look back fondly upon our callow youths."},
-      {"word": "enlightenment", "meaning": "启迪，觉悟", "example": "Enlightenment is not merely volition."},
-      {"word": "volition", "meaning": "意志力，自愿", "example": "Enlightenment is not merely volition..."},
-      {"word": "inspire", "meaning": "激励，启发", "example": "It inspired us to write a new Dog Man novel!"},
-      {"word": "unleash", "meaning": "释放，发泄", "example": "A new crime-fighting sensation was unleashed."},
-      {"word": "sensation", "meaning": "轰动，感觉", "example": "A new crime-fighting sensation was unleashed."},
-      {"word": "fondly", "meaning": "深情地，怀念地", "example": "We look back fondly upon our callow youths."},
-      {"word": "laughter", "meaning": "笑声，欢笑", "example": "Childhood days of laughter and merriment."}
+      {
+        "word": "profundity",
+        "meaning": "n. 深奥，深刻",
+        "example": "\"Dog Man: Behind the Profundity\""
+      },
+      {
+        "word": "recap",
+        "meaning": "n./v. 回顾，概述",
+        "example": "\"George and Harold's recap of our story thus far.\""
+      },
+      {
+        "word": "mature",
+        "meaning": "adj. 成熟的",
+        "example": "\"We're 5th graders now, so we're totally mature.\""
+      },
+      {
+        "word": "merriment",
+        "meaning": "n. 欢乐，快乐",
+        "example": "\"Do you ever miss those childhood days of laughter and merriment?\""
+      },
+      {
+        "word": "callow",
+        "meaning": "adj. 年轻无经验的，稚嫩的",
+        "example": "\"Alas, while we look back fondly upon our callow youths...\""
+      },
+      {
+        "word": "enlightenment",
+        "meaning": "n. 启迪，觉悟",
+        "example": "\"Enlightenment is not merely volition... but duty!\""
+      },
+      {
+        "word": "volition",
+        "meaning": "n. 意志力，自愿",
+        "example": "\"Enlightenment is not merely volition...\""
+      },
+      {
+        "word": "inspire",
+        "meaning": "v. 激励，启发",
+        "example": "\"...and it inspired us to write a new Dog Man Novel!!!\""
+      },
+      {
+        "word": "sensation",
+        "meaning": "n. 轰动，感觉",
+        "example": "\"And soon, a new crime-fighting sensation was unleashed.\""
+      },
+      {
+        "word": "unleash",
+        "meaning": "v. 释放",
+        "example": "\"And soon, a new crime-fighting sensation was unleashed.\""
+      },
+      {
+        "word": "fondly",
+        "meaning": "adv. 深情地，怀念地",
+        "example": "\"Alas, while we look back fondly upon our callow youths...\""
+      },
+      {
+        "word": "laughter",
+        "meaning": "n. 笑声，欢笑",
+        "example": "\"Childhood days of laughter and merriment.\""
+      }
     ],
     "phrases": [
-      {"phrase": "look back fondly upon", "meaning": "深情回顾", "example": "We look back fondly upon our callow youths."},
-      {"phrase": "thus far", "meaning": "到目前为止", "example": "A recap of our story thus far."},
-      {"phrase": "a recap of", "meaning": "……的回顾", "example": "George and Harold's recap of our story thus far."},
-      {"phrase": "be too deep and too mature", "meaning": "太深奥太成熟了", "example": "We are too deep and too mature for that now."},
-      {"phrase": "be inspired to", "meaning": "受到激励去做", "example": "It inspired us to write a new Dog Man novel."}
+      {
+        "phrase": "look back fondly upon",
+        "meaning": "深情回顾",
+        "example": "\"Alas, while we look back fondly upon our callow youths...\""
+      },
+      {
+        "phrase": "thus far",
+        "meaning": "到目前为止",
+        "example": "\"A recap of our story thus far.\""
+      },
+      {
+        "phrase": "a recap of ...",
+        "meaning": "……的回顾",
+        "example": "\"George and Harold's recap of our story thus far.\""
+      },
+      {
+        "phrase": "too deep and too mature",
+        "meaning": "太深奥太成熟了",
+        "example": "\"For we are too deep. And too mature.\""
+      },
+      {
+        "phrase": "be inspired to do sth.",
+        "meaning": "受到激励去做某事",
+        "example": "\"...and it inspired us to write a new Dog Man Novel!!!\""
+      }
     ],
     "sentences": [
-      {"english": "Waz2up, Rovers?", "chinese": "嘿，球迷们好吗？"},
-      {"english": "People often ask us, 'Do you ever miss those childhood days of laughter and merriment?'", "chinese": "人们经常问我们：'你们会怀念那些充满欢笑和快乐的童年时光吗？'"},
-      {"english": "Alas, while we look back fondly upon our callow youths...", "chinese": "唉，虽然我们深情回首我们稚嫩的青春……"},
-      {"english": "Anyhoo, we've been reading this really awesome book lately.", "chinese": "总之，我们最近在读一本非常棒的书。"},
-      {"english": "It inspired us to write a new Dog Man novel!", "chinese": "它激励我们写了一本新的《Dog Man》小说！"},
-      {"english": "And soon, a new crime-fighting sensation was unleashed.", "chinese": "很快，一个新的打击犯罪的轰动人物诞生了。"}
+      {
+        "english": "Wazzup, Rovers?",
+        "chinese": "嘿，球迷们好吗？"
+      },
+      {
+        "english": "People often ask us, 'Sirs, do you ever miss those childhood days of laughter and merriment?'",
+        "chinese": "人们经常问我们：'先生们，你们会怀念那些充满欢笑和快乐的童年时光吗？'"
+      },
+      {
+        "english": "Alas, while we look back fondly upon our callow youths...",
+        "chinese": "唉，虽然我们深情回首我们稚嫩的青春……"
+      },
+      {
+        "english": "Anyhoo, we've been reading this really awesome book lately.",
+        "chinese": "总之，我们最近在读一本非常棒的书。"
+      },
+      {
+        "english": "It inspired us to write a new Dog Man Novel!!!",
+        "chinese": "它激励我们写了一本新的《Dog Man》小说！"
+      },
+      {
+        "english": "And soon, a new crime-fighting sensation was unleashed.",
+        "chinese": "很快，一个新的打击犯罪的轰动人物诞生了。"
+      }
+    ],
+    "dialogues": [
+      {
+        "english": "Wazzup, Rovers?",
+        "chinese": "嘿，球迷们好吗？"
+      },
+      {
+        "english": "We are 5th graders now, so we are totally mature.",
+        "chinese": "我们现在是五年级学生了，所以我们非常成熟。"
+      },
+      {
+        "english": "Alas, while we look back fondly upon our callow youths...",
+        "chinese": "唉，虽然我们深情回首我们稚嫩的青春……"
+      },
+      {
+        "english": "We know we can never return. For we are too deep. And too mature.",
+        "chinese": "我们知道我们再也回不去了。因为我们太深奥了。太成熟了。"
+      },
+      {
+        "english": "Enlightenment is not merely volition... but duty!",
+        "chinese": "启迪不仅是意志……还是责任！"
+      },
+      {
+        "english": "Anyhoo, we have been reading this really awesome book lately.",
+        "chinese": "总之，我们最近在读一本非常棒的书。"
+      },
+      {
+        "english": "It inspired us to write a NEW Dog Man Novel!",
+        "chinese": "它激励我们写了一本新的Dog Man小说！"
+      },
+      {
+        "english": "But first... a recap of our story thus far.",
+        "chinese": "但首先……回顾一下我们迄今为止的故事。"
+      },
+      {
+        "english": "Let us sew the dog head onto the cop body!",
+        "chinese": "我们把狗的头缝到警察的身体上吧！"
+      },
+      {
+        "english": "And soon, a new crime-fighting sensation was unleashed.",
+        "chinese": "很快，一个新的打击犯罪的轰动人物诞生了。"
+      },
+      {
+        "english": "Hooray for Dog Man!",
+        "chinese": "Dog Man万岁！"
+      },
+      {
+        "english": "But Petey evil heart is beginning to change because of one little kitten.",
+        "chinese": "但Petey邪恶的心开始因为一只小猫而改变。"
+      },
+      {
+        "english": "Recently, three new evil villains came to town.",
+        "chinese": "最近，三个新的邪恶反派来到了镇上。"
+      },
+      {
+        "english": "They call themselves The Fleas.",
+        "chinese": "他们自称跳蚤们。"
+      }
     ]
   }
 }

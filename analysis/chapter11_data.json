@@ -3,29 +3,140 @@
     "title": "Chapter 11: March of the Misfits",
     "pages": "201-209",
     "vocabulary": [
-      {"word": "together", "meaning": "一起，共同", "example": "Let's all walk there together!"},
-      {"word": "mean", "meaning": "刻薄的， mean", "example": "A buncha folks were mean to him today."},
-      {"word": "misfit", "meaning": "不合群的人", "example": "They called him a misfit!"},
-      {"word": "weirdo", "meaning": "怪人", "example": "I'm a total weirdo!"},
-      {"word": "pretend", "meaning": "假装", "example": "I only pretend to be perfect."},
-      {"word": "perfect", "meaning": "完美的", "example": "I only pretend to be perfect."},
-      {"word": "fool", "meaning": "欺骗，愚弄", "example": "You had us all fooled!"},
-      {"word": "truth", "meaning": "真相", "example": "The truth is, we're ALL misfits!"}
+      {
+        "word": "together",
+        "meaning": "一起，共同",
+        "example": "Let's all walk there together!"
+      },
+      {
+        "word": "mean",
+        "meaning": "刻薄的， mean",
+        "example": "A buncha folks were mean to him today."
+      },
+      {
+        "word": "misfit",
+        "meaning": "不合群的人",
+        "example": "They called him a misfit!"
+      },
+      {
+        "word": "weirdo",
+        "meaning": "怪人",
+        "example": "I'm a total weirdo!"
+      },
+      {
+        "word": "pretend",
+        "meaning": "假装",
+        "example": "I only pretend to be perfect."
+      },
+      {
+        "word": "perfect",
+        "meaning": "完美的",
+        "example": "I only pretend to be perfect."
+      },
+      {
+        "word": "fool",
+        "meaning": "欺骗，愚弄",
+        "example": "You had us all fooled!"
+      },
+      {
+        "word": "truth",
+        "meaning": "真相",
+        "example": "The truth is, we're ALL misfits!"
+      }
     ],
     "phrases": [
-      {"phrase": "feel like", "meaning": "感觉像", "example": "I feel like a misfit, too."},
-      {"phrase": "deep down inside", "meaning": "内心深处", "example": "But deep down inside, I'm a total weirdo!"},
-      {"phrase": "fit in", "meaning": "融入，合群", "example": "That means you fit in perfectly!"},
-      {"phrase": "have sb fooled", "meaning": "骗过了某人", "example": "Wow! You had us all fooled!"}
+      {
+        "phrase": "feel like",
+        "meaning": "感觉像",
+        "example": "I feel like a misfit, too."
+      },
+      {
+        "phrase": "deep down inside",
+        "meaning": "内心深处",
+        "example": "But deep down inside, I'm a total weirdo!"
+      },
+      {
+        "phrase": "fit in",
+        "meaning": "融入，合群",
+        "example": "That means you fit in perfectly!"
+      },
+      {
+        "phrase": "have sb fooled",
+        "meaning": "骗过了某人",
+        "example": "Wow! You had us all fooled!"
+      }
     ],
     "sentences": [
-      {"english": "A buncha folks were mean to him today.", "chinese": "今天很多人对他很刻薄。"},
-      {"english": "They called him a misfit!", "chinese": "他们叫他不合群的怪人！"},
-      {"english": "Don't feel bad, Dog Man. I feel like a misfit, too.", "chinese": "别难过，Dog Man。我也觉得自己不合群。"},
-      {"english": "The truth is, we're ALL misfits!", "chinese": "真相是，我们都是不合群的人！"},
-      {"english": "But deep down inside, I'm a total weirdo!", "chinese": "但在内心深处，我是个彻头彻尾的怪人！"},
-      {"english": "I only pretend to be perfect.", "chinese": "我只是假装完美而已。"},
-      {"english": "Everybody feels like a misfit!", "chinese": "每个人都觉得自己不合群！"}
+      {
+        "english": "A buncha folks were mean to him today.",
+        "chinese": "今天很多人对他很刻薄。"
+      },
+      {
+        "english": "They called him a misfit!",
+        "chinese": "他们叫他不合群的怪人！"
+      },
+      {
+        "english": "Don't feel bad, Dog Man. I've never told anybody this... but I feel like a misfit, too.",
+        "chinese": "别难过，Dog Man。我从未告诉过任何人……但我也觉得自己不合群。"
+      },
+      {
+        "english": "The truth is, we're ALL misfits!",
+        "chinese": "真相是，我们都是不合群的人！"
+      },
+      {
+        "english": "But deep down inside, I'm a total weirdo!",
+        "chinese": "但在内心深处，我是个彻头彻尾的怪人！"
+      },
+      {
+        "english": "I only pretend to be perfect.",
+        "chinese": "我只是假装完美而已。"
+      },
+      {
+        "english": "Don't worry, Dog Man. Everybody feels like a misfit!!!",
+        "chinese": "别担心，Dog Man。每个人都觉得自己不合群！！！"
+      }
+    ],
+    "dialogues": [
+      {
+        "english": "We did it! We saved the day again!",
+        "chinese": "我们成功了！我们又拯救了世界！"
+      },
+      {
+        "english": "You are a misfit, Dog Man!",
+        "chinese": "你是个不合群的人，Dog Man！"
+      },
+      {
+        "english": "A misfit? What is wrong with being a misfit?",
+        "chinese": "不合群？做不合群的人有什么不对？"
+      },
+      {
+        "english": "I have always felt like a misfit too.",
+        "chinese": "我一直也觉得自己不合群。"
+      },
+      {
+        "english": "Me too! I never quite fit in anywhere.",
+        "chinese": "我也是！我在哪儿都不太合群。"
+      },
+      {
+        "english": "Being a misfit means you are unique!",
+        "chinese": "不合群意味着你很独特！"
+      },
+      {
+        "english": "We are ALL misfits in our own way.",
+        "chinese": "我们在某种意义上都是不合群的人。"
+      },
+      {
+        "english": "And that is what makes us special!",
+        "chinese": "而这正是让我们特别的地方！"
+      },
+      {
+        "english": "I am proud to be a misfit!",
+        "chinese": "我为自己是不合群的人感到骄傲！"
+      },
+      {
+        "english": "Hooray for the misfits!",
+        "chinese": "为不合群的人欢呼！"
+      }
     ]
   }
 }

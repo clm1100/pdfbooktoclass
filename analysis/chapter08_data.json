@@ -3,31 +3,150 @@
     "title": "Chapter 8: Help Is on the Way",
     "pages": "122-146",
     "vocabulary": [
-      {"word": "thirsty", "meaning": "口渴的，渴望的", "example": "Are ya thirsty for more?"},
-      {"word": "sprinkle", "meaning": "洒，撒（糖屑）", "example": "With chocolate sprinkles!"},
-      {"word": "impressive", "meaning": "令人印象深刻的", "example": "Wow! Those were some impressive people skills."},
-      {"word": "warden", "meaning": "监狱长", "example": "That warden was up to no good!"},
-      {"word": "install", "meaning": "安装", "example": "Are you done installing those filters?"},
-      {"word": "helpful", "meaning": "有帮助的", "example": "Making up jokes is not helpful!"},
-      {"word": "hilarious", "meaning": "搞笑的，滑稽的", "example": "It was sooo hilarious!"},
-      {"word": "growl", "meaning": "咆哮，低吼", "example": "They all growled at him."},
-      {"word": "helicopter", "meaning": "直升飞机", "example": "They won't fit in the helicopter!"}
+      {
+        "word": "thirsty",
+        "meaning": "口渴的，渴望的",
+        "example": "Are ya thirsty for more?"
+      },
+      {
+        "word": "sprinkle",
+        "meaning": "洒，撒（糖屑）",
+        "example": "With chocolate sprinkles!"
+      },
+      {
+        "word": "impressive",
+        "meaning": "令人印象深刻的",
+        "example": "Wow! Those were some impressive people skills."
+      },
+      {
+        "word": "warden",
+        "meaning": "监狱长",
+        "example": "That warden was up to no good!"
+      },
+      {
+        "word": "install",
+        "meaning": "安装",
+        "example": "Are you done installing those filters?"
+      },
+      {
+        "word": "helpful",
+        "meaning": "有帮助的",
+        "example": "Making up jokes is not helpful!"
+      },
+      {
+        "word": "hilarious",
+        "meaning": "搞笑的，滑稽的",
+        "example": "It was sooo hilarious!"
+      },
+      {
+        "word": "growl",
+        "meaning": "咆哮，低吼",
+        "example": "They all growled at him."
+      },
+      {
+        "word": "helicopter",
+        "meaning": "直升飞机",
+        "example": "They won't fit in the helicopter!"
+      }
     ],
     "phrases": [
-      {"phrase": "pretty please with sugar on top", "meaning": "求求你嘛（撒娇语）", "example": "Pretty please with sugar on top and whipped cream!"},
-      {"phrase": "up to no good", "meaning": "不怀好意", "example": "That warden was up to no good!"},
-      {"phrase": "turn one's back on", "meaning": "背弃，抛弃", "example": "They turned their backs on you."},
-      {"phrase": "fit in", "meaning": "放进，容纳", "example": "They won't fit in the helicopter!"},
-      {"phrase": "give up", "meaning": "放弃", "example": "Okay, I give up!"}
+      {
+        "phrase": "pretty please with sugar on top",
+        "meaning": "求求你嘛（撒娇语）",
+        "example": "Pretty please with sugar on top and whipped cream!"
+      },
+      {
+        "phrase": "up to no good",
+        "meaning": "不怀好意",
+        "example": "That warden was up to no good!"
+      },
+      {
+        "phrase": "turn one's back on",
+        "meaning": "背弃，抛弃",
+        "example": "They turned their backs on you."
+      },
+      {
+        "phrase": "fit in",
+        "meaning": "放进，容纳",
+        "example": "They won't fit in the helicopter!"
+      },
+      {
+        "phrase": "give up",
+        "meaning": "放弃",
+        "example": "Okay, I give up!"
+      }
     ],
     "sentences": [
-      {"english": "Pretty please with sugar on top and whipped cream!", "chinese": "求求你嘛，再加上糖和奶油！"},
-      {"english": "Wow! Those were some impressive people skills.", "chinese": "哇！这些人际技巧真令人印象深刻。"},
-      {"english": "I had a feeling that warden was up to no good!", "chinese": "我就觉得那个监狱长不怀好意！"},
-      {"english": "Making up jokes is not helpful!", "chinese": "编笑话一点帮助都没有！"},
-      {"english": "It was sooo hilarious!", "chinese": "那真是太搞笑了！"},
-      {"english": "They turned their backs on you when you needed them.", "chinese": "当你需要他们的时候，他们背弃了你。"},
-      {"english": "They won't fit in the helicopter!", "chinese": "他们装不进直升飞机！"}
+      {
+        "english": "Pretty please with sugar on top and whipped cream and those little chocolate sprinkles!!!",
+        "chinese": "求求你嘛，加上糖和奶油还有那些小巧克力屑！！！"
+      },
+      {
+        "english": "Wow! Those were some impressive people skills.",
+        "chinese": "哇！这些人际技巧真令人印象深刻。"
+      },
+      {
+        "english": "I had a feeling that warden was up to no good!",
+        "chinese": "我就觉得那个监狱长不怀好意！"
+      },
+      {
+        "english": "Making up jokes is not helpful!!!",
+        "chinese": "编笑话一点帮助都没有！！！"
+      },
+      {
+        "english": "It was sooo hilarious!",
+        "chinese": "那真是太搞笑了！"
+      },
+      {
+        "english": "They turned their backs on you when you needed them most!!!",
+        "chinese": "当你最需要他们的时候，他们背弃了你！！！"
+      },
+      {
+        "english": "They won't fit in the helicopter!",
+        "chinese": "他们装不进直升飞机！"
+      }
+    ],
+    "dialogues": [
+      {
+        "english": "Have ya had enough? Or are ya thirsty for MORE?",
+        "chinese": "你受够了吗？还是想要更多？"
+      },
+      {
+        "english": "Say Pretty Please!",
+        "chinese": "说求求你啦！"
+      },
+      {
+        "english": "The warden is up to something no good.",
+        "chinese": "监狱长在搞什么坏事。"
+      },
+      {
+        "english": "I have been watching him. He is shady.",
+        "chinese": "我一直在观察他。他很可疑。"
+      },
+      {
+        "english": "We need evidence to take him down.",
+        "chinese": "我们需要证据来扳倒他。"
+      },
+      {
+        "english": "Are you done installing those filters?",
+        "chinese": "你装好那些过滤器了吗？"
+      },
+      {
+        "english": "Almost! Just a few more minutes.",
+        "chinese": "快了！再几分钟就好。"
+      },
+      {
+        "english": "What did the worm say to the other worm?",
+        "chinese": "一条虫子对另一条虫子说了什么？"
+      },
+      {
+        "english": "A knight crawler? Get it?",
+        "chinese": "一个骑士爬行者？明白了吗？"
+      },
+      {
+        "english": "This is NOT the time for jokes!",
+        "chinese": "现在不是开玩笑的时候！"
+      }
     ]
   }
 }

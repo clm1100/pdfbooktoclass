@@ -3,34 +3,165 @@
     "title": "Chapter 3: Things Get Worse!",
     "pages": "52-66",
     "vocabulary": [
-      {"word": "slumber", "meaning": "沉睡，安睡", "example": "The city slumbers beneath the icy stars."},
-      {"word": "beneath", "meaning": "在……之下", "example": "The city sleeps beneath the icy stars."},
-      {"word": "entranced", "meaning": "入迷的，着迷的", "example": "Every soul entranced by dreams."},
-      {"word": "assiduous", "meaning": "勤勉的，刻苦的", "example": "Except for the assiduous insects."},
-      {"word": "flagitious", "meaning": "极恶的，凶恶的", "example": "Three flagitious fleas embark on a sinister assignment."},
-      {"word": "sinister", "meaning": "邪恶的，不祥的", "example": "A sinister assignment."},
-      {"word": "ridiculous", "meaning": "荒谬的，可笑的", "example": "It's not ridiculous!"},
-      {"word": "terrific", "meaning": "极好的，了不起的", "example": "Terrific! It's not a giant anymore!"},
-      {"word": "arrest", "meaning": "逮捕", "example": "Dog Man, you're under arrest!"},
-      {"word": "circumstantial", "meaning": "间接的（证据）", "example": "That's just circumstantial!"},
-      {"word": "coincidence", "meaning": "巧合", "example": "That's a coincidence!"},
-      {"word": "evidence", "meaning": "证据", "example": "This photo from the security camera is evidence!"}
+      {
+        "word": "slumber",
+        "meaning": "沉睡，安睡",
+        "example": "The city slumbers beneath the icy stars."
+      },
+      {
+        "word": "beneath",
+        "meaning": "在……之下",
+        "example": "The city sleeps beneath the icy stars."
+      },
+      {
+        "word": "entranced",
+        "meaning": "入迷的，着迷的",
+        "example": "Every soul entranced by dreams."
+      },
+      {
+        "word": "assiduous",
+        "meaning": "勤勉的，刻苦的",
+        "example": "Except for the assiduous insects."
+      },
+      {
+        "word": "flagitious",
+        "meaning": "极恶的，凶恶的",
+        "example": "Three flagitious fleas embark on a sinister assignment."
+      },
+      {
+        "word": "sinister",
+        "meaning": "邪恶的，不祥的",
+        "example": "A sinister assignment."
+      },
+      {
+        "word": "ridiculous",
+        "meaning": "荒谬的，可笑的",
+        "example": "It's not ridiculous!"
+      },
+      {
+        "word": "terrific",
+        "meaning": "极好的，了不起的",
+        "example": "Terrific! It's not a giant anymore!"
+      },
+      {
+        "word": "arrest",
+        "meaning": "逮捕",
+        "example": "Dog Man, you're under arrest!"
+      },
+      {
+        "word": "circumstantial",
+        "meaning": "间接的（证据）",
+        "example": "That's just circumstantial!"
+      },
+      {
+        "word": "coincidence",
+        "meaning": "巧合",
+        "example": "That's a coincidence!"
+      },
+      {
+        "word": "evidence",
+        "meaning": "证据",
+        "example": "This photo from the security camera is evidence!"
+      }
     ],
     "phrases": [
-      {"phrase": "under arrest", "meaning": "被逮捕", "example": "Dog Man, you're under arrest!"},
-      {"phrase": "embark on", "meaning": "开始，着手", "example": "Three fleas embark on a sinister assignment."},
-      {"phrase": "security camera", "meaning": "监控摄像头", "example": "This photo from the security camera!"},
-      {"phrase": "wait a minute", "meaning": "等一下", "example": "Hey, wait a minute..."},
-      {"phrase": "break into", "meaning": "闯入，破门而入", "example": "Breaking into..."}
+      {
+        "phrase": "under arrest",
+        "meaning": "被逮捕",
+        "example": "Dog Man, you're under arrest!"
+      },
+      {
+        "phrase": "embark on",
+        "meaning": "开始，着手",
+        "example": "Three fleas embark on a sinister assignment."
+      },
+      {
+        "phrase": "security camera",
+        "meaning": "监控摄像头",
+        "example": "This photo from the security camera!"
+      },
+      {
+        "phrase": "wait a minute",
+        "meaning": "等一下",
+        "example": "Hey, wait a minute..."
+      },
+      {
+        "phrase": "break into",
+        "meaning": "闯入，破门而入",
+        "example": "Breaking into..."
+      }
     ],
     "sentences": [
-      {"english": "The city sleeps beneath the icy stars.", "chinese": "城市在冰冷的星空下沉睡。"},
-      {"english": "Every soul entranced by dreams.", "chinese": "每个灵魂都沉醉在梦境中。"},
-      {"english": "Three flagitious fleas embark on a sinister assignment.", "chinese": "三只邪恶的跳蚤开始了一项险恶的任务。"},
-      {"english": "Terrific! It's not a giant anymore!", "chinese": "太棒了！它不再是巨人了！"},
-      {"english": "Dog Man, you're under arrest!", "chinese": "Dog Man，你被逮捕了！"},
-      {"english": "That's just circumstantial evidence!", "chinese": "那只是间接证据！"},
-      {"english": "And this broken window is in the shape of Dog Man!", "chinese": "而这扇破窗户的形状正是Dog Man！"}
+      {
+        "english": "The city sleeps beneath the icy stars.",
+        "chinese": "城市在冰冷的星空下沉睡。"
+      },
+      {
+        "english": "Every soul entranced by dreams.",
+        "chinese": "每个灵魂都沉醉在梦境中。"
+      },
+      {
+        "english": "Three flagitious fleas embark on a sinister assignment.",
+        "chinese": "三只邪恶的跳蚤开始了一项险恶的任务。"
+      },
+      {
+        "english": "Terrific! It's not a giant anymore!",
+        "chinese": "太棒了！它不再是巨人了！"
+      },
+      {
+        "english": "Dog Man, you're under arrest!",
+        "chinese": "Dog Man，你被逮捕了！"
+      },
+      {
+        "english": "That's just circumstantial evidence!",
+        "chinese": "那只是间接证据！"
+      },
+      {
+        "english": "And this broken window is in the shape of Dog Man!",
+        "chinese": "而这扇破窗户的形状正是Dog Man！"
+      }
+    ],
+    "dialogues": [
+      {
+        "english": "Things just got a whole lot worse!",
+        "chinese": "情况变得更糟了！"
+      },
+      {
+        "english": "What happened to my giant robot?!",
+        "chinese": "我的巨型机器人怎么了？！"
+      },
+      {
+        "english": "The Fleas used a shrinking ray on it!",
+        "chinese": "跳蚤们对它用了缩小射线！"
+      },
+      {
+        "english": "We have got to find them before they cause more trouble!",
+        "chinese": "我们必须在他们惹更多麻烦之前找到他们！"
+      },
+      {
+        "english": "Look! There is a ton of money here!",
+        "chinese": "看！这里有好多钱！"
+      },
+      {
+        "english": "That is not mine! I swear!",
+        "chinese": "那不是我的！我发誓！"
+      },
+      {
+        "english": "Dog Man, you are under arrest for bank robbery!",
+        "chinese": "Dog Man，你因银行抢劫被捕了！"
+      },
+      {
+        "english": "This is a huge misunderstanding!",
+        "chinese": "这是个巨大的误会！"
+      },
+      {
+        "english": "Tell it to the judge!",
+        "chinese": "你跟法官说去吧！"
+      },
+      {
+        "english": "We have to prove Dog Man is innocent!",
+        "chinese": "我们必须证明Dog Man是无辜的！"
+      }
     ]
   }
 }

@@ -3,34 +3,165 @@
     "title": "Chapter 4: A Buncha Stuff That Happened Next",
     "pages": "67-82",
     "vocabulary": [
-      {"word": "innocent", "meaning": "无辜的，清白的", "example": "But Dog Man is innocent!"},
-      {"word": "trial", "meaning": "审判", "example": "Stay in this cell until it's time for your trial."},
-      {"word": "misfit", "meaning": "不合群的人", "example": "Let's face it — he's a misfit!"},
-      {"word": "desperate", "meaning": "绝望的，拼命的", "example": "Desperate folks do desperate things."},
-      {"word": "sentence", "meaning": "判决，宣判", "example": "I sentence you to fourteen dog years of hard labor!"},
-      {"word": "labor", "meaning": "劳动，劳作", "example": "Fourteen dog years of hard labor."},
-      {"word": "robbery", "meaning": "抢劫", "example": "There were two robberies last night."},
-      {"word": "costume", "meaning": "服装，戏服", "example": "Items were stolen from the costume shop."},
-      {"word": "footage", "meaning": "镜头，录像片段", "example": "This footage from our security cameras."},
-      {"word": "actress", "meaning": "女演员", "example": "You're Yolay Caprese, the world's greatest actress!"},
-      {"word": "loser", "meaning": "失败者， loser", "example": "It was that loser, Dog Man!"},
-      {"word": "promise", "meaning": "承诺，保证", "example": "Everything is going to be fine, I promise."}
+      {
+        "word": "innocent",
+        "meaning": "无辜的，清白的",
+        "example": "But Dog Man is innocent!"
+      },
+      {
+        "word": "trial",
+        "meaning": "审判",
+        "example": "Stay in this cell until it's time for your trial."
+      },
+      {
+        "word": "misfit",
+        "meaning": "不合群的人",
+        "example": "Let's face it — he's a misfit!"
+      },
+      {
+        "word": "desperate",
+        "meaning": "绝望的，拼命的",
+        "example": "Desperate folks do desperate things."
+      },
+      {
+        "word": "sentence",
+        "meaning": "判决，宣判",
+        "example": "I sentence you to fourteen dog years of hard labor!"
+      },
+      {
+        "word": "labor",
+        "meaning": "劳动，劳作",
+        "example": "Fourteen dog years of hard labor."
+      },
+      {
+        "word": "robbery",
+        "meaning": "抢劫",
+        "example": "There were two robberies last night."
+      },
+      {
+        "word": "costume",
+        "meaning": "服装，戏服",
+        "example": "Items were stolen from the costume shop."
+      },
+      {
+        "word": "footage",
+        "meaning": "镜头，录像片段",
+        "example": "This footage from our security cameras."
+      },
+      {
+        "word": "actress",
+        "meaning": "女演员",
+        "example": "You're Yolay Caprese, the world's greatest actress!"
+      },
+      {
+        "word": "loser",
+        "meaning": "失败者， loser",
+        "example": "It was that loser, Dog Man!"
+      },
+      {
+        "word": "promise",
+        "meaning": "承诺，保证",
+        "example": "Everything is going to be fine, I promise."
+      }
     ],
     "phrases": [
-      {"phrase": "stand down", "meaning": "退下，解散", "example": "Stand down."},
-      {"phrase": "face it", "meaning": "面对现实", "example": "Let's face it — he's a misfit!"},
-      {"phrase": "come to no good", "meaning": "没有好下场", "example": "I always knew he'd come to no good!"},
-      {"phrase": "hard labor", "meaning": "苦役，劳役", "example": "Fourteen dog years of hard labor!"},
-      {"phrase": "get my hands on", "meaning": "抓到，逮到", "example": "When I get my hands on him..."}
+      {
+        "phrase": "stand down",
+        "meaning": "退下，解散",
+        "example": "Stand down."
+      },
+      {
+        "phrase": "face it",
+        "meaning": "面对现实",
+        "example": "Let's face it — he's a misfit!"
+      },
+      {
+        "phrase": "come to no good",
+        "meaning": "没有好下场",
+        "example": "I always knew he'd come to no good!"
+      },
+      {
+        "phrase": "hard labor",
+        "meaning": "苦役，劳役",
+        "example": "Fourteen dog years of hard labor!"
+      },
+      {
+        "phrase": "get my hands on",
+        "meaning": "抓到，逮到",
+        "example": "When I get my hands on him..."
+      }
     ],
     "sentences": [
-      {"english": "But Dog Man is innocent!", "chinese": "但是Dog Man是无辜的！"},
-      {"english": "Let's face it — he's a misfit!", "chinese": "面对现实吧——他是个不合群的家伙！"},
-      {"english": "Desperate folks do desperate things.", "chinese": "绝望的人会做出绝望的事。"},
-      {"english": "I sentence you to fourteen dog years of hard labor!", "chinese": "我判你十四狗年的苦役！"},
-      {"english": "Everything is going to be fine, I promise.", "chinese": "一切都会好起来的，我保证。"},
-      {"english": "You're Yolay Caprese, the world's greatest actress!", "chinese": "你是Yolay Caprese，世界上最伟大的女演员！"},
-      {"english": "When I get my hands on him, he's gonna wish he was never born!", "chinese": "等我抓到他，他会后悔自己来到这个世上！"}
+      {
+        "english": "But Dog Man is innocent!",
+        "chinese": "但是Dog Man是无辜的！"
+      },
+      {
+        "english": "Let's face it — he's a misfit!",
+        "chinese": "面对现实吧——他是个不合群的家伙！"
+      },
+      {
+        "english": "Desperate folks do desperate things.",
+        "chinese": "绝望的人会做出绝望的事。"
+      },
+      {
+        "english": "I sentence you to fourteen dog years of hard labor!",
+        "chinese": "我判你十四狗年的苦役！"
+      },
+      {
+        "english": "Everything is going to be fine, I promise.",
+        "chinese": "一切都会好起来的，我保证。"
+      },
+      {
+        "english": "You're Yolay Caprese, the world's greatest actress!",
+        "chinese": "你是Yolay Caprese，世界上最伟大的女演员！"
+      },
+      {
+        "english": "When I get my hands on him, he's gonna wish he was never born!",
+        "chinese": "等我抓到他，他会后悔自己来到这个世上！"
+      }
+    ],
+    "dialogues": [
+      {
+        "english": "You are sentenced to 14 dog years of hard labor!",
+        "chinese": "你被判14狗年苦役！"
+      },
+      {
+        "english": "But I have evidence that proves I am innocent!",
+        "chinese": "但我有证据证明我是清白的！"
+      },
+      {
+        "english": "The court does not care about your evidence!",
+        "chinese": "法庭不在乎你的证据！"
+      },
+      {
+        "english": "We need to find the real criminals!",
+        "chinese": "我们需要找到真正的罪犯！"
+      },
+      {
+        "english": "I checked the security footage.",
+        "chinese": "我查了监控录像。"
+      },
+      {
+        "english": "There was a theft at the clothing store too.",
+        "chinese": "服装店也发生了盗窃案。"
+      },
+      {
+        "english": "Everything is connected!",
+        "chinese": "这一切都是有关联的！"
+      },
+      {
+        "english": "The clues are all pointing to something bigger.",
+        "chinese": "所有线索都指向更大的阴谋。"
+      },
+      {
+        "english": "We cannot give up now!",
+        "chinese": "我们现在不能放弃！"
+      },
+      {
+        "english": "Justice will prevail!",
+        "chinese": "正义终将获胜！"
+      }
     ]
   }
 }

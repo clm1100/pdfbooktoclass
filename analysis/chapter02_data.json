@@ -3,35 +3,173 @@
     "title": "Chapter 2: The Sad Guys",
     "pages": "29-51",
     "vocabulary": [
-      {"word": "difference", "meaning": "区别，不同", "example": "There's a difference!"},
-      {"word": "bad", "meaning": "坏的，邪恶的", "example": "I'm a bad cat."},
-      {"word": "neighborhood", "meaning": "街区，社区", "example": "We're bustin' up crime in your neighborhood!"},
-      {"word": "freedom", "meaning": "自由", "example": "We fight for freedom."},
-      {"word": "duty", "meaning": "责任，义务", "example": "That's our duty."},
-      {"word": "adjustment", "meaning": "调整", "example": "I made some adjustments to my kitty scooter."},
-      {"word": "relief", "meaning": "欣慰，解脱", "example": "Oh good! That's a relief!"},
-      {"word": "visit", "meaning": "拜访，探望", "example": "You've got visitors."},
-      {"word": "pointless", "meaning": "无意义的", "example": "It's pointless to try to change."},
-      {"word": "understand", "meaning": "理解，明白", "example": "You don't understand."},
-      {"word": "kid", "meaning": "小孩，小家伙", "example": "Look, kid, I just can't do it."},
-      {"word": "try", "meaning": "尝试，努力", "example": "I tried. I really tried."}
+      {
+        "word": "difference",
+        "meaning": "区别，不同",
+        "example": "\"There's a difference!!!\""
+      },
+      {
+        "word": "bad",
+        "meaning": "坏的，邪恶的",
+        "example": "\"But I'm bad. I'm a bad cat.\""
+      },
+      {
+        "word": "neighborhood",
+        "meaning": "街区，社区",
+        "example": "\"We're bustin' up crime in your neighborhood!!!\""
+      },
+      {
+        "word": "freedom",
+        "meaning": "自由",
+        "example": "\"We fight for freedom — that's our duty.\""
+      },
+      {
+        "word": "duty",
+        "meaning": "责任，义务",
+        "example": "\"We fight for freedom — that's our duty.\""
+      },
+      {
+        "word": "adjustment",
+        "meaning": "调整",
+        "example": "\"I made some adjustments to my kitty scooter.\""
+      },
+      {
+        "word": "relief",
+        "meaning": "欣慰，解脱",
+        "example": "\"Oh good! That's a relief!!!\""
+      },
+      {
+        "word": "visit",
+        "meaning": "拜访，探望",
+        "example": "\"Well, come with me. You've got visitors.\""
+      },
+      {
+        "word": "pointless",
+        "meaning": "无意义的",
+        "example": "\"It's pointless to try to change.\""
+      },
+      {
+        "word": "understand",
+        "meaning": "理解，明白",
+        "example": "\"Look, you're just a kid. You don't understand.\""
+      },
+      {
+        "word": "kid",
+        "meaning": "小孩，小家伙",
+        "example": "Look, kid, I just can't do it."
+      },
+      {
+        "word": "try",
+        "meaning": "尝试，努力",
+        "example": "\"I tried. I really tried.\""
+      }
     ],
     "phrases": [
-      {"phrase": "shake your booty", "meaning": "扭动屁股（跳舞俚语）", "example": "Everybody shake your booty!"},
-      {"phrase": "come up with", "meaning": "想出，提出", "example": "What have you been working on?"},
-      {"phrase": "give up", "meaning": "放弃", "example": "Papa, you can't give up so easy!"},
-      {"phrase": "try to change", "meaning": "努力改变", "example": "It's pointless to try to change."},
-      {"phrase": "new message", "meaning": "新消息", "example": "You have one new message."}
+      {
+        "phrase": "shake your booty",
+        "meaning": "扭动屁股（跳舞俚语）",
+        "example": "\"So everybody shake your booty!\""
+      },
+      {
+        "phrase": "come up with",
+        "meaning": "想出，提出",
+        "example": "\"What have you been working on?\""
+      },
+      {
+        "phrase": "give up",
+        "meaning": "放弃",
+        "example": "\"Papa, you can't give up so easy!\""
+      },
+      {
+        "phrase": "try to change",
+        "meaning": "努力改变",
+        "example": "\"It's pointless to try to change.\""
+      },
+      {
+        "phrase": "new message",
+        "meaning": "新消息",
+        "example": "\"YOU HAVE ONE NEW MESSAGE.\""
+      }
     ],
     "sentences": [
-      {"english": "I said I was trying to be good, not nice!", "chinese": "我说了我是在努力变好，不是变友善！"},
-      {"english": "We fight for freedom — that's our duty.", "chinese": "我们为自由而战——这是我们的责任。"},
-      {"english": "I made some adjustments to my kitty scooter.", "chinese": "我对我的猫咪踏板车做了一些调整。"},
-      {"english": "Oh good! That's a relief!", "chinese": "哦太好了！那我就放心了！"},
-      {"english": "Papa, you can't give up so easy!", "chinese": "爸爸，你不能这么轻易就放弃！"},
-      {"english": "But I'm bad. I'm a bad cat.", "chinese": "但我很坏。我是一只坏猫。"},
-      {"english": "It's pointless to try to change.", "chinese": "努力改变是毫无意义的。"},
-      {"english": "Look, kid, I just can't do it.", "chinese": "听着，孩子，我做不到。"}
+      {
+        "english": "I said I was trying to be good, not nice! There's a difference!!!",
+        "chinese": "我说了我在努力变好，不是变友善！这是有区别的！！！"
+      },
+      {
+        "english": "We fight for freedom — that's our duty.",
+        "chinese": "我们为自由而战——这是我们的责任。"
+      },
+      {
+        "english": "I made some adjustments to my kitty scooter. Now it's a Cat Hog!!!",
+        "chinese": "我对我的猫咪踏板车做了一些调整。现在它是Cat Hog了！"
+      },
+      {
+        "english": "Oh good! That's a relief!!!",
+        "chinese": "哦太好了！那我就放心了！！！"
+      },
+      {
+        "english": "Papa, you can't give up so easy!",
+        "chinese": "爸爸，你不能这么轻易就放弃！"
+      },
+      {
+        "english": "But I'm bad. I'm a bad cat.",
+        "chinese": "但我很坏。我是一只坏猫。"
+      },
+      {
+        "english": "It's pointless to try to change.",
+        "chinese": "努力改变是毫无意义的。"
+      },
+      {
+        "english": "Look, kid, I just can't do it.",
+        "chinese": "听着，孩子，我做不到。"
+      }
+    ],
+    "dialogues": [
+      {
+        "english": "So we meet again, Dog Man!",
+        "chinese": "我们又见面了，Dog Man！"
+      },
+      {
+        "english": "The Sad Guys are back in town!",
+        "chinese": "伤心家伙们回到镇上了！"
+      },
+      {
+        "english": "We heard you got a new job, Petey!",
+        "chinese": "我们听说你找了新工作，Petey！"
+      },
+      {
+        "english": "I am trying to be a better cat now.",
+        "chinese": "我现在在努力做一只更好的猫。"
+      },
+      {
+        "english": "I decided to work as a counselor at Camp Lil Paws.",
+        "chinese": "我决定在小爪营地当辅导员。"
+      },
+      {
+        "english": "You? A camp counselor? That is hilarious!",
+        "chinese": "你？营地辅导员？太好笑了！"
+      },
+      {
+        "english": "I can be good if I try!",
+        "chinese": "如果我努力的话，我能变好的！"
+      },
+      {
+        "english": "The Fleas are planning something big.",
+        "chinese": "跳蚤们在策划什么大事情。"
+      },
+      {
+        "english": "We need to stop them before it is too late!",
+        "chinese": "我们必须在为时已晚之前阻止他们！"
+      },
+      {
+        "english": "Petey got a message from his dad...",
+        "chinese": "Petey收到了他爸爸的消息……"
+      },
+      {
+        "english": "I have to go help him!",
+        "chinese": "我必须去帮他！"
+      }
     ]
   }
 }
