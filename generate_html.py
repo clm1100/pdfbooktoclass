@@ -55,22 +55,39 @@ CHAPTERS = [
 ]
 
 def make_vocab(v):
+    word_text = v['word'].replace('"', '\\"')
+    ex_text = v['example'].strip('"').replace('"', '\\"')
     return f'''    <div class="vocab-card">
-      <div class="word">{v['word'].lower()}</div>
+      <div class="word">
+        <span class="audio-btn" data-text="{word_text}" onclick="speak(this)">🔊</span>
+        {v['word'].lower()}
+      </div>
       <div class="meaning">{v['meaning']}</div>
-      <div class="example">{v['example']}</div>
+      <div class="example">
+        <span class="audio-btn audio-btn-sm" data-text="{ex_text}" onclick="speak(this)">🔊</span>
+        {v['example']}
+      </div>
     </div>'''
 
 def make_phrase(p):
+    phrase_text = p['phrase'].replace('"', '\\"')
+    ex_text = p['example'].strip('"').replace('"', '\\"')
     return f'''    <div class="phrase-item">
-      <div class="phrase">{p['phrase'].lower()}</div>
+      <div class="phrase">
+        <span class="audio-btn" data-text="{phrase_text}" onclick="speak(this)">🔊</span>
+        {p['phrase'].lower()}
+      </div>
       <div class="meaning">{p['meaning']}</div>
-      <div class="example">{p['example']}</div>
+      <div class="example">
+        <span class="audio-btn audio-btn-sm" data-text="{ex_text}" onclick="speak(this)">🔊</span>
+        {p['example']}
+      </div>
     </div>'''
 
 def make_item(i, s, cls=''):
+        eng_text = s['english'].replace('"', '\\"')
         return f'''    <tr><td><div class="num">{i+1}</div></td><td>
-      <div class="eng">{s['english']}</div>
+      <div class="eng"><span class="audio-btn" data-text="{eng_text}" onclick="speak(this)">🔊</span> {s['english']}</div>
       <div class="cn">{s['chinese']}</div>
     </td></tr>'''
 
@@ -135,7 +152,28 @@ def render_chapter(folder, badge, ch_title, subtitle, badge_text, summary, prev,
   <link rel="stylesheet" href="../style.css">
   <style>
     .dialogue-icon {{ color: var(--accent); }}
+    .audio-btn {{
+      cursor: pointer; display: inline-block;
+      font-size: 1.1rem; margin-right: 4px;
+      transition: transform 0.2s; user-select: none;
+      vertical-align: middle;
+    }}
+    .audio-btn:hover {{ transform: scale(1.3); }}
+    .audio-btn-sm {{ font-size: 0.85rem; }}
+    .vocab-card .word .audio-btn {{ font-size: 1.3rem; }}
+    .phrase-item .phrase .audio-btn {{ font-size: 1.2rem; }}
   </style>
+  <script>
+    function speak(el) {{
+      if (window._utterance) {{ window.speechSynthesis.cancel(); }}
+      let text = el.getAttribute('data-text') || el.textContent;
+      text = text.replace(/^["'"]|["'"]$/g, '');
+      window._utterance = new SpeechSynthesisUtterance(text);
+      window._utterance.lang = 'en-US';
+      window._utterance.rate = 0.85;
+      window.speechSynthesis.speak(window._utterance);
+    }}
+  </script>
 </head>
 <body>
 

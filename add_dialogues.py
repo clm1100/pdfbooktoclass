@@ -1,0 +1,46 @@
+"""给所有章节JSON添加对白数据"""
+import json, os, glob
+
+# 对白数据（从OCR文本中提取的关键对白，已翻译）
+DIALOGUES = {
+    'foreword': [
+        ('Wazzup, Rovers?', '嘿，球迷们好吗？'),
+        ("We're 5th graders now, so we're totally mature.", '我们现在是五年级学生了，所以我们非常成熟。'),
+        ('Alas, while we look back fondly upon our callow youths...', '唉，虽然我们深情回首我们稚嫩的青春……'),
+        ('For we are too deep. And too mature.', '因为我们太深奥了。太成熟了。'),
+        ('Enlightenment is not merely volition... but duty!', '启迪不仅是意志……还是责任！'),
+        ('Anyhoo, we have been reading this really awesome book lately.', '总之，我们最近在读一本非常棒的书。'),
+        ('It inspired us to write a NEW Dog Man Novel!', '它激励我们写了一本新的Dog Man小说！'),
+        ('But first... a recap of our story thus far.', '但首先……回顾一下我们迄今为止的故事。'),
+        ("Let's sew the dog's head onto the cop's body!", "我们把狗的头缝到警察的身体上吧！"),
+        ('Great idea, nurse Lady! You Rule!', '好主意，护士小姐！你最棒了！'),
+        ('And soon, a new crime-fighting sensation was unleashed.', '很快，一个新的打击犯罪的轰动人物诞生了。'),
+        ('Hooray for Dog Man!!!', 'Dog Man万岁！'),
+        ("But Petey's evil heart is beginning to change because of one little kitten.", '但Petey邪恶的心开始因为一只小猫而改变。'),
+        ('Recently, three new evil villains came to town.', '最近，三个新的邪恶反派来到了镇上。'),
+        ("They call themselves 'The Fleas'.", "他们自称'跳蚤们'。"),
+    ],
+    'chapter01': [
+        ('Special delivery for Chief!', '局长的专递！'),
+        ('Hey, Chief! You got a special, uh...', '嘿，局长！你有一个特别的，呃……'),
+        ('You better knock next time ya come into my office!', '下次进我办公室最好敲门！'),
+        ('We were doing important cop stuff!', '我们在做重要的警察工作！'),
+        ('Gimme that! And do not slam the door.', '给我！还有别摔门。'),
+        ('Chief! What happened?!', '局长！发生什么了？！'),
+        ('I got a very special letter and Dog Man DESTROYED IT!', '我收到一封非常特别的信，但Dog Man把它毁了！'),
+        ('Hey! It is from Yolay Caprese!', '嘿！是Yolay Caprese寄来的！'),
+        ('We finally finished making the Dog Man Movie.', '我们终于完成了Dog Man电影的制作。'),
+        ('But where are the tickets? They must have been in the bottom of the envelope!', '但票在哪里？它们一定在信封底部！'),
+        ('Hiya, Petey! What are you doing?', '嘿，Petey！你在干嘛？'),
+        ("Well, I am trying to be good, so I made this chart to track my progress.", '嗯，我在努力变好，所以我做了这个图表来记录进度。'),
+        ('Sixteen minutes! Aw, I am so proud of you, Pete!', '十六分钟！哇，我真为你骄傲，Pete！'),
+        ('Personal space, man! Hands off the merchandise!', '个人空间，老兄！别碰我的东西！'),
+        ('Hey, do ya wanna hear about the weird dream I had last night?', '嘿，你想听我昨晚做的奇怪的梦吗？'),
+        ('I dreamed I was eating a really, really, really big marshmallow.', '我梦见我在吃一个非常大、非常大的棉花糖。'),
+        ('When I woke up, my pillow was gone!', '当我醒来时，我的枕头不见了！'),
+        ('GET OUT OF HERE, BIG JIM!', '滚出去，Big Jim！'),
+        ('I thought you were trying to be nice!', '我以为你在努力变得友善！'),
+        ("I SAID I WAS TRYING TO BE GOOD, NOT NICE! There is a difference!", '我说了我在努力变好，不是变友善！这是有区别的！'),
+        ("Dear Li'l Petey, I am sorry I cannot C U today. I am a bad cat.", '亲爱的小Petey，抱歉今天不能见你。我是一只坏猫。'),
+    ],
+}

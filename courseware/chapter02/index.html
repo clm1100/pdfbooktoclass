@@ -7,7 +7,28 @@
   <link rel="stylesheet" href="../style.css">
   <style>
     .dialogue-icon { color: var(--accent); }
+    .audio-btn {
+      cursor: pointer; display: inline-block;
+      font-size: 1.1rem; margin-right: 4px;
+      transition: transform 0.2s; user-select: none;
+      vertical-align: middle;
+    }
+    .audio-btn:hover { transform: scale(1.3); }
+    .audio-btn-sm { font-size: 0.85rem; }
+    .vocab-card .word .audio-btn { font-size: 1.3rem; }
+    .phrase-item .phrase .audio-btn { font-size: 1.2rem; }
   </style>
+  <script>
+    function speak(el) {
+      if (window._utterance) { window.speechSynthesis.cancel(); }
+      let text = el.getAttribute('data-text') || el.textContent;
+      text = text.replace(/^["'"]|["'"]$/g, '');
+      window._utterance = new SpeechSynthesisUtterance(text);
+      window._utterance.lang = 'en-US';
+      window._utterance.rate = 0.85;
+      window.speechSynthesis.speak(window._utterance);
+    }
+  </script>
 </head>
 <body>
 
@@ -35,64 +56,136 @@
   </div>
   <div class="vocab-grid">
     <div class="vocab-card">
-      <div class="word">difference</div>
+      <div class="word">
+        <span class="audio-btn" data-text="difference" onclick="speak(this)">🔊</span>
+        difference
+      </div>
       <div class="meaning">区别，不同</div>
-      <div class="example">"There's a difference!!!"</div>
+      <div class="example">
+        <span class="audio-btn audio-btn-sm" data-text="There's a difference!!!" onclick="speak(this)">🔊</span>
+        "There's a difference!!!"
+      </div>
     </div>
     <div class="vocab-card">
-      <div class="word">bad</div>
+      <div class="word">
+        <span class="audio-btn" data-text="bad" onclick="speak(this)">🔊</span>
+        bad
+      </div>
       <div class="meaning">坏的，邪恶的</div>
-      <div class="example">"But I'm bad. I'm a bad cat."</div>
+      <div class="example">
+        <span class="audio-btn audio-btn-sm" data-text="But I'm bad. I'm a bad cat." onclick="speak(this)">🔊</span>
+        "But I'm bad. I'm a bad cat."
+      </div>
     </div>
     <div class="vocab-card">
-      <div class="word">neighborhood</div>
+      <div class="word">
+        <span class="audio-btn" data-text="neighborhood" onclick="speak(this)">🔊</span>
+        neighborhood
+      </div>
       <div class="meaning">街区，社区</div>
-      <div class="example">"We're bustin' up crime in your neighborhood!!!"</div>
+      <div class="example">
+        <span class="audio-btn audio-btn-sm" data-text="We're bustin' up crime in your neighborhood!!!" onclick="speak(this)">🔊</span>
+        "We're bustin' up crime in your neighborhood!!!"
+      </div>
     </div>
     <div class="vocab-card">
-      <div class="word">freedom</div>
+      <div class="word">
+        <span class="audio-btn" data-text="freedom" onclick="speak(this)">🔊</span>
+        freedom
+      </div>
       <div class="meaning">自由</div>
-      <div class="example">"We fight for freedom — that's our duty."</div>
+      <div class="example">
+        <span class="audio-btn audio-btn-sm" data-text="We fight for freedom — that's our duty." onclick="speak(this)">🔊</span>
+        "We fight for freedom — that's our duty."
+      </div>
     </div>
     <div class="vocab-card">
-      <div class="word">duty</div>
+      <div class="word">
+        <span class="audio-btn" data-text="duty" onclick="speak(this)">🔊</span>
+        duty
+      </div>
       <div class="meaning">责任，义务</div>
-      <div class="example">"We fight for freedom — that's our duty."</div>
+      <div class="example">
+        <span class="audio-btn audio-btn-sm" data-text="We fight for freedom — that's our duty." onclick="speak(this)">🔊</span>
+        "We fight for freedom — that's our duty."
+      </div>
     </div>
     <div class="vocab-card">
-      <div class="word">adjustment</div>
+      <div class="word">
+        <span class="audio-btn" data-text="adjustment" onclick="speak(this)">🔊</span>
+        adjustment
+      </div>
       <div class="meaning">调整</div>
-      <div class="example">"I made some adjustments to my kitty scooter."</div>
+      <div class="example">
+        <span class="audio-btn audio-btn-sm" data-text="I made some adjustments to my kitty scooter." onclick="speak(this)">🔊</span>
+        "I made some adjustments to my kitty scooter."
+      </div>
     </div>
     <div class="vocab-card">
-      <div class="word">relief</div>
+      <div class="word">
+        <span class="audio-btn" data-text="relief" onclick="speak(this)">🔊</span>
+        relief
+      </div>
       <div class="meaning">欣慰，解脱</div>
-      <div class="example">"Oh good! That's a relief!!!"</div>
+      <div class="example">
+        <span class="audio-btn audio-btn-sm" data-text="Oh good! That's a relief!!!" onclick="speak(this)">🔊</span>
+        "Oh good! That's a relief!!!"
+      </div>
     </div>
     <div class="vocab-card">
-      <div class="word">visit</div>
+      <div class="word">
+        <span class="audio-btn" data-text="visit" onclick="speak(this)">🔊</span>
+        visit
+      </div>
       <div class="meaning">拜访，探望</div>
-      <div class="example">"Well, come with me. You've got visitors."</div>
+      <div class="example">
+        <span class="audio-btn audio-btn-sm" data-text="Well, come with me. You've got visitors." onclick="speak(this)">🔊</span>
+        "Well, come with me. You've got visitors."
+      </div>
     </div>
     <div class="vocab-card">
-      <div class="word">pointless</div>
+      <div class="word">
+        <span class="audio-btn" data-text="pointless" onclick="speak(this)">🔊</span>
+        pointless
+      </div>
       <div class="meaning">无意义的</div>
-      <div class="example">"It's pointless to try to change."</div>
+      <div class="example">
+        <span class="audio-btn audio-btn-sm" data-text="It's pointless to try to change." onclick="speak(this)">🔊</span>
+        "It's pointless to try to change."
+      </div>
     </div>
     <div class="vocab-card">
-      <div class="word">understand</div>
+      <div class="word">
+        <span class="audio-btn" data-text="understand" onclick="speak(this)">🔊</span>
+        understand
+      </div>
       <div class="meaning">理解，明白</div>
-      <div class="example">"Look, you're just a kid. You don't understand."</div>
+      <div class="example">
+        <span class="audio-btn audio-btn-sm" data-text="Look, you're just a kid. You don't understand." onclick="speak(this)">🔊</span>
+        "Look, you're just a kid. You don't understand."
+      </div>
     </div>
     <div class="vocab-card">
-      <div class="word">kid</div>
+      <div class="word">
+        <span class="audio-btn" data-text="kid" onclick="speak(this)">🔊</span>
+        kid
+      </div>
       <div class="meaning">小孩，小家伙</div>
-      <div class="example">Look, kid, I just can't do it.</div>
+      <div class="example">
+        <span class="audio-btn audio-btn-sm" data-text="Look, kid, I just can't do it." onclick="speak(this)">🔊</span>
+        Look, kid, I just can't do it.
+      </div>
     </div>
     <div class="vocab-card">
-      <div class="word">try</div>
+      <div class="word">
+        <span class="audio-btn" data-text="try" onclick="speak(this)">🔊</span>
+        try
+      </div>
       <div class="meaning">尝试，努力</div>
-      <div class="example">"I tried. I really tried."</div>
+      <div class="example">
+        <span class="audio-btn audio-btn-sm" data-text="I tried. I really tried." onclick="speak(this)">🔊</span>
+        "I tried. I really tried."
+      </div>
     </div>
   </div>
 
@@ -103,29 +196,59 @@
   </div>
   <div class="phrases-list">
     <div class="phrase-item">
-      <div class="phrase">shake your booty</div>
+      <div class="phrase">
+        <span class="audio-btn" data-text="shake your booty" onclick="speak(this)">🔊</span>
+        shake your booty
+      </div>
       <div class="meaning">扭动屁股（跳舞俚语）</div>
-      <div class="example">"So everybody shake your booty!"</div>
+      <div class="example">
+        <span class="audio-btn audio-btn-sm" data-text="So everybody shake your booty!" onclick="speak(this)">🔊</span>
+        "So everybody shake your booty!"
+      </div>
     </div>
     <div class="phrase-item">
-      <div class="phrase">come up with</div>
+      <div class="phrase">
+        <span class="audio-btn" data-text="come up with" onclick="speak(this)">🔊</span>
+        come up with
+      </div>
       <div class="meaning">想出，提出</div>
-      <div class="example">"What have you been working on?"</div>
+      <div class="example">
+        <span class="audio-btn audio-btn-sm" data-text="What have you been working on?" onclick="speak(this)">🔊</span>
+        "What have you been working on?"
+      </div>
     </div>
     <div class="phrase-item">
-      <div class="phrase">give up</div>
+      <div class="phrase">
+        <span class="audio-btn" data-text="give up" onclick="speak(this)">🔊</span>
+        give up
+      </div>
       <div class="meaning">放弃</div>
-      <div class="example">"Papa, you can't give up so easy!"</div>
+      <div class="example">
+        <span class="audio-btn audio-btn-sm" data-text="Papa, you can't give up so easy!" onclick="speak(this)">🔊</span>
+        "Papa, you can't give up so easy!"
+      </div>
     </div>
     <div class="phrase-item">
-      <div class="phrase">try to change</div>
+      <div class="phrase">
+        <span class="audio-btn" data-text="try to change" onclick="speak(this)">🔊</span>
+        try to change
+      </div>
       <div class="meaning">努力改变</div>
-      <div class="example">"It's pointless to try to change."</div>
+      <div class="example">
+        <span class="audio-btn audio-btn-sm" data-text="It's pointless to try to change." onclick="speak(this)">🔊</span>
+        "It's pointless to try to change."
+      </div>
     </div>
     <div class="phrase-item">
-      <div class="phrase">new message</div>
+      <div class="phrase">
+        <span class="audio-btn" data-text="new message" onclick="speak(this)">🔊</span>
+        new message
+      </div>
       <div class="meaning">新消息</div>
-      <div class="example">"YOU HAVE ONE NEW MESSAGE."</div>
+      <div class="example">
+        <span class="audio-btn audio-btn-sm" data-text="YOU HAVE ONE NEW MESSAGE." onclick="speak(this)">🔊</span>
+        "YOU HAVE ONE NEW MESSAGE."
+      </div>
     </div>
   </div>
 
@@ -136,35 +259,35 @@
   </div>
   <table class="sentences-table">
     <tr><td><div class="num">1</div></td><td>
-      <div class="eng">I said I was trying to be good, not nice! There's a difference!!!</div>
+      <div class="eng"><span class="audio-btn" data-text="I said I was trying to be good, not nice! There's a difference!!!" onclick="speak(this)">🔊</span> I said I was trying to be good, not nice! There's a difference!!!</div>
       <div class="cn">我说了我在努力变好，不是变友善！这是有区别的！！！</div>
     </td></tr>
     <tr><td><div class="num">2</div></td><td>
-      <div class="eng">We fight for freedom — that's our duty.</div>
+      <div class="eng"><span class="audio-btn" data-text="We fight for freedom — that's our duty." onclick="speak(this)">🔊</span> We fight for freedom — that's our duty.</div>
       <div class="cn">我们为自由而战——这是我们的责任。</div>
     </td></tr>
     <tr><td><div class="num">3</div></td><td>
-      <div class="eng">I made some adjustments to my kitty scooter. Now it's a Cat Hog!!!</div>
+      <div class="eng"><span class="audio-btn" data-text="I made some adjustments to my kitty scooter. Now it's a Cat Hog!!!" onclick="speak(this)">🔊</span> I made some adjustments to my kitty scooter. Now it's a Cat Hog!!!</div>
       <div class="cn">我对我的猫咪踏板车做了一些调整。现在它是Cat Hog了！</div>
     </td></tr>
     <tr><td><div class="num">4</div></td><td>
-      <div class="eng">Oh good! That's a relief!!!</div>
+      <div class="eng"><span class="audio-btn" data-text="Oh good! That's a relief!!!" onclick="speak(this)">🔊</span> Oh good! That's a relief!!!</div>
       <div class="cn">哦太好了！那我就放心了！！！</div>
     </td></tr>
     <tr><td><div class="num">5</div></td><td>
-      <div class="eng">Papa, you can't give up so easy!</div>
+      <div class="eng"><span class="audio-btn" data-text="Papa, you can't give up so easy!" onclick="speak(this)">🔊</span> Papa, you can't give up so easy!</div>
       <div class="cn">爸爸，你不能这么轻易就放弃！</div>
     </td></tr>
     <tr><td><div class="num">6</div></td><td>
-      <div class="eng">But I'm bad. I'm a bad cat.</div>
+      <div class="eng"><span class="audio-btn" data-text="But I'm bad. I'm a bad cat." onclick="speak(this)">🔊</span> But I'm bad. I'm a bad cat.</div>
       <div class="cn">但我很坏。我是一只坏猫。</div>
     </td></tr>
     <tr><td><div class="num">7</div></td><td>
-      <div class="eng">It's pointless to try to change.</div>
+      <div class="eng"><span class="audio-btn" data-text="It's pointless to try to change." onclick="speak(this)">🔊</span> It's pointless to try to change.</div>
       <div class="cn">努力改变是毫无意义的。</div>
     </td></tr>
     <tr><td><div class="num">8</div></td><td>
-      <div class="eng">Look, kid, I just can't do it.</div>
+      <div class="eng"><span class="audio-btn" data-text="Look, kid, I just can't do it." onclick="speak(this)">🔊</span> Look, kid, I just can't do it.</div>
       <div class="cn">听着，孩子，我做不到。</div>
     </td></tr>
   </table>
@@ -175,47 +298,47 @@
   </div>
   <table class="sentences-table">
     <tr><td><div class="num">1</div></td><td>
-      <div class="eng">So we meet again, Dog Man!</div>
+      <div class="eng"><span class="audio-btn" data-text="So we meet again, Dog Man!" onclick="speak(this)">🔊</span> So we meet again, Dog Man!</div>
       <div class="cn">我们又见面了，Dog Man！</div>
     </td></tr>
     <tr><td><div class="num">2</div></td><td>
-      <div class="eng">The Sad Guys are back in town!</div>
+      <div class="eng"><span class="audio-btn" data-text="The Sad Guys are back in town!" onclick="speak(this)">🔊</span> The Sad Guys are back in town!</div>
       <div class="cn">伤心家伙们回到镇上了！</div>
     </td></tr>
     <tr><td><div class="num">3</div></td><td>
-      <div class="eng">We heard you got a new job, Petey!</div>
+      <div class="eng"><span class="audio-btn" data-text="We heard you got a new job, Petey!" onclick="speak(this)">🔊</span> We heard you got a new job, Petey!</div>
       <div class="cn">我们听说你找了新工作，Petey！</div>
     </td></tr>
     <tr><td><div class="num">4</div></td><td>
-      <div class="eng">I am trying to be a better cat now.</div>
+      <div class="eng"><span class="audio-btn" data-text="I am trying to be a better cat now." onclick="speak(this)">🔊</span> I am trying to be a better cat now.</div>
       <div class="cn">我现在在努力做一只更好的猫。</div>
     </td></tr>
     <tr><td><div class="num">5</div></td><td>
-      <div class="eng">I decided to work as a counselor at Camp Lil Paws.</div>
+      <div class="eng"><span class="audio-btn" data-text="I decided to work as a counselor at Camp Lil Paws." onclick="speak(this)">🔊</span> I decided to work as a counselor at Camp Lil Paws.</div>
       <div class="cn">我决定在小爪营地当辅导员。</div>
     </td></tr>
     <tr><td><div class="num">6</div></td><td>
-      <div class="eng">You? A camp counselor? That is hilarious!</div>
+      <div class="eng"><span class="audio-btn" data-text="You? A camp counselor? That is hilarious!" onclick="speak(this)">🔊</span> You? A camp counselor? That is hilarious!</div>
       <div class="cn">你？营地辅导员？太好笑了！</div>
     </td></tr>
     <tr><td><div class="num">7</div></td><td>
-      <div class="eng">I can be good if I try!</div>
+      <div class="eng"><span class="audio-btn" data-text="I can be good if I try!" onclick="speak(this)">🔊</span> I can be good if I try!</div>
       <div class="cn">如果我努力的话，我能变好的！</div>
     </td></tr>
     <tr><td><div class="num">8</div></td><td>
-      <div class="eng">The Fleas are planning something big.</div>
+      <div class="eng"><span class="audio-btn" data-text="The Fleas are planning something big." onclick="speak(this)">🔊</span> The Fleas are planning something big.</div>
       <div class="cn">跳蚤们在策划什么大事情。</div>
     </td></tr>
     <tr><td><div class="num">9</div></td><td>
-      <div class="eng">We need to stop them before it is too late!</div>
+      <div class="eng"><span class="audio-btn" data-text="We need to stop them before it is too late!" onclick="speak(this)">🔊</span> We need to stop them before it is too late!</div>
       <div class="cn">我们必须在为时已晚之前阻止他们！</div>
     </td></tr>
     <tr><td><div class="num">10</div></td><td>
-      <div class="eng">Petey got a message from his dad...</div>
+      <div class="eng"><span class="audio-btn" data-text="Petey got a message from his dad..." onclick="speak(this)">🔊</span> Petey got a message from his dad...</div>
       <div class="cn">Petey收到了他爸爸的消息……</div>
     </td></tr>
     <tr><td><div class="num">11</div></td><td>
-      <div class="eng">I have to go help him!</div>
+      <div class="eng"><span class="audio-btn" data-text="I have to go help him!" onclick="speak(this)">🔊</span> I have to go help him!</div>
       <div class="cn">我必须去帮他！</div>
     </td></tr>
   </table>

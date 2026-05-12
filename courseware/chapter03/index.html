@@ -7,7 +7,28 @@
   <link rel="stylesheet" href="../style.css">
   <style>
     .dialogue-icon { color: var(--accent); }
+    .audio-btn {
+      cursor: pointer; display: inline-block;
+      font-size: 1.1rem; margin-right: 4px;
+      transition: transform 0.2s; user-select: none;
+      vertical-align: middle;
+    }
+    .audio-btn:hover { transform: scale(1.3); }
+    .audio-btn-sm { font-size: 0.85rem; }
+    .vocab-card .word .audio-btn { font-size: 1.3rem; }
+    .phrase-item .phrase .audio-btn { font-size: 1.2rem; }
   </style>
+  <script>
+    function speak(el) {
+      if (window._utterance) { window.speechSynthesis.cancel(); }
+      let text = el.getAttribute('data-text') || el.textContent;
+      text = text.replace(/^["'"]|["'"]$/g, '');
+      window._utterance = new SpeechSynthesisUtterance(text);
+      window._utterance.lang = 'en-US';
+      window._utterance.rate = 0.85;
+      window.speechSynthesis.speak(window._utterance);
+    }
+  </script>
 </head>
 <body>
 
@@ -35,64 +56,136 @@
   </div>
   <div class="vocab-grid">
     <div class="vocab-card">
-      <div class="word">slumber</div>
+      <div class="word">
+        <span class="audio-btn" data-text="slumber" onclick="speak(this)">🔊</span>
+        slumber
+      </div>
       <div class="meaning">沉睡，安睡</div>
-      <div class="example">The city slumbers beneath the icy stars.</div>
+      <div class="example">
+        <span class="audio-btn audio-btn-sm" data-text="The city slumbers beneath the icy stars." onclick="speak(this)">🔊</span>
+        The city slumbers beneath the icy stars.
+      </div>
     </div>
     <div class="vocab-card">
-      <div class="word">beneath</div>
+      <div class="word">
+        <span class="audio-btn" data-text="beneath" onclick="speak(this)">🔊</span>
+        beneath
+      </div>
       <div class="meaning">在……之下</div>
-      <div class="example">The city sleeps beneath the icy stars.</div>
+      <div class="example">
+        <span class="audio-btn audio-btn-sm" data-text="The city sleeps beneath the icy stars." onclick="speak(this)">🔊</span>
+        The city sleeps beneath the icy stars.
+      </div>
     </div>
     <div class="vocab-card">
-      <div class="word">entranced</div>
+      <div class="word">
+        <span class="audio-btn" data-text="entranced" onclick="speak(this)">🔊</span>
+        entranced
+      </div>
       <div class="meaning">入迷的，着迷的</div>
-      <div class="example">Every soul entranced by dreams.</div>
+      <div class="example">
+        <span class="audio-btn audio-btn-sm" data-text="Every soul entranced by dreams." onclick="speak(this)">🔊</span>
+        Every soul entranced by dreams.
+      </div>
     </div>
     <div class="vocab-card">
-      <div class="word">assiduous</div>
+      <div class="word">
+        <span class="audio-btn" data-text="assiduous" onclick="speak(this)">🔊</span>
+        assiduous
+      </div>
       <div class="meaning">勤勉的，刻苦的</div>
-      <div class="example">Except for the assiduous insects.</div>
+      <div class="example">
+        <span class="audio-btn audio-btn-sm" data-text="Except for the assiduous insects." onclick="speak(this)">🔊</span>
+        Except for the assiduous insects.
+      </div>
     </div>
     <div class="vocab-card">
-      <div class="word">flagitious</div>
+      <div class="word">
+        <span class="audio-btn" data-text="flagitious" onclick="speak(this)">🔊</span>
+        flagitious
+      </div>
       <div class="meaning">极恶的，凶恶的</div>
-      <div class="example">Three flagitious fleas embark on a sinister assignment.</div>
+      <div class="example">
+        <span class="audio-btn audio-btn-sm" data-text="Three flagitious fleas embark on a sinister assignment." onclick="speak(this)">🔊</span>
+        Three flagitious fleas embark on a sinister assignment.
+      </div>
     </div>
     <div class="vocab-card">
-      <div class="word">sinister</div>
+      <div class="word">
+        <span class="audio-btn" data-text="sinister" onclick="speak(this)">🔊</span>
+        sinister
+      </div>
       <div class="meaning">邪恶的，不祥的</div>
-      <div class="example">A sinister assignment.</div>
+      <div class="example">
+        <span class="audio-btn audio-btn-sm" data-text="A sinister assignment." onclick="speak(this)">🔊</span>
+        A sinister assignment.
+      </div>
     </div>
     <div class="vocab-card">
-      <div class="word">ridiculous</div>
+      <div class="word">
+        <span class="audio-btn" data-text="ridiculous" onclick="speak(this)">🔊</span>
+        ridiculous
+      </div>
       <div class="meaning">荒谬的，可笑的</div>
-      <div class="example">It's not ridiculous!</div>
+      <div class="example">
+        <span class="audio-btn audio-btn-sm" data-text="It's not ridiculous!" onclick="speak(this)">🔊</span>
+        It's not ridiculous!
+      </div>
     </div>
     <div class="vocab-card">
-      <div class="word">terrific</div>
+      <div class="word">
+        <span class="audio-btn" data-text="terrific" onclick="speak(this)">🔊</span>
+        terrific
+      </div>
       <div class="meaning">极好的，了不起的</div>
-      <div class="example">Terrific! It's not a giant anymore!</div>
+      <div class="example">
+        <span class="audio-btn audio-btn-sm" data-text="Terrific! It's not a giant anymore!" onclick="speak(this)">🔊</span>
+        Terrific! It's not a giant anymore!
+      </div>
     </div>
     <div class="vocab-card">
-      <div class="word">arrest</div>
+      <div class="word">
+        <span class="audio-btn" data-text="arrest" onclick="speak(this)">🔊</span>
+        arrest
+      </div>
       <div class="meaning">逮捕</div>
-      <div class="example">Dog Man, you're under arrest!</div>
+      <div class="example">
+        <span class="audio-btn audio-btn-sm" data-text="Dog Man, you're under arrest!" onclick="speak(this)">🔊</span>
+        Dog Man, you're under arrest!
+      </div>
     </div>
     <div class="vocab-card">
-      <div class="word">circumstantial</div>
+      <div class="word">
+        <span class="audio-btn" data-text="circumstantial" onclick="speak(this)">🔊</span>
+        circumstantial
+      </div>
       <div class="meaning">间接的（证据）</div>
-      <div class="example">That's just circumstantial!</div>
+      <div class="example">
+        <span class="audio-btn audio-btn-sm" data-text="That's just circumstantial!" onclick="speak(this)">🔊</span>
+        That's just circumstantial!
+      </div>
     </div>
     <div class="vocab-card">
-      <div class="word">coincidence</div>
+      <div class="word">
+        <span class="audio-btn" data-text="coincidence" onclick="speak(this)">🔊</span>
+        coincidence
+      </div>
       <div class="meaning">巧合</div>
-      <div class="example">That's a coincidence!</div>
+      <div class="example">
+        <span class="audio-btn audio-btn-sm" data-text="That's a coincidence!" onclick="speak(this)">🔊</span>
+        That's a coincidence!
+      </div>
     </div>
     <div class="vocab-card">
-      <div class="word">evidence</div>
+      <div class="word">
+        <span class="audio-btn" data-text="evidence" onclick="speak(this)">🔊</span>
+        evidence
+      </div>
       <div class="meaning">证据</div>
-      <div class="example">This photo from the security camera is evidence!</div>
+      <div class="example">
+        <span class="audio-btn audio-btn-sm" data-text="This photo from the security camera is evidence!" onclick="speak(this)">🔊</span>
+        This photo from the security camera is evidence!
+      </div>
     </div>
   </div>
 
@@ -103,29 +196,59 @@
   </div>
   <div class="phrases-list">
     <div class="phrase-item">
-      <div class="phrase">under arrest</div>
+      <div class="phrase">
+        <span class="audio-btn" data-text="under arrest" onclick="speak(this)">🔊</span>
+        under arrest
+      </div>
       <div class="meaning">被逮捕</div>
-      <div class="example">Dog Man, you're under arrest!</div>
+      <div class="example">
+        <span class="audio-btn audio-btn-sm" data-text="Dog Man, you're under arrest!" onclick="speak(this)">🔊</span>
+        Dog Man, you're under arrest!
+      </div>
     </div>
     <div class="phrase-item">
-      <div class="phrase">embark on</div>
+      <div class="phrase">
+        <span class="audio-btn" data-text="embark on" onclick="speak(this)">🔊</span>
+        embark on
+      </div>
       <div class="meaning">开始，着手</div>
-      <div class="example">Three fleas embark on a sinister assignment.</div>
+      <div class="example">
+        <span class="audio-btn audio-btn-sm" data-text="Three fleas embark on a sinister assignment." onclick="speak(this)">🔊</span>
+        Three fleas embark on a sinister assignment.
+      </div>
     </div>
     <div class="phrase-item">
-      <div class="phrase">security camera</div>
+      <div class="phrase">
+        <span class="audio-btn" data-text="security camera" onclick="speak(this)">🔊</span>
+        security camera
+      </div>
       <div class="meaning">监控摄像头</div>
-      <div class="example">This photo from the security camera!</div>
+      <div class="example">
+        <span class="audio-btn audio-btn-sm" data-text="This photo from the security camera!" onclick="speak(this)">🔊</span>
+        This photo from the security camera!
+      </div>
     </div>
     <div class="phrase-item">
-      <div class="phrase">wait a minute</div>
+      <div class="phrase">
+        <span class="audio-btn" data-text="wait a minute" onclick="speak(this)">🔊</span>
+        wait a minute
+      </div>
       <div class="meaning">等一下</div>
-      <div class="example">Hey, wait a minute...</div>
+      <div class="example">
+        <span class="audio-btn audio-btn-sm" data-text="Hey, wait a minute..." onclick="speak(this)">🔊</span>
+        Hey, wait a minute...
+      </div>
     </div>
     <div class="phrase-item">
-      <div class="phrase">break into</div>
+      <div class="phrase">
+        <span class="audio-btn" data-text="break into" onclick="speak(this)">🔊</span>
+        break into
+      </div>
       <div class="meaning">闯入，破门而入</div>
-      <div class="example">Breaking into...</div>
+      <div class="example">
+        <span class="audio-btn audio-btn-sm" data-text="Breaking into..." onclick="speak(this)">🔊</span>
+        Breaking into...
+      </div>
     </div>
   </div>
 
@@ -136,31 +259,31 @@
   </div>
   <table class="sentences-table">
     <tr><td><div class="num">1</div></td><td>
-      <div class="eng">The city sleeps beneath the icy stars.</div>
+      <div class="eng"><span class="audio-btn" data-text="The city sleeps beneath the icy stars." onclick="speak(this)">🔊</span> The city sleeps beneath the icy stars.</div>
       <div class="cn">城市在冰冷的星空下沉睡。</div>
     </td></tr>
     <tr><td><div class="num">2</div></td><td>
-      <div class="eng">Every soul entranced by dreams.</div>
+      <div class="eng"><span class="audio-btn" data-text="Every soul entranced by dreams." onclick="speak(this)">🔊</span> Every soul entranced by dreams.</div>
       <div class="cn">每个灵魂都沉醉在梦境中。</div>
     </td></tr>
     <tr><td><div class="num">3</div></td><td>
-      <div class="eng">Three flagitious fleas embark on a sinister assignment.</div>
+      <div class="eng"><span class="audio-btn" data-text="Three flagitious fleas embark on a sinister assignment." onclick="speak(this)">🔊</span> Three flagitious fleas embark on a sinister assignment.</div>
       <div class="cn">三只邪恶的跳蚤开始了一项险恶的任务。</div>
     </td></tr>
     <tr><td><div class="num">4</div></td><td>
-      <div class="eng">Terrific! It's not a giant anymore!</div>
+      <div class="eng"><span class="audio-btn" data-text="Terrific! It's not a giant anymore!" onclick="speak(this)">🔊</span> Terrific! It's not a giant anymore!</div>
       <div class="cn">太棒了！它不再是巨人了！</div>
     </td></tr>
     <tr><td><div class="num">5</div></td><td>
-      <div class="eng">Dog Man, you're under arrest!</div>
+      <div class="eng"><span class="audio-btn" data-text="Dog Man, you're under arrest!" onclick="speak(this)">🔊</span> Dog Man, you're under arrest!</div>
       <div class="cn">Dog Man，你被逮捕了！</div>
     </td></tr>
     <tr><td><div class="num">6</div></td><td>
-      <div class="eng">That's just circumstantial evidence!</div>
+      <div class="eng"><span class="audio-btn" data-text="That's just circumstantial evidence!" onclick="speak(this)">🔊</span> That's just circumstantial evidence!</div>
       <div class="cn">那只是间接证据！</div>
     </td></tr>
     <tr><td><div class="num">7</div></td><td>
-      <div class="eng">And this broken window is in the shape of Dog Man!</div>
+      <div class="eng"><span class="audio-btn" data-text="And this broken window is in the shape of Dog Man!" onclick="speak(this)">🔊</span> And this broken window is in the shape of Dog Man!</div>
       <div class="cn">而这扇破窗户的形状正是Dog Man！</div>
     </td></tr>
   </table>
@@ -171,43 +294,43 @@
   </div>
   <table class="sentences-table">
     <tr><td><div class="num">1</div></td><td>
-      <div class="eng">Things just got a whole lot worse!</div>
+      <div class="eng"><span class="audio-btn" data-text="Things just got a whole lot worse!" onclick="speak(this)">🔊</span> Things just got a whole lot worse!</div>
       <div class="cn">情况变得更糟了！</div>
     </td></tr>
     <tr><td><div class="num">2</div></td><td>
-      <div class="eng">What happened to my giant robot?!</div>
+      <div class="eng"><span class="audio-btn" data-text="What happened to my giant robot?!" onclick="speak(this)">🔊</span> What happened to my giant robot?!</div>
       <div class="cn">我的巨型机器人怎么了？！</div>
     </td></tr>
     <tr><td><div class="num">3</div></td><td>
-      <div class="eng">The Fleas used a shrinking ray on it!</div>
+      <div class="eng"><span class="audio-btn" data-text="The Fleas used a shrinking ray on it!" onclick="speak(this)">🔊</span> The Fleas used a shrinking ray on it!</div>
       <div class="cn">跳蚤们对它用了缩小射线！</div>
     </td></tr>
     <tr><td><div class="num">4</div></td><td>
-      <div class="eng">We have got to find them before they cause more trouble!</div>
+      <div class="eng"><span class="audio-btn" data-text="We have got to find them before they cause more trouble!" onclick="speak(this)">🔊</span> We have got to find them before they cause more trouble!</div>
       <div class="cn">我们必须在他们惹更多麻烦之前找到他们！</div>
     </td></tr>
     <tr><td><div class="num">5</div></td><td>
-      <div class="eng">Look! There is a ton of money here!</div>
+      <div class="eng"><span class="audio-btn" data-text="Look! There is a ton of money here!" onclick="speak(this)">🔊</span> Look! There is a ton of money here!</div>
       <div class="cn">看！这里有好多钱！</div>
     </td></tr>
     <tr><td><div class="num">6</div></td><td>
-      <div class="eng">That is not mine! I swear!</div>
+      <div class="eng"><span class="audio-btn" data-text="That is not mine! I swear!" onclick="speak(this)">🔊</span> That is not mine! I swear!</div>
       <div class="cn">那不是我的！我发誓！</div>
     </td></tr>
     <tr><td><div class="num">7</div></td><td>
-      <div class="eng">Dog Man, you are under arrest for bank robbery!</div>
+      <div class="eng"><span class="audio-btn" data-text="Dog Man, you are under arrest for bank robbery!" onclick="speak(this)">🔊</span> Dog Man, you are under arrest for bank robbery!</div>
       <div class="cn">Dog Man，你因银行抢劫被捕了！</div>
     </td></tr>
     <tr><td><div class="num">8</div></td><td>
-      <div class="eng">This is a huge misunderstanding!</div>
+      <div class="eng"><span class="audio-btn" data-text="This is a huge misunderstanding!" onclick="speak(this)">🔊</span> This is a huge misunderstanding!</div>
       <div class="cn">这是个巨大的误会！</div>
     </td></tr>
     <tr><td><div class="num">9</div></td><td>
-      <div class="eng">Tell it to the judge!</div>
+      <div class="eng"><span class="audio-btn" data-text="Tell it to the judge!" onclick="speak(this)">🔊</span> Tell it to the judge!</div>
       <div class="cn">你跟法官说去吧！</div>
     </td></tr>
     <tr><td><div class="num">10</div></td><td>
-      <div class="eng">We have to prove Dog Man is innocent!</div>
+      <div class="eng"><span class="audio-btn" data-text="We have to prove Dog Man is innocent!" onclick="speak(this)">🔊</span> We have to prove Dog Man is innocent!</div>
       <div class="cn">我们必须证明Dog Man是无辜的！</div>
     </td></tr>
   </table>

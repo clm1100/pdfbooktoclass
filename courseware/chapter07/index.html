@@ -7,7 +7,28 @@
   <link rel="stylesheet" href="../style.css">
   <style>
     .dialogue-icon { color: var(--accent); }
+    .audio-btn {
+      cursor: pointer; display: inline-block;
+      font-size: 1.1rem; margin-right: 4px;
+      transition: transform 0.2s; user-select: none;
+      vertical-align: middle;
+    }
+    .audio-btn:hover { transform: scale(1.3); }
+    .audio-btn-sm { font-size: 0.85rem; }
+    .vocab-card .word .audio-btn { font-size: 1.3rem; }
+    .phrase-item .phrase .audio-btn { font-size: 1.2rem; }
   </style>
+  <script>
+    function speak(el) {
+      if (window._utterance) { window.speechSynthesis.cancel(); }
+      let text = el.getAttribute('data-text') || el.textContent;
+      text = text.replace(/^["'"]|["'"]$/g, '');
+      window._utterance = new SpeechSynthesisUtterance(text);
+      window._utterance.lang = 'en-US';
+      window._utterance.rate = 0.85;
+      window.speechSynthesis.speak(window._utterance);
+    }
+  </script>
 </head>
 <body>
 
@@ -35,44 +56,92 @@
   </div>
   <div class="vocab-grid">
     <div class="vocab-card">
-      <div class="word">investigative</div>
+      <div class="word">
+        <span class="audio-btn" data-text="investigative" onclick="speak(this)">🔊</span>
+        investigative
+      </div>
       <div class="meaning">调查的</div>
-      <div class="example">My investigative reporting skills led us here.</div>
+      <div class="example">
+        <span class="audio-btn audio-btn-sm" data-text="My investigative reporting skills led us here." onclick="speak(this)">🔊</span>
+        My investigative reporting skills led us here.
+      </div>
     </div>
     <div class="vocab-card">
-      <div class="word">reporting</div>
+      <div class="word">
+        <span class="audio-btn" data-text="reporting" onclick="speak(this)">🔊</span>
+        reporting
+      </div>
       <div class="meaning">报道</div>
-      <div class="example">Investigative reporting skills.</div>
+      <div class="example">
+        <span class="audio-btn audio-btn-sm" data-text="Investigative reporting skills." onclick="speak(this)">🔊</span>
+        Investigative reporting skills.
+      </div>
     </div>
     <div class="vocab-card">
-      <div class="word">seedy</div>
+      <div class="word">
+        <span class="audio-btn" data-text="seedy" onclick="speak(this)">🔊</span>
+        seedy
+      </div>
       <div class="meaning">破旧的，肮脏的</div>
-      <div class="example">The seedy side of the city.</div>
+      <div class="example">
+        <span class="audio-btn audio-btn-sm" data-text="The seedy side of the city." onclick="speak(this)">🔊</span>
+        The seedy side of the city.
+      </div>
     </div>
     <div class="vocab-card">
-      <div class="word">charismatic</div>
+      <div class="word">
+        <span class="audio-btn" data-text="charismatic" onclick="speak(this)">🔊</span>
+        charismatic
+      </div>
       <div class="meaning">有魅力的</div>
-      <div class="example">My charismatic people skills.</div>
+      <div class="example">
+        <span class="audio-btn audio-btn-sm" data-text="My charismatic people skills." onclick="speak(this)">🔊</span>
+        My charismatic people skills.
+      </div>
     </div>
     <div class="vocab-card">
-      <div class="word">clue</div>
+      <div class="word">
+        <span class="audio-btn" data-text="clue" onclick="speak(this)">🔊</span>
+        clue
+      </div>
       <div class="meaning">线索</div>
-      <div class="example">Do you have any clues about a dog-headed crook?</div>
+      <div class="example">
+        <span class="audio-btn audio-btn-sm" data-text="Do you have any clues about a dog-headed crook?" onclick="speak(this)">🔊</span>
+        Do you have any clues about a dog-headed crook?
+      </div>
     </div>
     <div class="vocab-card">
-      <div class="word">scent</div>
+      <div class="word">
+        <span class="audio-btn" data-text="scent" onclick="speak(this)">🔊</span>
+        scent
+      </div>
       <div class="meaning">气味，线索</div>
-      <div class="example">Zuzu's sniffing skills are picking up the scent.</div>
+      <div class="example">
+        <span class="audio-btn audio-btn-sm" data-text="Zuzu's sniffing skills are picking up the scent." onclick="speak(this)">🔊</span>
+        Zuzu's sniffing skills are picking up the scent.
+      </div>
     </div>
     <div class="vocab-card">
-      <div class="word">sniff</div>
+      <div class="word">
+        <span class="audio-btn" data-text="sniff" onclick="speak(this)">🔊</span>
+        sniff
+      </div>
       <div class="meaning">嗅，闻</div>
-      <div class="example">Zuzu's sniffing skills.</div>
+      <div class="example">
+        <span class="audio-btn audio-btn-sm" data-text="Zuzu's sniffing skills." onclick="speak(this)">🔊</span>
+        Zuzu's sniffing skills.
+      </div>
     </div>
     <div class="vocab-card">
-      <div class="word">crook</div>
+      <div class="word">
+        <span class="audio-btn" data-text="crook" onclick="speak(this)">🔊</span>
+        crook
+      </div>
       <div class="meaning">罪犯，坏蛋</div>
-      <div class="example">A dog-headed crook.</div>
+      <div class="example">
+        <span class="audio-btn audio-btn-sm" data-text="A dog-headed crook." onclick="speak(this)">🔊</span>
+        A dog-headed crook.
+      </div>
     </div>
   </div>
 
@@ -83,24 +152,48 @@
   </div>
   <div class="phrases-list">
     <div class="phrase-item">
-      <div class="phrase">people skills</div>
+      <div class="phrase">
+        <span class="audio-btn" data-text="people skills" onclick="speak(this)">🔊</span>
+        people skills
+      </div>
       <div class="meaning">人际交往能力</div>
-      <div class="example">My charismatic people skills.</div>
+      <div class="example">
+        <span class="audio-btn audio-btn-sm" data-text="My charismatic people skills." onclick="speak(this)">🔊</span>
+        My charismatic people skills.
+      </div>
     </div>
     <div class="phrase-item">
-      <div class="phrase">pick up the scent</div>
+      <div class="phrase">
+        <span class="audio-btn" data-text="pick up the scent" onclick="speak(this)">🔊</span>
+        pick up the scent
+      </div>
       <div class="meaning">追踪气味</div>
-      <div class="example">Zuzu is picking up the scent.</div>
+      <div class="example">
+        <span class="audio-btn audio-btn-sm" data-text="Zuzu is picking up the scent." onclick="speak(this)">🔊</span>
+        Zuzu is picking up the scent.
+      </div>
     </div>
     <div class="phrase-item">
-      <div class="phrase">on the trail</div>
+      <div class="phrase">
+        <span class="audio-btn" data-text="on the trail" onclick="speak(this)">🔊</span>
+        on the trail
+      </div>
       <div class="meaning">追踪中</div>
-      <div class="example">Yolay, Sarah, and Zuzu were on the trail.</div>
+      <div class="example">
+        <span class="audio-btn audio-btn-sm" data-text="Yolay, Sarah, and Zuzu were on the trail." onclick="speak(this)">🔊</span>
+        Yolay, Sarah, and Zuzu were on the trail.
+      </div>
     </div>
     <div class="phrase-item">
-      <div class="phrase">booger breath</div>
+      <div class="phrase">
+        <span class="audio-btn" data-text="booger breath" onclick="speak(this)">🔊</span>
+        booger breath
+      </div>
       <div class="meaning">鼻涕虫（骂人话）</div>
-      <div class="example">Hey, booger breath!</div>
+      <div class="example">
+        <span class="audio-btn audio-btn-sm" data-text="Hey, booger breath!" onclick="speak(this)">🔊</span>
+        Hey, booger breath!
+      </div>
     </div>
   </div>
 
@@ -111,19 +204,19 @@
   </div>
   <table class="sentences-table">
     <tr><td><div class="num">1</div></td><td>
-      <div class="eng">My investigative reporting skills led us to the seedy side of the city.</div>
+      <div class="eng"><span class="audio-btn" data-text="My investigative reporting skills led us to the seedy side of the city." onclick="speak(this)">🔊</span> My investigative reporting skills led us to the seedy side of the city.</div>
       <div class="cn">我的调查报道技巧把我们带到了城市的肮脏角落。</div>
     </td></tr>
     <tr><td><div class="num">2</div></td><td>
-      <div class="eng">Zuzu's sniffing skills are picking up the scent.</div>
+      <div class="eng"><span class="audio-btn" data-text="Zuzu's sniffing skills are picking up the scent." onclick="speak(this)">🔊</span> Zuzu's sniffing skills are picking up the scent.</div>
       <div class="cn">Zuzu的嗅探技能正在追踪气味。</div>
     </td></tr>
     <tr><td><div class="num">3</div></td><td>
-      <div class="eng">Now, I shall use my charismatic people skills to get clues!</div>
+      <div class="eng"><span class="audio-btn" data-text="Now, I shall use my charismatic people skills to get clues!" onclick="speak(this)">🔊</span> Now, I shall use my charismatic people skills to get clues!</div>
       <div class="cn">现在，我要用我有魅力的人际技巧去获取线索！</div>
     </td></tr>
     <tr><td><div class="num">4</div></td><td>
-      <div class="eng">Do you have any clues about a dog-headed crook?</div>
+      <div class="eng"><span class="audio-btn" data-text="Do you have any clues about a dog-headed crook?" onclick="speak(this)">🔊</span> Do you have any clues about a dog-headed crook?</div>
       <div class="cn">你有一个狗头罪犯的线索吗？</div>
     </td></tr>
   </table>
@@ -134,43 +227,43 @@
   </div>
   <table class="sentences-table">
     <tr><td><div class="num">1</div></td><td>
-      <div class="eng">Did you see that? The dog-headed criminal!</div>
+      <div class="eng"><span class="audio-btn" data-text="Did you see that? The dog-headed criminal!" onclick="speak(this)">🔊</span> Did you see that? The dog-headed criminal!</div>
       <div class="cn">你看到了吗？那个狗头罪犯！</div>
     </td></tr>
     <tr><td><div class="num">2</div></td><td>
-      <div class="eng">We have to do something about this!</div>
+      <div class="eng"><span class="audio-btn" data-text="We have to do something about this!" onclick="speak(this)">🔊</span> We have to do something about this!</div>
       <div class="cn">我们必须对此做点什么！</div>
     </td></tr>
     <tr><td><div class="num">3</div></td><td>
-      <div class="eng">The police are not getting anywhere.</div>
+      <div class="eng"><span class="audio-btn" data-text="The police are not getting anywhere." onclick="speak(this)">🔊</span> The police are not getting anywhere.</div>
       <div class="cn">警察毫无进展。</div>
     </td></tr>
     <tr><td><div class="num">4</div></td><td>
-      <div class="eng">Then it is up to us! Girl power!</div>
+      <div class="eng"><span class="audio-btn" data-text="Then it is up to us! Girl power!" onclick="speak(this)">🔊</span> Then it is up to us! Girl power!</div>
       <div class="cn">那就靠我们了！女孩力量！</div>
     </td></tr>
     <tr><td><div class="num">5</div></td><td>
-      <div class="eng">I am a reporter. I can investigate!</div>
+      <div class="eng"><span class="audio-btn" data-text="I am a reporter. I can investigate!" onclick="speak(this)">🔊</span> I am a reporter. I can investigate!</div>
       <div class="cn">我是记者。我可以调查！</div>
     </td></tr>
     <tr><td><div class="num">6</div></td><td>
-      <div class="eng">And I can use my nose to track the scent!</div>
+      <div class="eng"><span class="audio-btn" data-text="And I can use my nose to track the scent!" onclick="speak(this)">🔊</span> And I can use my nose to track the scent!</div>
       <div class="cn">我可以用我的鼻子追踪气味！</div>
     </td></tr>
     <tr><td><div class="num">7</div></td><td>
-      <div class="eng">Let us split up and look for clues!</div>
+      <div class="eng"><span class="audio-btn" data-text="Let us split up and look for clues!" onclick="speak(this)">🔊</span> Let us split up and look for clues!</div>
       <div class="cn">我们分头去找线索！</div>
     </td></tr>
     <tr><td><div class="num">8</div></td><td>
-      <div class="eng">Meet back here in one hour!</div>
+      <div class="eng"><span class="audio-btn" data-text="Meet back here in one hour!" onclick="speak(this)">🔊</span> Meet back here in one hour!</div>
       <div class="cn">一小时后在这儿碰头！</div>
     </td></tr>
     <tr><td><div class="num">9</div></td><td>
-      <div class="eng">We are gonna crack this case wide open!</div>
+      <div class="eng"><span class="audio-btn" data-text="We are gonna crack this case wide open!" onclick="speak(this)">🔊</span> We are gonna crack this case wide open!</div>
       <div class="cn">我们要把这个案子彻底破掉！</div>
     </td></tr>
     <tr><td><div class="num">10</div></td><td>
-      <div class="eng">Nobody messes with our town!</div>
+      <div class="eng"><span class="audio-btn" data-text="Nobody messes with our town!" onclick="speak(this)">🔊</span> Nobody messes with our town!</div>
       <div class="cn">谁也别想在我们的镇上捣乱！</div>
     </td></tr>
   </table>

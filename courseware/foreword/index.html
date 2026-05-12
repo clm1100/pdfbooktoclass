@@ -7,7 +7,28 @@
   <link rel="stylesheet" href="../style.css">
   <style>
     .dialogue-icon { color: var(--accent); }
+    .audio-btn {
+      cursor: pointer; display: inline-block;
+      font-size: 1.1rem; margin-right: 4px;
+      transition: transform 0.2s; user-select: none;
+      vertical-align: middle;
+    }
+    .audio-btn:hover { transform: scale(1.3); }
+    .audio-btn-sm { font-size: 0.85rem; }
+    .vocab-card .word .audio-btn { font-size: 1.3rem; }
+    .phrase-item .phrase .audio-btn { font-size: 1.2rem; }
   </style>
+  <script>
+    function speak(el) {
+      if (window._utterance) { window.speechSynthesis.cancel(); }
+      let text = el.getAttribute('data-text') || el.textContent;
+      text = text.replace(/^["'"]|["'"]$/g, '');
+      window._utterance = new SpeechSynthesisUtterance(text);
+      window._utterance.lang = 'en-US';
+      window._utterance.rate = 0.85;
+      window.speechSynthesis.speak(window._utterance);
+    }
+  </script>
 </head>
 <body>
 
@@ -34,64 +55,136 @@
   </div>
   <div class="vocab-grid">
     <div class="vocab-card">
-      <div class="word">profundity</div>
+      <div class="word">
+        <span class="audio-btn" data-text="profundity" onclick="speak(this)">🔊</span>
+        profundity
+      </div>
       <div class="meaning">n. 深奥，深刻</div>
-      <div class="example">"Dog Man: Behind the Profundity"</div>
+      <div class="example">
+        <span class="audio-btn audio-btn-sm" data-text="Dog Man: Behind the Profundity" onclick="speak(this)">🔊</span>
+        "Dog Man: Behind the Profundity"
+      </div>
     </div>
     <div class="vocab-card">
-      <div class="word">recap</div>
+      <div class="word">
+        <span class="audio-btn" data-text="recap" onclick="speak(this)">🔊</span>
+        recap
+      </div>
       <div class="meaning">n./v. 回顾，概述</div>
-      <div class="example">"George and Harold's recap of our story thus far."</div>
+      <div class="example">
+        <span class="audio-btn audio-btn-sm" data-text="George and Harold's recap of our story thus far." onclick="speak(this)">🔊</span>
+        "George and Harold's recap of our story thus far."
+      </div>
     </div>
     <div class="vocab-card">
-      <div class="word">mature</div>
+      <div class="word">
+        <span class="audio-btn" data-text="mature" onclick="speak(this)">🔊</span>
+        mature
+      </div>
       <div class="meaning">adj. 成熟的</div>
-      <div class="example">"We're 5th graders now, so we're totally mature."</div>
+      <div class="example">
+        <span class="audio-btn audio-btn-sm" data-text="We're 5th graders now, so we're totally mature." onclick="speak(this)">🔊</span>
+        "We're 5th graders now, so we're totally mature."
+      </div>
     </div>
     <div class="vocab-card">
-      <div class="word">merriment</div>
+      <div class="word">
+        <span class="audio-btn" data-text="merriment" onclick="speak(this)">🔊</span>
+        merriment
+      </div>
       <div class="meaning">n. 欢乐，快乐</div>
-      <div class="example">"Do you ever miss those childhood days of laughter and merriment?"</div>
+      <div class="example">
+        <span class="audio-btn audio-btn-sm" data-text="Do you ever miss those childhood days of laughter and merriment?" onclick="speak(this)">🔊</span>
+        "Do you ever miss those childhood days of laughter and merriment?"
+      </div>
     </div>
     <div class="vocab-card">
-      <div class="word">callow</div>
+      <div class="word">
+        <span class="audio-btn" data-text="callow" onclick="speak(this)">🔊</span>
+        callow
+      </div>
       <div class="meaning">adj. 年轻无经验的，稚嫩的</div>
-      <div class="example">"Alas, while we look back fondly upon our callow youths..."</div>
+      <div class="example">
+        <span class="audio-btn audio-btn-sm" data-text="Alas, while we look back fondly upon our callow youths..." onclick="speak(this)">🔊</span>
+        "Alas, while we look back fondly upon our callow youths..."
+      </div>
     </div>
     <div class="vocab-card">
-      <div class="word">enlightenment</div>
+      <div class="word">
+        <span class="audio-btn" data-text="enlightenment" onclick="speak(this)">🔊</span>
+        enlightenment
+      </div>
       <div class="meaning">n. 启迪，觉悟</div>
-      <div class="example">"Enlightenment is not merely volition... but duty!"</div>
+      <div class="example">
+        <span class="audio-btn audio-btn-sm" data-text="Enlightenment is not merely volition... but duty!" onclick="speak(this)">🔊</span>
+        "Enlightenment is not merely volition... but duty!"
+      </div>
     </div>
     <div class="vocab-card">
-      <div class="word">volition</div>
+      <div class="word">
+        <span class="audio-btn" data-text="volition" onclick="speak(this)">🔊</span>
+        volition
+      </div>
       <div class="meaning">n. 意志力，自愿</div>
-      <div class="example">"Enlightenment is not merely volition..."</div>
+      <div class="example">
+        <span class="audio-btn audio-btn-sm" data-text="Enlightenment is not merely volition..." onclick="speak(this)">🔊</span>
+        "Enlightenment is not merely volition..."
+      </div>
     </div>
     <div class="vocab-card">
-      <div class="word">inspire</div>
+      <div class="word">
+        <span class="audio-btn" data-text="inspire" onclick="speak(this)">🔊</span>
+        inspire
+      </div>
       <div class="meaning">v. 激励，启发</div>
-      <div class="example">"...and it inspired us to write a new Dog Man Novel!!!"</div>
+      <div class="example">
+        <span class="audio-btn audio-btn-sm" data-text="...and it inspired us to write a new Dog Man Novel!!!" onclick="speak(this)">🔊</span>
+        "...and it inspired us to write a new Dog Man Novel!!!"
+      </div>
     </div>
     <div class="vocab-card">
-      <div class="word">sensation</div>
+      <div class="word">
+        <span class="audio-btn" data-text="sensation" onclick="speak(this)">🔊</span>
+        sensation
+      </div>
       <div class="meaning">n. 轰动，感觉</div>
-      <div class="example">"And soon, a new crime-fighting sensation was unleashed."</div>
+      <div class="example">
+        <span class="audio-btn audio-btn-sm" data-text="And soon, a new crime-fighting sensation was unleashed." onclick="speak(this)">🔊</span>
+        "And soon, a new crime-fighting sensation was unleashed."
+      </div>
     </div>
     <div class="vocab-card">
-      <div class="word">unleash</div>
+      <div class="word">
+        <span class="audio-btn" data-text="unleash" onclick="speak(this)">🔊</span>
+        unleash
+      </div>
       <div class="meaning">v. 释放</div>
-      <div class="example">"And soon, a new crime-fighting sensation was unleashed."</div>
+      <div class="example">
+        <span class="audio-btn audio-btn-sm" data-text="And soon, a new crime-fighting sensation was unleashed." onclick="speak(this)">🔊</span>
+        "And soon, a new crime-fighting sensation was unleashed."
+      </div>
     </div>
     <div class="vocab-card">
-      <div class="word">fondly</div>
+      <div class="word">
+        <span class="audio-btn" data-text="fondly" onclick="speak(this)">🔊</span>
+        fondly
+      </div>
       <div class="meaning">adv. 深情地，怀念地</div>
-      <div class="example">"Alas, while we look back fondly upon our callow youths..."</div>
+      <div class="example">
+        <span class="audio-btn audio-btn-sm" data-text="Alas, while we look back fondly upon our callow youths..." onclick="speak(this)">🔊</span>
+        "Alas, while we look back fondly upon our callow youths..."
+      </div>
     </div>
     <div class="vocab-card">
-      <div class="word">laughter</div>
+      <div class="word">
+        <span class="audio-btn" data-text="laughter" onclick="speak(this)">🔊</span>
+        laughter
+      </div>
       <div class="meaning">n. 笑声，欢笑</div>
-      <div class="example">"Childhood days of laughter and merriment."</div>
+      <div class="example">
+        <span class="audio-btn audio-btn-sm" data-text="Childhood days of laughter and merriment." onclick="speak(this)">🔊</span>
+        "Childhood days of laughter and merriment."
+      </div>
     </div>
   </div>
 
@@ -102,29 +195,59 @@
   </div>
   <div class="phrases-list">
     <div class="phrase-item">
-      <div class="phrase">look back fondly upon</div>
+      <div class="phrase">
+        <span class="audio-btn" data-text="look back fondly upon" onclick="speak(this)">🔊</span>
+        look back fondly upon
+      </div>
       <div class="meaning">深情回顾</div>
-      <div class="example">"Alas, while we look back fondly upon our callow youths..."</div>
+      <div class="example">
+        <span class="audio-btn audio-btn-sm" data-text="Alas, while we look back fondly upon our callow youths..." onclick="speak(this)">🔊</span>
+        "Alas, while we look back fondly upon our callow youths..."
+      </div>
     </div>
     <div class="phrase-item">
-      <div class="phrase">thus far</div>
+      <div class="phrase">
+        <span class="audio-btn" data-text="thus far" onclick="speak(this)">🔊</span>
+        thus far
+      </div>
       <div class="meaning">到目前为止</div>
-      <div class="example">"A recap of our story thus far."</div>
+      <div class="example">
+        <span class="audio-btn audio-btn-sm" data-text="A recap of our story thus far." onclick="speak(this)">🔊</span>
+        "A recap of our story thus far."
+      </div>
     </div>
     <div class="phrase-item">
-      <div class="phrase">a recap of ...</div>
+      <div class="phrase">
+        <span class="audio-btn" data-text="a recap of ..." onclick="speak(this)">🔊</span>
+        a recap of ...
+      </div>
       <div class="meaning">……的回顾</div>
-      <div class="example">"George and Harold's recap of our story thus far."</div>
+      <div class="example">
+        <span class="audio-btn audio-btn-sm" data-text="George and Harold's recap of our story thus far." onclick="speak(this)">🔊</span>
+        "George and Harold's recap of our story thus far."
+      </div>
     </div>
     <div class="phrase-item">
-      <div class="phrase">too deep and too mature</div>
+      <div class="phrase">
+        <span class="audio-btn" data-text="too deep and too mature" onclick="speak(this)">🔊</span>
+        too deep and too mature
+      </div>
       <div class="meaning">太深奥太成熟了</div>
-      <div class="example">"For we are too deep. And too mature."</div>
+      <div class="example">
+        <span class="audio-btn audio-btn-sm" data-text="For we are too deep. And too mature." onclick="speak(this)">🔊</span>
+        "For we are too deep. And too mature."
+      </div>
     </div>
     <div class="phrase-item">
-      <div class="phrase">be inspired to do sth.</div>
+      <div class="phrase">
+        <span class="audio-btn" data-text="be inspired to do sth." onclick="speak(this)">🔊</span>
+        be inspired to do sth.
+      </div>
       <div class="meaning">受到激励去做某事</div>
-      <div class="example">"...and it inspired us to write a new Dog Man Novel!!!"</div>
+      <div class="example">
+        <span class="audio-btn audio-btn-sm" data-text="...and it inspired us to write a new Dog Man Novel!!!" onclick="speak(this)">🔊</span>
+        "...and it inspired us to write a new Dog Man Novel!!!"
+      </div>
     </div>
   </div>
 
@@ -135,27 +258,27 @@
   </div>
   <table class="sentences-table">
     <tr><td><div class="num">1</div></td><td>
-      <div class="eng">Wazzup, Rovers?</div>
+      <div class="eng"><span class="audio-btn" data-text="Wazzup, Rovers?" onclick="speak(this)">🔊</span> Wazzup, Rovers?</div>
       <div class="cn">嘿，球迷们好吗？</div>
     </td></tr>
     <tr><td><div class="num">2</div></td><td>
-      <div class="eng">People often ask us, 'Sirs, do you ever miss those childhood days of laughter and merriment?'</div>
+      <div class="eng"><span class="audio-btn" data-text="People often ask us, 'Sirs, do you ever miss those childhood days of laughter and merriment?'" onclick="speak(this)">🔊</span> People often ask us, 'Sirs, do you ever miss those childhood days of laughter and merriment?'</div>
       <div class="cn">人们经常问我们：'先生们，你们会怀念那些充满欢笑和快乐的童年时光吗？'</div>
     </td></tr>
     <tr><td><div class="num">3</div></td><td>
-      <div class="eng">Alas, while we look back fondly upon our callow youths...</div>
+      <div class="eng"><span class="audio-btn" data-text="Alas, while we look back fondly upon our callow youths..." onclick="speak(this)">🔊</span> Alas, while we look back fondly upon our callow youths...</div>
       <div class="cn">唉，虽然我们深情回首我们稚嫩的青春……</div>
     </td></tr>
     <tr><td><div class="num">4</div></td><td>
-      <div class="eng">Anyhoo, we've been reading this really awesome book lately.</div>
+      <div class="eng"><span class="audio-btn" data-text="Anyhoo, we've been reading this really awesome book lately." onclick="speak(this)">🔊</span> Anyhoo, we've been reading this really awesome book lately.</div>
       <div class="cn">总之，我们最近在读一本非常棒的书。</div>
     </td></tr>
     <tr><td><div class="num">5</div></td><td>
-      <div class="eng">It inspired us to write a new Dog Man Novel!!!</div>
+      <div class="eng"><span class="audio-btn" data-text="It inspired us to write a new Dog Man Novel!!!" onclick="speak(this)">🔊</span> It inspired us to write a new Dog Man Novel!!!</div>
       <div class="cn">它激励我们写了一本新的《Dog Man》小说！</div>
     </td></tr>
     <tr><td><div class="num">6</div></td><td>
-      <div class="eng">And soon, a new crime-fighting sensation was unleashed.</div>
+      <div class="eng"><span class="audio-btn" data-text="And soon, a new crime-fighting sensation was unleashed." onclick="speak(this)">🔊</span> And soon, a new crime-fighting sensation was unleashed.</div>
       <div class="cn">很快，一个新的打击犯罪的轰动人物诞生了。</div>
     </td></tr>
   </table>
@@ -166,59 +289,59 @@
   </div>
   <table class="sentences-table">
     <tr><td><div class="num">1</div></td><td>
-      <div class="eng">Wazzup, Rovers?</div>
+      <div class="eng"><span class="audio-btn" data-text="Wazzup, Rovers?" onclick="speak(this)">🔊</span> Wazzup, Rovers?</div>
       <div class="cn">嘿，球迷们好吗？</div>
     </td></tr>
     <tr><td><div class="num">2</div></td><td>
-      <div class="eng">We are 5th graders now, so we are totally mature.</div>
+      <div class="eng"><span class="audio-btn" data-text="We are 5th graders now, so we are totally mature." onclick="speak(this)">🔊</span> We are 5th graders now, so we are totally mature.</div>
       <div class="cn">我们现在是五年级学生了，所以我们非常成熟。</div>
     </td></tr>
     <tr><td><div class="num">3</div></td><td>
-      <div class="eng">Alas, while we look back fondly upon our callow youths...</div>
+      <div class="eng"><span class="audio-btn" data-text="Alas, while we look back fondly upon our callow youths..." onclick="speak(this)">🔊</span> Alas, while we look back fondly upon our callow youths...</div>
       <div class="cn">唉，虽然我们深情回首我们稚嫩的青春……</div>
     </td></tr>
     <tr><td><div class="num">4</div></td><td>
-      <div class="eng">We know we can never return. For we are too deep. And too mature.</div>
+      <div class="eng"><span class="audio-btn" data-text="We know we can never return. For we are too deep. And too mature." onclick="speak(this)">🔊</span> We know we can never return. For we are too deep. And too mature.</div>
       <div class="cn">我们知道我们再也回不去了。因为我们太深奥了。太成熟了。</div>
     </td></tr>
     <tr><td><div class="num">5</div></td><td>
-      <div class="eng">Enlightenment is not merely volition... but duty!</div>
+      <div class="eng"><span class="audio-btn" data-text="Enlightenment is not merely volition... but duty!" onclick="speak(this)">🔊</span> Enlightenment is not merely volition... but duty!</div>
       <div class="cn">启迪不仅是意志……还是责任！</div>
     </td></tr>
     <tr><td><div class="num">6</div></td><td>
-      <div class="eng">Anyhoo, we have been reading this really awesome book lately.</div>
+      <div class="eng"><span class="audio-btn" data-text="Anyhoo, we have been reading this really awesome book lately." onclick="speak(this)">🔊</span> Anyhoo, we have been reading this really awesome book lately.</div>
       <div class="cn">总之，我们最近在读一本非常棒的书。</div>
     </td></tr>
     <tr><td><div class="num">7</div></td><td>
-      <div class="eng">It inspired us to write a NEW Dog Man Novel!</div>
+      <div class="eng"><span class="audio-btn" data-text="It inspired us to write a NEW Dog Man Novel!" onclick="speak(this)">🔊</span> It inspired us to write a NEW Dog Man Novel!</div>
       <div class="cn">它激励我们写了一本新的Dog Man小说！</div>
     </td></tr>
     <tr><td><div class="num">8</div></td><td>
-      <div class="eng">But first... a recap of our story thus far.</div>
+      <div class="eng"><span class="audio-btn" data-text="But first... a recap of our story thus far." onclick="speak(this)">🔊</span> But first... a recap of our story thus far.</div>
       <div class="cn">但首先……回顾一下我们迄今为止的故事。</div>
     </td></tr>
     <tr><td><div class="num">9</div></td><td>
-      <div class="eng">Let us sew the dog head onto the cop body!</div>
+      <div class="eng"><span class="audio-btn" data-text="Let us sew the dog head onto the cop body!" onclick="speak(this)">🔊</span> Let us sew the dog head onto the cop body!</div>
       <div class="cn">我们把狗的头缝到警察的身体上吧！</div>
     </td></tr>
     <tr><td><div class="num">10</div></td><td>
-      <div class="eng">And soon, a new crime-fighting sensation was unleashed.</div>
+      <div class="eng"><span class="audio-btn" data-text="And soon, a new crime-fighting sensation was unleashed." onclick="speak(this)">🔊</span> And soon, a new crime-fighting sensation was unleashed.</div>
       <div class="cn">很快，一个新的打击犯罪的轰动人物诞生了。</div>
     </td></tr>
     <tr><td><div class="num">11</div></td><td>
-      <div class="eng">Hooray for Dog Man!</div>
+      <div class="eng"><span class="audio-btn" data-text="Hooray for Dog Man!" onclick="speak(this)">🔊</span> Hooray for Dog Man!</div>
       <div class="cn">Dog Man万岁！</div>
     </td></tr>
     <tr><td><div class="num">12</div></td><td>
-      <div class="eng">But Petey evil heart is beginning to change because of one little kitten.</div>
+      <div class="eng"><span class="audio-btn" data-text="But Petey evil heart is beginning to change because of one little kitten." onclick="speak(this)">🔊</span> But Petey evil heart is beginning to change because of one little kitten.</div>
       <div class="cn">但Petey邪恶的心开始因为一只小猫而改变。</div>
     </td></tr>
     <tr><td><div class="num">13</div></td><td>
-      <div class="eng">Recently, three new evil villains came to town.</div>
+      <div class="eng"><span class="audio-btn" data-text="Recently, three new evil villains came to town." onclick="speak(this)">🔊</span> Recently, three new evil villains came to town.</div>
       <div class="cn">最近，三个新的邪恶反派来到了镇上。</div>
     </td></tr>
     <tr><td><div class="num">14</div></td><td>
-      <div class="eng">They call themselves The Fleas.</div>
+      <div class="eng"><span class="audio-btn" data-text="They call themselves The Fleas." onclick="speak(this)">🔊</span> They call themselves The Fleas.</div>
       <div class="cn">他们自称跳蚤们。</div>
     </td></tr>
   </table>
