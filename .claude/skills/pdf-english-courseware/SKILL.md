@@ -137,6 +137,7 @@ def extract_chapter(doc, start_idx, end_idx, output_path):
 | **Vocabulary** | 8-15个 | 英文 + 中文释义 + 书中原句 |
 | **Phrases** | 5-8个 | 短语 + 释义 + 例句 |
 | **Sentences** | 5-8个 | 英中对照经典例句 |
+| **Dialogues** | 8-15段 | 角色对话 + 中文翻译 |
 
 ### 词汇选取原则
 - 优先常用词汇（名词/动词/形容词）
@@ -157,6 +158,9 @@ def extract_chapter(doc, start_idx, end_idx, output_path):
     ],
     "sentences": [
       {"english": "原文", "chinese": "翻译"}
+    ],
+    "dialogues": [
+      {"english": "对话原文", "chinese": "中文翻译"}
     ]
   }
 }

@@ -162,6 +162,9 @@ for entry in entries:
     ],
     "sentences": [
       {"english": "Example sentence.", "chinese": "例句翻译。"}
+    ],
+    "dialogues": [
+      {"english": "\"Special Delivery for Chief!\"", "chinese": "「局长有专递！」"}
     ]
   }
 }
@@ -171,6 +174,7 @@ for entry in entries:
 - **词汇**: 从OCR文本中提取有教学价值的单词(中级难度), 每个章节10词左右
 - **短语**: 2-3个词的固定搭配/俚语, 5个左右
 - **例句**: 引用书中原文, 确保准确(OCR可能有误, 需要人工校对)
+- **对白**: 从对话气泡中提取角色对话交换, 8-15段, 确保中英对照准确
 - **翻译**: 中文翻译要准确自然, 符合学生理解水平
 
 ### Step 5: 生成HTML课件

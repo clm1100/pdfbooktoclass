@@ -3,30 +3,146 @@
     "title": "Chapter 6: The Bark Knight Rises",
     "pages": "89-112",
     "vocabulary": [
-      { "word": "indignity", "meaning": "n. 侮辱，轻蔑", "example": "\"Spare me the indignity!!!\"" },
-      { "word": "spare", "meaning": "v. 饶恕；节省", "example": "\"Spare me the indignity!!!\"" },
-      { "word": "directive", "meaning": "n. 指令", "example": "\"80-HD Primary Directive: Obey Li'l Petey\"" },
-      { "word": "primary", "meaning": "adj. 首要的", "example": "\"80-HD Primary Directive\"" },
-      { "word": "syllable", "meaning": "n. 音节", "example": "\"First syllable: 'Pee.' Second syllable: 'Tea.'\"" },
-      { "word": "tunnel", "meaning": "n. 隧道", "example": "\"You dug a tunnel into the Studio.\"" },
-      { "word": "mutt", "meaning": "n. 杂种狗", "example": "\"YA MANGY MUTT!\"" },
-      { "word": "trouble", "meaning": "n. 麻烦，问题", "example": "\"There's gonna be BIG TROUBLE!\"" },
-      { "word": "banned", "meaning": "v. 被禁止的", "example": "\"BANNED From the set! Do Not Let this cop inside!!!\"" }
+      {
+        "word": "indignity",
+        "meaning": "n. 侮辱，轻蔑",
+        "example": "\"Spare me the indignity!!!\""
+      },
+      {
+        "word": "spare",
+        "meaning": "v. 饶恕；节省",
+        "example": "\"Spare me the indignity!!!\""
+      },
+      {
+        "word": "directive",
+        "meaning": "n. 指令",
+        "example": "\"80-HD Primary Directive: Obey Li'l Petey\""
+      },
+      {
+        "word": "primary",
+        "meaning": "adj. 首要的",
+        "example": "\"80-HD Primary Directive\""
+      },
+      {
+        "word": "syllable",
+        "meaning": "n. 音节",
+        "example": "\"First syllable: 'Pee.' Second syllable: 'Tea.'\""
+      },
+      {
+        "word": "tunnel",
+        "meaning": "n. 隧道",
+        "example": "\"You dug a tunnel into the Studio.\""
+      },
+      {
+        "word": "mutt",
+        "meaning": "n. 杂种狗",
+        "example": "\"YA MANGY MUTT!\""
+      },
+      {
+        "word": "trouble",
+        "meaning": "n. 麻烦，问题",
+        "example": "\"There's gonna be BIG TROUBLE!\""
+      },
+      {
+        "word": "banned",
+        "meaning": "v. 被禁止的",
+        "example": "\"BANNED From the set! Do Not Let this cop inside!!!\""
+      }
     ],
     "phrases": [
-      { "phrase": "leave him alone", "meaning": "别管他", "example": "\"Leave him Alone! Everybody makes mistakes!!!\"" },
-      { "phrase": "make mistakes", "meaning": "犯错", "example": "\"Everybody makes mistakes!!!\"" },
-      { "phrase": "get some rest", "meaning": "休息一下", "example": "\"Go home and get some rest!\"" },
-      { "phrase": "another day", "meaning": "改天，另一天", "example": "\"Tomorrow is another day!\"" },
-      { "phrase": "wrong spot", "meaning": "错误的地点", "example": "\"You popped up in the WRONG SPOT!\"" }
+      {
+        "phrase": "leave him alone",
+        "meaning": "别管他",
+        "example": "\"Leave him Alone! Everybody makes mistakes!!!\""
+      },
+      {
+        "phrase": "make mistakes",
+        "meaning": "犯错",
+        "example": "\"Everybody makes mistakes!!!\""
+      },
+      {
+        "phrase": "get some rest",
+        "meaning": "休息一下",
+        "example": "\"Go home and get some rest!\""
+      },
+      {
+        "phrase": "another day",
+        "meaning": "改天，另一天",
+        "example": "\"Tomorrow is another day!\""
+      },
+      {
+        "phrase": "wrong spot",
+        "meaning": "错误的地点",
+        "example": "\"You popped up in the WRONG SPOT!\""
+      }
     ],
     "sentences": [
-      { "english": "Spare me the indignity!!!", "chinese": "饶了我吧！！！" },
-      { "english": "Leave him Alone! Everybody makes mistakes!!!", "chinese": "别管他！每个人都会犯错！！！" },
-      { "english": "Go home and get some rest! Tomorrow is another day!", "chinese": "回家休息吧！明天又是新的一天！" },
-      { "english": "80-HD Primary Directive: Obey Li'l Petey", "chinese": "80-HD首要指令：服从小佩蒂" },
-      { "english": "You popped up in the WRONG SPOT!", "chinese": "你出现在错误的地点！" },
-      { "english": "If I see that Little Dog-headed cop again... There's gonna be BIG TROUBLE!", "chinese": "如果我再看到那个狗头警察……会有大麻烦的！" }
+      {
+        "english": "Spare me the indignity!!!",
+        "chinese": "饶了我吧！！！"
+      },
+      {
+        "english": "Leave him Alone! Everybody makes mistakes!!!",
+        "chinese": "别管他！每个人都会犯错！！！"
+      },
+      {
+        "english": "Go home and get some rest! Tomorrow is another day!",
+        "chinese": "回家休息吧！明天又是新的一天！"
+      },
+      {
+        "english": "80-HD Primary Directive: Obey Li'l Petey",
+        "chinese": "80-HD首要指令：服从小佩蒂"
+      },
+      {
+        "english": "You popped up in the WRONG SPOT!",
+        "chinese": "你出现在错误的地点！"
+      },
+      {
+        "english": "If I see that Little Dog-headed cop again... There's gonna be BIG TROUBLE!",
+        "chinese": "如果我再看到那个狗头警察……会有大麻烦的！"
+      }
+    ],
+    "dialogues": [
+      {
+        "english": "UH-OH! Dog Man is in BIG trouble now!",
+        "chinese": "糟糕！Dog Man现在有大麻烦了！"
+      },
+      {
+        "english": "I've finally figured out a plan to shut this movie DOWN!!! C'mon, Kid!",
+        "chinese": "我终于想出了搞垮这部电影的计划！！！来，孩子！"
+      },
+      {
+        "english": "Don't call me 'kid.' Call me 'Cat Kid.' — Why?",
+        "chinese": "别叫我'孩子'。叫我'Cat Kid'。— 为什么？"
+      },
+      {
+        "english": "It's my superhero name! — We're NOT superheroes! We're super villains!",
+        "chinese": "这是我的超级英雄名字！— 我们不是超级英雄！我们是超级反派！"
+      },
+      {
+        "english": "We're the BAD GUYS, remember? — The pretend bad guys. Right?",
+        "chinese": "我们是坏蛋，记得吗？— 假装当坏蛋。对吧？"
+      },
+      {
+        "english": "C'mon, Cat Kid!!! — Papa?",
+        "chinese": "来吧，Cat Kid！！！— 爸爸？"
+      },
+      {
+        "english": "I'm setting a trap! — Why? — So we can capture Yolay Caprese!",
+        "chinese": "我在设陷阱！— 为什么？— 这样我们就能抓住Yolay Caprese！"
+      },
+      {
+        "english": "The Bark Knight rises! Dog Man digs a tunnel to save the day!",
+        "chinese": "吠叫骑士崛起！Dog Man挖隧道去拯救世界！"
+      },
+      {
+        "english": "I'm gonna GET that dog-headed cop... if it's the last thing I do!",
+        "chinese": "我一定要抓住那个狗头警察……这是我这辈子最后要做的事！"
+      },
+      {
+        "english": "Cat Kid—You SAVED US!!!",
+        "chinese": "Cat Kid——你救了我们！！！"
+      }
     ]
   }
 }

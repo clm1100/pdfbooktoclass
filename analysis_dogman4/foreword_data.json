@@ -105,6 +105,52 @@
         "english": "And soon, a new crime-fighting sensation was unleashed.",
         "chinese": "很快，一个新的打击犯罪的轰动人物诞生了。"
       }
+    ],
+    "dialogues": [
+      {
+        "english": "We're George and Harold!",
+        "chinese": "我们是George和Harold！"
+      },
+      {
+        "english": "As you might remember, we're in 5th Grade now. That means we're totally mature!",
+        "chinese": "你可能还记得，我们现在上五年级了。这意味着我们完全成熟了！"
+      },
+      {
+        "english": "And deep, too, y'all!",
+        "chinese": "而且还很有深度呢！"
+      },
+      {
+        "english": "Our new teacher has been making us read all of these old-timey books.",
+        "chinese": "我们的新老师让我们读好多老掉牙的书。"
+      },
+      {
+        "english": "What a splendid book, my good man! Let me adjust my monocle so I may imbibe its essence.",
+        "chinese": "多么精彩的书啊，我的好先生！让我调整一下单片眼镜，好细细品味它的精髓。"
+      },
+      {
+        "english": "Those aren't monocles! They're just rings from plastic milk jugs!",
+        "chinese": "那不是单片眼镜！那只是塑料牛奶罐上的环！"
+      },
+      {
+        "english": "What? We can't use our imaginations anymore?",
+        "chinese": "怎么？我们现在不能用想象力了吗？"
+      },
+      {
+        "english": "One of those old-timey books was called EAST OF EDEN.",
+        "chinese": "其中一本老书叫《伊甸之东》。"
+      },
+      {
+        "english": "THOU MAYEST!!! What does that mean?",
+        "chinese": "「你可以」！！！这是什么意思？"
+      },
+      {
+        "english": "It means you have a choice. Free will!",
+        "chinese": "这意味着你有选择权。自由意志！"
+      },
+      {
+        "english": "It inspired us to write our own sequel to EAST OF EDEN.",
+        "chinese": "它启发我们写了《伊甸之东》的续集。"
+      }
     ]
   }
 }

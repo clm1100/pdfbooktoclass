@@ -91,6 +91,48 @@
         "english": "And so, the three friends worked and played together... until it was time for bed.",
         "chinese": "就这样，三个朋友一起工作一起玩耍……直到该睡觉的时候。"
       }
+    ],
+    "dialogues": [
+      {
+        "english": "Maybe he just needs a little kick!! — PAPA! NO!!!",
+        "chinese": "也许他就是需要踢一脚！！— 爸爸！不！！！"
+      },
+      {
+        "english": "Yep! I was right!!! All he needed was a little kick!!!",
+        "chinese": "没错！我就说嘛！！！他就是需要踢一脚！！！"
+      },
+      {
+        "english": "Belly-achin'!!! Such a baby!!!",
+        "chinese": "肚子疼！！！真是个宝宝！！！"
+      },
+      {
+        "english": "He wasn't even your friend!!!",
+        "chinese": "他甚至不是你的朋友！！！"
+      },
+      {
+        "english": "And besides—friends don't matter anyway!",
+        "chinese": "而且——朋友根本不重要！"
+      },
+      {
+        "english": "It's all about FAMILY!!! Your blood! Your roots! Your destiny!",
+        "chinese": "重要的是家人！！！你的血脉！你的根源！你的命运！"
+      },
+      {
+        "english": "That's what's important!",
+        "chinese": "这才是最重要的！"
+      },
+      {
+        "english": "You don't have to be perfect to be good.",
+        "chinese": "你不必完美，才能变好。"
+      },
+      {
+        "english": "I'll never be perfect... — That's OK. Nobody is.",
+        "chinese": "我永远不会完美……— 没关系。没有人是完美的。"
+      },
+      {
+        "english": "We're all misfits... and that's OK!",
+        "chinese": "我们都是格格不入的人……但这没关系！"
+      }
     ]
   }
 }

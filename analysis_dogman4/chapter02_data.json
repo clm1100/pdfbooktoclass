@@ -3,30 +3,154 @@
     "title": "Chapter 2: Hollywood Hero",
     "pages": "29-44",
     "vocabulary": [
-      { "word": "maverick", "meaning": "n. 特立独行的人", "example": "\"He's a maverick.\"" },
-      { "word": "director", "meaning": "n. 导演", "example": "\"Sam Hamilton, a big-time Hollywood Director.\"" },
-      { "word": "stuntwoman", "meaning": "n. 女特技演员", "example": "\"Yolay Caprese, the world's greatest stuntwoman.\"" },
-      { "word": "guard", "meaning": "v. 保卫，守卫", "example": "\"You shall be my bodyguard!\"" },
-      { "word": "bodyguard", "meaning": "n. 保镖", "example": "\"You shall be my bodyguard!\"" },
-      { "word": "reward", "meaning": "v./n. 奖励，奖赏", "example": "\"And I shall reward you with Tummy Rubs!\"" },
-      { "word": "intelligence", "meaning": "n. 智力；情报", "example": "\"It's got depth, intelligence, and passion.\"" },
-      { "word": "passion", "meaning": "n. 激情，热情", "example": "\"It's got depth, intelligence, and passion.\"" },
-      { "word": "idiot", "meaning": "n. 白痴，笨蛋", "example": "\"He is an IDIOT!!!\"" },
-      { "word": "poster", "meaning": "n. 海报", "example": "\"Gimme that Poster!\"" }
+      {
+        "word": "maverick",
+        "meaning": "n. 特立独行的人",
+        "example": "\"He's a maverick.\""
+      },
+      {
+        "word": "director",
+        "meaning": "n. 导演",
+        "example": "\"Sam Hamilton, a big-time Hollywood Director.\""
+      },
+      {
+        "word": "stuntwoman",
+        "meaning": "n. 女特技演员",
+        "example": "\"Yolay Caprese, the world's greatest stuntwoman.\""
+      },
+      {
+        "word": "guard",
+        "meaning": "v. 保卫，守卫",
+        "example": "\"You shall be my bodyguard!\""
+      },
+      {
+        "word": "bodyguard",
+        "meaning": "n. 保镖",
+        "example": "\"You shall be my bodyguard!\""
+      },
+      {
+        "word": "reward",
+        "meaning": "v./n. 奖励，奖赏",
+        "example": "\"And I shall reward you with Tummy Rubs!\""
+      },
+      {
+        "word": "intelligence",
+        "meaning": "n. 智力；情报",
+        "example": "\"It's got depth, intelligence, and passion.\""
+      },
+      {
+        "word": "passion",
+        "meaning": "n. 激情，热情",
+        "example": "\"It's got depth, intelligence, and passion.\""
+      },
+      {
+        "word": "idiot",
+        "meaning": "n. 白痴，笨蛋",
+        "example": "\"He is an IDIOT!!!\""
+      },
+      {
+        "word": "poster",
+        "meaning": "n. 海报",
+        "example": "\"Gimme that Poster!\""
+      }
     ],
     "phrases": [
-      { "phrase": "big-time", "meaning": "一流的，顶级的", "example": "\"He's a big-time Hollywood Director.\"" },
-      { "phrase": "give one more chance", "meaning": "再给一次机会", "example": "\"OK! I'll give him one more chance!\"" },
-      { "phrase": "tummy rubs", "meaning": "揉肚子", "example": "\"I shall reward you with Tummy Rubs!\"" },
-      { "phrase": "one more chance", "meaning": "再一次机会", "example": "\"I'll give him one more chance!\"" }
+      {
+        "phrase": "big-time",
+        "meaning": "一流的，顶级的",
+        "example": "\"He's a big-time Hollywood Director.\""
+      },
+      {
+        "phrase": "give one more chance",
+        "meaning": "再给一次机会",
+        "example": "\"OK! I'll give him one more chance!\""
+      },
+      {
+        "phrase": "tummy rubs",
+        "meaning": "揉肚子",
+        "example": "\"I shall reward you with Tummy Rubs!\""
+      },
+      {
+        "phrase": "one more chance",
+        "meaning": "再一次机会",
+        "example": "\"I'll give him one more chance!\""
+      }
     ],
     "sentences": [
-      { "english": "Dog Man should be here any minute.", "chinese": "Dog Man随时都会到。" },
-      { "english": "He's a maverick. He's the thinking man's Rin Tin Tin!", "chinese": "他是个特立独行的家伙。他是思想家的Rin Tin Tin！" },
-      { "english": "You shall be my bodyguard! And I shall reward you with Tummy Rubs!", "chinese": "你来做我的保镖！我会奖励你揉肚子！" },
-      { "english": "OK! I'll give him one more chance!", "chinese": "好吧！我再给他一次机会！" },
-      { "english": "Don't Do it... Don't Do it! Good Doggy!!!", "chinese": "别做……别做！好狗狗！！！" },
-      { "english": "He is an IDIOT!!! But he's the best cop we've got!", "chinese": "他是个白痴！！！但他是我们最好的警察！" }
+      {
+        "english": "Dog Man should be here any minute.",
+        "chinese": "Dog Man随时都会到。"
+      },
+      {
+        "english": "He's a maverick. He's the thinking man's Rin Tin Tin!",
+        "chinese": "他是个特立独行的家伙。他是思想家的Rin Tin Tin！"
+      },
+      {
+        "english": "You shall be my bodyguard! And I shall reward you with Tummy Rubs!",
+        "chinese": "你来做我的保镖！我会奖励你揉肚子！"
+      },
+      {
+        "english": "OK! I'll give him one more chance!",
+        "chinese": "好吧！我再给他一次机会！"
+      },
+      {
+        "english": "Don't Do it... Don't Do it! Good Doggy!!!",
+        "chinese": "别做……别做！好狗狗！！！"
+      },
+      {
+        "english": "He is an IDIOT!!! But he's the best cop we've got!",
+        "chinese": "他是个白痴！！！但他是我们最好的警察！"
+      }
+    ],
+    "dialogues": [
+      {
+        "english": "Dog Man should be here any minute. — Is he ALWAYS this late?",
+        "chinese": "Dog Man应该马上到。— 他总是这么晚吗？"
+      },
+      {
+        "english": "Yeah—but he's a maverick! He plays by his own rules... but he gets the job done!",
+        "chinese": "是啊——但他是个独行侠！他按自己的规则来……但他能把事情搞定！"
+      },
+      {
+        "english": "He's the thinking man's Rin Tin Tin!!!",
+        "chinese": "他是有思想的Rin Tin Tin！！！"
+      },
+      {
+        "english": "WHY DO WE HAVE TO GO THROUGH THIS EVERY DAY?",
+        "chinese": "我们为什么每天都要来这一套？"
+      },
+      {
+        "english": "Dog Man, you are going to be the BARK KNIGHT!",
+        "chinese": "Dog Man，你将成为吠叫骑士！"
+      },
+      {
+        "english": "Ain't that right, Dog Man?",
+        "chinese": "对吧，Dog Man？"
+      },
+      {
+        "english": "OK! Let's go make a movie!",
+        "chinese": "OK！我们去拍电影吧！"
+      },
+      {
+        "english": "This is gonna be GREAT!",
+        "chinese": "这一定会很棒！"
+      },
+      {
+        "english": "I'm Yolay Caprese, the world's greatest stuntman! I'll be doing my own stunts!",
+        "chinese": "我是Yolay Caprese，世界上最棒的特技演员！我要亲自做特技！"
+      },
+      {
+        "english": "And I bet he won't make any mistakes this time!",
+        "chinese": "我打赌他这次不会搞砸！"
+      },
+      {
+        "english": "You're the bodyguard! — Oh, boy! I get to protect Yolay Caprese!",
+        "chinese": "你是保镖！— 哦，太好了！我可以保护Yolay Caprese！"
+      },
+      {
+        "english": "Just make sure nothing bad happens! — You can count on me!",
+        "chinese": "确保不出任何事！— 包在我身上！"
+      }
     ]
   }
 }

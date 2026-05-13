@@ -3,30 +3,146 @@
     "title": "Chapter 4: An Aching Kind of Growing",
     "pages": "55-74",
     "vocabulary": [
-      { "word": "reporter", "meaning": "n. 记者", "example": "\"I'm Sarah Hatoff, the world's greatest reporter.\"" },
-      { "word": "nanny", "meaning": "n. 保姆", "example": "\"You must be the nanny!\"" },
-      { "word": "action hero", "meaning": "n. 动作英雄", "example": "\"International action hero Ding-Dong Magoo!\"" },
-      { "word": "miniature", "meaning": "adj. 微型的", "example": "\"These miniature buildings are so realistic!\"" },
-      { "word": "remote", "meaning": "n. 遥控器", "example": "\"That could be dangerous if the remote fell into the wrong hands!\"" },
-      { "word": "disguise", "meaning": "n. 伪装", "example": "\"Dump this old Lady disguise.\"" },
-      { "word": "filthy", "meaning": "adj. 肮脏的", "example": "\"A filthy rotten low-down good-for-nothin'!\"" },
-      { "word": "contemptible", "meaning": "adj. 可鄙的", "example": "\"Contemptible despicable loathsome detestable!\"" },
-      { "word": "despicable", "meaning": "adj. 卑鄙的", "example": "\"Despicable loathsome detestable!\"" },
-      { "word": "retractable", "meaning": "adj. 可伸缩的", "example": "\"Retractable steel claws!\"" }
+      {
+        "word": "reporter",
+        "meaning": "n. 记者",
+        "example": "\"I'm Sarah Hatoff, the world's greatest reporter.\""
+      },
+      {
+        "word": "nanny",
+        "meaning": "n. 保姆",
+        "example": "\"You must be the nanny!\""
+      },
+      {
+        "word": "action hero",
+        "meaning": "n. 动作英雄",
+        "example": "\"International action hero Ding-Dong Magoo!\""
+      },
+      {
+        "word": "miniature",
+        "meaning": "adj. 微型的",
+        "example": "\"These miniature buildings are so realistic!\""
+      },
+      {
+        "word": "remote",
+        "meaning": "n. 遥控器",
+        "example": "\"That could be dangerous if the remote fell into the wrong hands!\""
+      },
+      {
+        "word": "disguise",
+        "meaning": "n. 伪装",
+        "example": "\"Dump this old Lady disguise.\""
+      },
+      {
+        "word": "filthy",
+        "meaning": "adj. 肮脏的",
+        "example": "\"A filthy rotten low-down good-for-nothin'!\""
+      },
+      {
+        "word": "contemptible",
+        "meaning": "adj. 可鄙的",
+        "example": "\"Contemptible despicable loathsome detestable!\""
+      },
+      {
+        "word": "despicable",
+        "meaning": "adj. 卑鄙的",
+        "example": "\"Despicable loathsome detestable!\""
+      },
+      {
+        "word": "retractable",
+        "meaning": "adj. 可伸缩的",
+        "example": "\"Retractable steel claws!\""
+      }
     ],
     "phrases": [
-      { "phrase": "the world's greatest", "meaning": "世界上最伟大的", "example": "\"The world's greatest reporter.\"" },
-      { "phrase": "piece de resistance", "meaning": "压轴之作", "example": "\"Check out our Pièce de résistance!\"" },
-      { "phrase": "kick off", "meaning": "踢掉", "example": "\"I can kick off these high heels.\"" },
-      { "phrase": "dress like my true self", "meaning": "打扮成真实的自己", "example": "\"Start dressin' like my True Self!\"" }
+      {
+        "phrase": "the world's greatest",
+        "meaning": "世界上最伟大的",
+        "example": "\"The world's greatest reporter.\""
+      },
+      {
+        "phrase": "piece de resistance",
+        "meaning": "压轴之作",
+        "example": "\"Check out our Pièce de résistance!\""
+      },
+      {
+        "phrase": "kick off",
+        "meaning": "踢掉",
+        "example": "\"I can kick off these high heels.\""
+      },
+      {
+        "phrase": "dress like my true self",
+        "meaning": "打扮成真实的自己",
+        "example": "\"Start dressin' like my True Self!\""
+      }
     ],
     "sentences": [
-      { "english": "I'm Sarah Hatoff, the world's greatest reporter.", "chinese": "我是莎拉·哈托夫，世界上最伟大的记者。" },
-      { "english": "Wow! It's international action hero Ding-Dong Magoo!", "chinese": "哇！这是国际动作明星叮咚马古！" },
-      { "english": "These miniature buildings are so realistic!", "chinese": "这些微型建筑太逼真了！" },
-      { "english": "Gee, that seems like it could be dangerous if the remote fell into the wrong hands!", "chinese": "哎呀，如果遥控器落到坏人手里，那似乎会很危险！" },
-      { "english": "Aw, that would never happen! I guarantee it!", "chinese": "噢，那绝不会发生！我保证！" },
-      { "english": "Do it for FUN!", "chinese": "为了好玩才做！" }
+      {
+        "english": "I'm Sarah Hatoff, the world's greatest reporter.",
+        "chinese": "我是莎拉·哈托夫，世界上最伟大的记者。"
+      },
+      {
+        "english": "Wow! It's international action hero Ding-Dong Magoo!",
+        "chinese": "哇！这是国际动作明星叮咚马古！"
+      },
+      {
+        "english": "These miniature buildings are so realistic!",
+        "chinese": "这些微型建筑太逼真了！"
+      },
+      {
+        "english": "Gee, that seems like it could be dangerous if the remote fell into the wrong hands!",
+        "chinese": "哎呀，如果遥控器落到坏人手里，那似乎会很危险！"
+      },
+      {
+        "english": "Aw, that would never happen! I guarantee it!",
+        "chinese": "噢，那绝不会发生！我保证！"
+      },
+      {
+        "english": "Do it for FUN!",
+        "chinese": "为了好玩才做！"
+      }
+    ],
+    "dialogues": [
+      {
+        "english": "Hi, I'm Sarah Hatoff, the world's greatest reporter. Today is the first day of shooting for the new Dog Man movie!",
+        "chinese": "嗨，我是Sarah Hatoff，世界上最棒的记者。今天是Dog Man新电影开拍的第一天！"
+      },
+      {
+        "english": "Let's meet some of the fans! Oh, look! It's Li'l Petey!",
+        "chinese": "让我们采访些粉丝吧！哦，快看！是小Petey！"
+      },
+      {
+        "english": "Hi, Sarah. Hi, Zuzu. — You must be the nanny! Are you excited about the Dog Man movie?",
+        "chinese": "嗨，Sarah。嗨，Zuzu。— 你一定是保姆吧！对Dog Man电影感到兴奋吗？"
+      },
+      {
+        "english": "This is the WORST movie idea EVER!!! — Yeah! But it's gonna make a billion dollars!",
+        "chinese": "这是有史以来最烂的电影创意！！！— 是啊！但能赚十亿美金呢！"
+      },
+      {
+        "english": "Here come the stars!",
+        "chinese": "明星们来了！"
+      },
+      {
+        "english": "I'm Yolay Caprese! I do all my own stunts!",
+        "chinese": "我是Yolay Caprese！我亲自做所有特技！"
+      },
+      {
+        "english": "Don't worry, Yolay. Dog Man will protect you!",
+        "chinese": "别担心，Yolay。Dog Man会保护你！"
+      },
+      {
+        "english": "We're the bad guys, remember? — Yes! But we're only PRETENDING to be bad guys!",
+        "chinese": "我们是坏蛋，记得吗？— 是！但我们只是假装当坏蛋！"
+      },
+      {
+        "english": "Dude, we are TOTALLY rockin' these bad guy costumes!",
+        "chinese": "哥们，我们穿坏蛋装真是太帅了！"
+      },
+      {
+        "english": "This is just for pretend, though, right? — Sure, kid! It's ALL just make-believe!",
+        "chinese": "这只是假装的对吧？— 当然，孩子！全都是假装的！"
+      }
     ]
   }
 }

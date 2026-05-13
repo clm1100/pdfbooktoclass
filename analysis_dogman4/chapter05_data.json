@@ -3,29 +3,141 @@
     "title": "Chapter 5: The Dog-Man",
     "pages": "75-88",
     "vocabulary": [
-      { "word": "fired", "meaning": "v. 被解雇", "example": "\"DOG MAN, YOU'RE FIRED!\"" },
-      { "word": "apology", "meaning": "n. 道歉", "example": "\"You owe him an APOLOGY!!!\"" },
-      { "word": "guard", "meaning": "v. 守卫，看守", "example": "\"You're supposed to be guarding YOLAY CAPRESE!\"" },
-      { "word": "ruin", "meaning": "v. 毁掉", "example": "\"Then he ruined the big Dramatic Scene!\"" },
-      { "word": "dramatic", "meaning": "adj. 戏剧性的", "example": "\"He ruined the big dramatic scene!\"" },
-      { "word": "apologize", "meaning": "v. 道歉", "example": "\"You owe him an apology!\"" },
-      { "word": "scene", "meaning": "n. 场景，场面", "example": "\"He ruined the big Dramatic Scene!\"" },
-      { "word": "trip", "meaning": "v. 绊倒", "example": "\"You made Ding-Dong Magoo trip and fall down!\"" }
+      {
+        "word": "fired",
+        "meaning": "v. 被解雇",
+        "example": "\"DOG MAN, YOU'RE FIRED!\""
+      },
+      {
+        "word": "apology",
+        "meaning": "n. 道歉",
+        "example": "\"You owe him an APOLOGY!!!\""
+      },
+      {
+        "word": "guard",
+        "meaning": "v. 守卫，看守",
+        "example": "\"You're supposed to be guarding YOLAY CAPRESE!\""
+      },
+      {
+        "word": "ruin",
+        "meaning": "v. 毁掉",
+        "example": "\"Then he ruined the big Dramatic Scene!\""
+      },
+      {
+        "word": "dramatic",
+        "meaning": "adj. 戏剧性的",
+        "example": "\"He ruined the big dramatic scene!\""
+      },
+      {
+        "word": "apologize",
+        "meaning": "v. 道歉",
+        "example": "\"You owe him an apology!\""
+      },
+      {
+        "word": "scene",
+        "meaning": "n. 场景，场面",
+        "example": "\"He ruined the big Dramatic Scene!\""
+      },
+      {
+        "word": "trip",
+        "meaning": "v. 绊倒",
+        "example": "\"You made Ding-Dong Magoo trip and fall down!\""
+      }
     ],
     "phrases": [
-      { "phrase": "enough is enough", "meaning": "够了，适可而止", "example": "\"ENOUGH iS ENOUGH!\"" },
-      { "phrase": "ready to roll", "meaning": "准备出发", "example": "\"I'm Ready to Roll!!!\"" },
-      { "phrase": "supposed to", "meaning": "应该", "example": "\"You're supposed to be guarding YOLAY CAPRESE!\"" },
-      { "phrase": "fall down", "meaning": "摔倒", "example": "\"You made him trip and fall down!\"" },
-      { "phrase": "one more bad thing", "meaning": "再一件坏事", "example": "\"If one MORE BAD Thing happens...\"" }
+      {
+        "phrase": "enough is enough",
+        "meaning": "够了，适可而止",
+        "example": "\"ENOUGH iS ENOUGH!\""
+      },
+      {
+        "phrase": "ready to roll",
+        "meaning": "准备出发",
+        "example": "\"I'm Ready to Roll!!!\""
+      },
+      {
+        "phrase": "supposed to",
+        "meaning": "应该",
+        "example": "\"You're supposed to be guarding YOLAY CAPRESE!\""
+      },
+      {
+        "phrase": "fall down",
+        "meaning": "摔倒",
+        "example": "\"You made him trip and fall down!\""
+      },
+      {
+        "phrase": "one more bad thing",
+        "meaning": "再一件坏事",
+        "example": "\"If one MORE BAD Thing happens...\""
+      }
     ],
     "sentences": [
-      { "english": "ENOUGH iS ENOUGH! I have HAD iT with these DOG-Gone Crimes!", "chinese": "够了！我受够了这些该死的罪行！" },
-      { "english": "I'm Ready to Roll!!!", "chinese": "我准备好了！！！" },
-      { "english": "You're supposed to be guarding YOLAY CAPRESE! Not Sleeping on the Set!", "chinese": "你应该在保护尤莱·卡普雷塞！不是在片场睡觉！" },
-      { "english": "You owe him an APOLOGY!!! He Licked the inside of my mouth!!!", "chinese": "你应该向他道歉！！！他舔了我嘴巴里面！！！" },
-      { "english": "DOG MAN, YOU'RE FIRED!", "chinese": "狗警探，你被开除了！" },
-      { "english": "We've had Too many Problems... And if One MORE BAD Thing happens...", "chinese": "我们已经遇到太多问题了……如果再发生一件坏事……" }
+      {
+        "english": "ENOUGH iS ENOUGH! I have HAD iT with these DOG-Gone Crimes!",
+        "chinese": "够了！我受够了这些该死的罪行！"
+      },
+      {
+        "english": "I'm Ready to Roll!!!",
+        "chinese": "我准备好了！！！"
+      },
+      {
+        "english": "You're supposed to be guarding YOLAY CAPRESE! Not Sleeping on the Set!",
+        "chinese": "你应该在保护尤莱·卡普雷塞！不是在片场睡觉！"
+      },
+      {
+        "english": "You owe him an APOLOGY!!! He Licked the inside of my mouth!!!",
+        "chinese": "你应该向他道歉！！！他舔了我嘴巴里面！！！"
+      },
+      {
+        "english": "DOG MAN, YOU'RE FIRED!",
+        "chinese": "狗警探，你被开除了！"
+      },
+      {
+        "english": "We've had Too many Problems... And if One MORE BAD Thing happens...",
+        "chinese": "我们已经遇到太多问题了……如果再发生一件坏事……"
+      }
+    ],
+    "dialogues": [
+      {
+        "english": "I have HAD it with these DOG-Gone crimes in this DOG-Gone city!!!",
+        "chinese": "我受够了这个该死的城市里这些该死的犯罪！！！"
+      },
+      {
+        "english": "Get me the DOG-MAN!!! — Here I am, chief! I'm ready to roll!!!",
+        "chinese": "给我叫Dog Man来！！！— 我来了，局长！准备出发！！！"
+      },
+      {
+        "english": "You've been a BAD DOGGY! DOG MAN!!",
+        "chinese": "你真是个坏狗狗！DOG MAN！！"
+      },
+      {
+        "english": "And if one MORE thing goes wrong, you're FIRED!",
+        "chinese": "如果再搞砸一件事，你就被炒了！"
+      },
+      {
+        "english": "He's gonna lick my face!!! I can't take it! Spare me the indignity!!!",
+        "chinese": "他要舔我的脸！！！我受不了了！饶了我吧！！！"
+      },
+      {
+        "english": "What did you do THIS time? — Were you a bad doggy AGAIN?",
+        "chinese": "你这次又干了什么？— 你又当坏狗狗了？"
+      },
+      {
+        "english": "Leave him alone! Everybody makes mistakes!!!",
+        "chinese": "别欺负他！每个人都会犯错！！！"
+      },
+      {
+        "english": "He's hiding behind that plant again!",
+        "chinese": "他又躲在那棵植物后面了！"
+      },
+      {
+        "english": "You're FIRED, Dog Man! Turn in your badge!",
+        "chinese": "你被炒了，Dog Man！交出你的警徽！"
+      },
+      {
+        "english": "But chief—! — NO BUTS! You're THROUGH!",
+        "chinese": "但局长——！— 没有但是！你完了！"
+      }
     ]
   }
 }

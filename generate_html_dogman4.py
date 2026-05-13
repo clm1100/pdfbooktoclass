@@ -111,7 +111,7 @@ def top_nav(prev, next_info):
 def render_chapter(folder, badge, ch_title, subtitle, badge_text, summary, prev, next_info):
     json_path = os.path.join(BASE_DIR, 'analysis_dogman4', f'{folder}_data.json')
     if not os.path.exists(json_path):
-        print(f'⚠️  {json_path} 不存在，跳过')
+        print(f'⚠️ {json_path} 不存在，跳过')
         return
     with open(json_path, 'r', encoding='utf-8') as f:
         data = json.load(f)
@@ -248,7 +248,7 @@ def render_chapter(folder, badge, ch_title, subtitle, badge_text, summary, prev,
     os.makedirs(out_dir, exist_ok=True)
     with open(os.path.join(out_dir, 'index.html'), 'w', encoding='utf-8') as f:
         f.write(html)
-    print(f'✅ {folder} ({ch_title}) — {len(ch["vocabulary"])}词 {len(ch["phrases"])}短语 {len(ch["sentences"])}句 {dialogue_count}对白')
+    print(f'[OK] {folder} ({ch_title}) — {len(ch["vocabulary"])}词 {len(ch["phrases"])}短语 {len(ch["sentences"])}句 {dialogue_count}对白')
 
 def render_index():
     items = ''
@@ -376,7 +376,7 @@ def render_index():
     path = os.path.join(BASE_DIR, 'courseware', 'dogman4', 'index.html')
     with open(path, 'w', encoding='utf-8') as f:
         f.write(html)
-    print(f'✅ 首页已生成 (dogman4)')
+    print(f'[OK] 首页已生成 (dogman4)')
 
 
 def main():
@@ -384,7 +384,7 @@ def main():
     for folder, badge, ch_title, subtitle, badge_text, summary, prev, next_info in CHAPTERS:
         render_chapter(folder, badge, ch_title, subtitle, badge_text, summary, prev, next_info)
     render_index()
-    print(f'\n✅ 全部完成! 共 {len(CHAPTERS)} 个章节')
+    print(f'\n[OK] 全部完成! 共 {len(CHAPTERS)} 个章节')
 
 if __name__ == '__main__':
     main()

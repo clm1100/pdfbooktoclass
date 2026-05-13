@@ -3,29 +3,141 @@
     "title": "Chapter 8: Destroy All Weenies",
     "pages": "147-170",
     "vocabulary": [
-      { "word": "disaster", "meaning": "n. 灾难", "example": "\"I have HAD it with these Dog-Gone Disasters!\"" },
-      { "word": "ruined", "meaning": "adj. 毁灭的，破产的", "example": "\"I'm Ruined!\"" },
-      { "word": "organize", "meaning": "v. 组织", "example": "\"Soon, the Mecha-Weenies began to Organize!\"" },
-      { "word": "destroy", "meaning": "v. 摧毁，破坏", "example": "\"Destroy This City!\"" },
-      { "word": "correction", "meaning": "n. 纠正，更正", "example": "\"Correction: Thirty to Six!!!\"" },
-      { "word": "outnumbered", "meaning": "adj. 数量上占劣势的", "example": "\"You guys are outnumbered!\"" },
-      { "word": "superhero", "meaning": "n. 超级英雄", "example": "\"Make up a Superhero name!\"" },
-      { "word": "scary", "meaning": "adj. 吓人的", "example": "\"What's so scary about a purse???\"" },
-      { "word": "purse", "meaning": "n. 钱包，手提包", "example": "\"Bearer of the Purse!\"" }
+      {
+        "word": "disaster",
+        "meaning": "n. 灾难",
+        "example": "\"I have HAD it with these Dog-Gone Disasters!\""
+      },
+      {
+        "word": "ruined",
+        "meaning": "adj. 毁灭的，破产的",
+        "example": "\"I'm Ruined!\""
+      },
+      {
+        "word": "organize",
+        "meaning": "v. 组织",
+        "example": "\"Soon, the Mecha-Weenies began to Organize!\""
+      },
+      {
+        "word": "destroy",
+        "meaning": "v. 摧毁，破坏",
+        "example": "\"Destroy This City!\""
+      },
+      {
+        "word": "correction",
+        "meaning": "n. 纠正，更正",
+        "example": "\"Correction: Thirty to Six!!!\""
+      },
+      {
+        "word": "outnumbered",
+        "meaning": "adj. 数量上占劣势的",
+        "example": "\"You guys are outnumbered!\""
+      },
+      {
+        "word": "superhero",
+        "meaning": "n. 超级英雄",
+        "example": "\"Make up a Superhero name!\""
+      },
+      {
+        "word": "scary",
+        "meaning": "adj. 吓人的",
+        "example": "\"What's so scary about a purse???\""
+      },
+      {
+        "word": "purse",
+        "meaning": "n. 钱包，手提包",
+        "example": "\"Bearer of the Purse!\""
+      }
     ],
     "phrases": [
-      { "phrase": "had it with", "meaning": "受够了", "example": "\"I have HAD it with these Dog-Gone Disasters!\"" },
-      { "phrase": "cutie pie", "meaning": "可爱的人", "example": "\"Oh, Look at the little cutie pies!\"" },
-      { "phrase": "make up a name", "meaning": "编一个名字", "example": "\"Make up a Superhero name!\"" },
-      { "phrase": "totally ripped", "meaning": "肌肉发达的", "example": "\"We're ToTally Ripped!\"" }
+      {
+        "phrase": "had it with",
+        "meaning": "受够了",
+        "example": "\"I have HAD it with these Dog-Gone Disasters!\""
+      },
+      {
+        "phrase": "cutie pie",
+        "meaning": "可爱的人",
+        "example": "\"Oh, Look at the little cutie pies!\""
+      },
+      {
+        "phrase": "make up a name",
+        "meaning": "编一个名字",
+        "example": "\"Make up a Superhero name!\""
+      },
+      {
+        "phrase": "totally ripped",
+        "meaning": "肌肉发达的",
+        "example": "\"We're ToTally Ripped!\""
+      }
     ],
     "sentences": [
-      { "english": "I have HAD it with these Dog-Gone Disasters in this Dog-Gone Studio!!!", "chinese": "我受够了这个该死的工作室里的该死的灾难！！！" },
-      { "english": "How Could Things get Any Worse?", "chinese": "事情怎么能变得更糟呢？" },
-      { "english": "Listen up, bubs! Destroy This City!", "chinese": "听好了，小子们！摧毁这座城市！" },
-      { "english": "I think we're gonna have to fight these guys! But you can't eat 'em, Dog Man! They're Robots!", "chinese": "我想我们得跟这些家伙打一架！但你不能吃他们，狗警探！他们是机器人！" },
-      { "english": "Does anybody ELSE think I'm a dumb Superhero?", "chinese": "还有别人觉得我是个愚蠢的超级英雄吗？" },
-      { "english": "Correction: Thirty to Six!!!", "chinese": "更正：三十对六！！！" }
+      {
+        "english": "I have HAD it with these Dog-Gone Disasters in this Dog-Gone Studio!!!",
+        "chinese": "我受够了这个该死的工作室里的该死的灾难！！！"
+      },
+      {
+        "english": "How Could Things get Any Worse?",
+        "chinese": "事情怎么能变得更糟呢？"
+      },
+      {
+        "english": "Listen up, bubs! Destroy This City!",
+        "chinese": "听好了，小子们！摧毁这座城市！"
+      },
+      {
+        "english": "I think we're gonna have to fight these guys! But you can't eat 'em, Dog Man! They're Robots!",
+        "chinese": "我想我们得跟这些家伙打一架！但你不能吃他们，狗警探！他们是机器人！"
+      },
+      {
+        "english": "Does anybody ELSE think I'm a dumb Superhero?",
+        "chinese": "还有别人觉得我是个愚蠢的超级英雄吗？"
+      },
+      {
+        "english": "Correction: Thirty to Six!!!",
+        "chinese": "更正：三十对六！！！"
+      }
+    ],
+    "dialogues": [
+      {
+        "english": "I have HAD it with these dog-gone disasters in this dog-gone studio!!!",
+        "chinese": "我受够了这个破制片厂里的这些破灾难！！！"
+      },
+      {
+        "english": "Me Too! — Me Three! — I'm Ruined!",
+        "chinese": "我也是！— 我三也是！— 我完蛋了！"
+      },
+      {
+        "english": "How could things get any worse?",
+        "chinese": "情况还能更糟吗？"
+      },
+      {
+        "english": "I'm gonna get that dog-headed cop... if it's the LAST thing I do!",
+        "chinese": "我要抓住那个狗头警察……这是我这辈子最后一件事！"
+      },
+      {
+        "english": "Weenies began to organize! Listen up, bubs!",
+        "chinese": "热狗们开始组织起来了！听好了，兄弟们！"
+      },
+      {
+        "english": "Cat Kid—You SAVED US!!!",
+        "chinese": "Cat Kid——你救了我们！！！"
+      },
+      {
+        "english": "We're the SUPER HEROES! — Actually, we're just regular heroes.",
+        "chinese": "我们是超级英雄！— 其实，我们只是普通英雄。"
+      },
+      {
+        "english": "But we SAVED the day! — Yeah, we totally did!",
+        "chinese": "但我们拯救了这一天！— 是啊，我们确实做到了！"
+      },
+      {
+        "english": "All the mecha-weenies just GAVE UP!",
+        "chinese": "所有机器热狗都放弃了！"
+      },
+      {
+        "english": "But I'm NOT giving up! I've got one final plan!",
+        "chinese": "但我不会放弃！我还有个最终计划！"
+      }
     ]
   }
 }

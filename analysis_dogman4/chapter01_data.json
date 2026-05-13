@@ -3,36 +3,203 @@
     "title": "Chapter 1: The Kitty Sitter",
     "pages": "13-28",
     "vocabulary": [
-      { "word": "sitter", "meaning": "n. 临时照顾者", "example": "\"Chapter 1: The Kitty Sitter\"" },
-      { "word": "delivery", "meaning": "n. 递送，交付", "example": "\"Special Delivery for Chief!\"" },
-      { "word": "introduce", "meaning": "v. 介绍", "example": "\"Please allow me to introduce myself.\"" },
-      { "word": "specialize", "meaning": "v. 专攻，专门从事", "example": "\"I specialize in cat-sitting...\"" },
-      { "word": "resume", "meaning": "n. 简历", "example": "\"Here's my card... and my impressive list of references.\"" },
-      { "word": "reference", "meaning": "n. 推荐信；参考", "example": "\"My impressive list of references.\"" },
-      { "word": "professional", "meaning": "adj. 专业的，职业的", "example": "\"I'm a professional governess!\"" },
-      { "word": "governess", "meaning": "n. 家庭女教师", "example": "\"I'm a professional governess!\"" },
-      { "word": "accent", "meaning": "n. 口音", "example": "\"I've got a British accent and everything!\"" },
-      { "word": "vise", "meaning": "n. 台钳，老虎钳", "example": "\"Can you hand me the vise grip?\"" },
-      { "word": "solar", "meaning": "adj. 太阳的", "example": "\"Did you add Solar panels?\"" },
-      { "word": "panel", "meaning": "n. 面板", "example": "\"Solar panels! Wow! You can't even see 'em!\"" },
-      { "word": "missile", "meaning": "n. 导弹", "example": "\"Where Are All the Missiles?\"" },
-      { "word": "obedience", "meaning": "n. 服从，顺从", "example": "\"Obedience does NOT equal Friendship!!!\"" }
+      {
+        "word": "sitter",
+        "meaning": "n. 临时照顾者",
+        "example": "\"Chapter 1: The Kitty Sitter\""
+      },
+      {
+        "word": "delivery",
+        "meaning": "n. 递送，交付",
+        "example": "\"Special Delivery for Chief!\""
+      },
+      {
+        "word": "introduce",
+        "meaning": "v. 介绍",
+        "example": "\"Please allow me to introduce myself.\""
+      },
+      {
+        "word": "specialize",
+        "meaning": "v. 专攻，专门从事",
+        "example": "\"I specialize in cat-sitting...\""
+      },
+      {
+        "word": "resume",
+        "meaning": "n. 简历",
+        "example": "\"Here's my card... and my impressive list of references.\""
+      },
+      {
+        "word": "reference",
+        "meaning": "n. 推荐信；参考",
+        "example": "\"My impressive list of references.\""
+      },
+      {
+        "word": "professional",
+        "meaning": "adj. 专业的，职业的",
+        "example": "\"I'm a professional governess!\""
+      },
+      {
+        "word": "governess",
+        "meaning": "n. 家庭女教师",
+        "example": "\"I'm a professional governess!\""
+      },
+      {
+        "word": "accent",
+        "meaning": "n. 口音",
+        "example": "\"I've got a British accent and everything!\""
+      },
+      {
+        "word": "vise",
+        "meaning": "n. 台钳，老虎钳",
+        "example": "\"Can you hand me the vise grip?\""
+      },
+      {
+        "word": "solar",
+        "meaning": "adj. 太阳的",
+        "example": "\"Did you add Solar panels?\""
+      },
+      {
+        "word": "panel",
+        "meaning": "n. 面板",
+        "example": "\"Solar panels! Wow! You can't even see 'em!\""
+      },
+      {
+        "word": "missile",
+        "meaning": "n. 导弹",
+        "example": "\"Where Are All the Missiles?\""
+      },
+      {
+        "word": "obedience",
+        "meaning": "n. 服从，顺从",
+        "example": "\"Obedience does NOT equal Friendship!!!\""
+      }
     ],
     "phrases": [
-      { "phrase": "special delivery", "meaning": "专递，特别送达", "example": "\"Special Delivery for Chief!\"" },
-      { "phrase": "allow me to", "meaning": "请允许我……", "example": "\"Please allow me to introduce myself.\"" },
-      { "phrase": "specialize in", "meaning": "专攻于", "example": "\"I specialize in cat-sitting...\"" },
-      { "phrase": "British accent", "meaning": "英国口音", "example": "\"I've got a British accent and everything!\"" },
-      { "phrase": "solar panel", "meaning": "太阳能板", "example": "\"Did you add Solar panels?\"" }
+      {
+        "phrase": "special delivery",
+        "meaning": "专递，特别送达",
+        "example": "\"Special Delivery for Chief!\""
+      },
+      {
+        "phrase": "allow me to",
+        "meaning": "请允许我……",
+        "example": "\"Please allow me to introduce myself.\""
+      },
+      {
+        "phrase": "specialize in",
+        "meaning": "专攻于",
+        "example": "\"I specialize in cat-sitting...\""
+      },
+      {
+        "phrase": "British accent",
+        "meaning": "英国口音",
+        "example": "\"I've got a British accent and everything!\""
+      },
+      {
+        "phrase": "solar panel",
+        "meaning": "太阳能板",
+        "example": "\"Did you add Solar panels?\""
+      }
     ],
     "sentences": [
-      { "english": "Special Delivery for Chief!!!", "chinese": "局长的专递！！！" },
-      { "english": "Please allow me to introduce myself.", "chinese": "请允许我做一下自我介绍。" },
-      { "english": "I'm a professional governess! I've got a British accent and everything!", "chinese": "我是一名专业的家庭教师！我还有英国口音，什么都有！" },
-      { "english": "I specialize in cat-sitting... and I can start today!", "chinese": "我专攻猫咪看护……我今天就可以开始！" },
-      { "english": "Obedience does NOT equal Friendship!!!", "chinese": "服从并不等于友谊！！！" },
-      { "english": "He's still my friend! First you give him SOLAR PANELS!", "chinese": "他仍然是我的朋友！首先你给他装太阳能板！" },
-      { "english": "How does he get any power at night? He doesn't. He sleeps at night just like me!", "chinese": "他晚上怎么充电？他不充。他晚上睡觉，跟我一样！" }
+      {
+        "english": "Special Delivery for Chief!!!",
+        "chinese": "局长的专递！！！"
+      },
+      {
+        "english": "Please allow me to introduce myself.",
+        "chinese": "请允许我做一下自我介绍。"
+      },
+      {
+        "english": "I'm a professional governess! I've got a British accent and everything!",
+        "chinese": "我是一名专业的家庭教师！我还有英国口音，什么都有！"
+      },
+      {
+        "english": "I specialize in cat-sitting... and I can start today!",
+        "chinese": "我专攻猫咪看护……我今天就可以开始！"
+      },
+      {
+        "english": "Obedience does NOT equal Friendship!!!",
+        "chinese": "服从并不等于友谊！！！"
+      },
+      {
+        "english": "He's still my friend! First you give him SOLAR PANELS!",
+        "chinese": "他仍然是我的朋友！首先你给他装太阳能板！"
+      },
+      {
+        "english": "How does he get any power at night? He doesn't. He sleeps at night just like me!",
+        "chinese": "他晚上怎么充电？他不充。他晚上睡觉，跟我一样！"
+      }
+    ],
+    "dialogues": [
+      {
+        "english": "chief! You're LATE Again!",
+        "chinese": "局长！你又迟到了！"
+      },
+      {
+        "english": "Hello, there!!! Please allow me to introduce myself.",
+        "chinese": "你好啊！！！请允许我做个自我介绍。"
+      },
+      {
+        "english": "I'm Mrs. Suspicionflame, the world's greatest baby-sitter! Here's my card... and my impressive list of references.",
+        "chinese": "我是Suspicionflame夫人，世界上最好的保姆！这是我的名片……还有令人印象深刻的推荐信。"
+      },
+      {
+        "english": "I specialize in cat-sitting... and I can start today!",
+        "chinese": "我专门做猫咪看护……今天就可以开始！"
+      },
+      {
+        "english": "Bye, Dog Man! Have fun at work!",
+        "chinese": "再见，Dog Man！工作愉快！"
+      },
+      {
+        "english": "Well, hello there, young man.",
+        "chinese": "嗯，你好啊，年轻人。"
+      },
+      {
+        "english": "Hi, Papa! — I AM NOT YOUR PAPA! — Yes you are!",
+        "chinese": "嗨，爸爸！— 我不是你爸爸！— 你就是！"
+      },
+      {
+        "english": "I'm a professional governess! I've got a British accent and everything!",
+        "chinese": "我是专业的家庭教师！我有英国口音，什么都齐全！"
+      },
+      {
+        "english": "Sing me a song. — OK, I will!",
+        "chinese": "唱首歌给我听。— 好的，我唱！"
+      },
+      {
+        "english": "What'cha doing? — I'm fixing 80-HD!",
+        "chinese": "你在干啥？— 我在修80-HD！"
+      },
+      {
+        "english": "Hey! Did you add solar panels? — Yeah. — Wow! You can't even see 'em!",
+        "chinese": "嘿！你加了太阳能板？— 是啊。— 哇！完全看不出来！"
+      },
+      {
+        "english": "Hey! Where are all the missiles? — I took 'em out! 80-HD is my friend. He doesn't need missiles!",
+        "chinese": "嘿！导弹都去哪了？— 我拆掉了！80-HD是我的朋友。他不需要导弹！"
+      },
+      {
+        "english": "He is NOT your friend! — Yes he is! — No he's NOT!",
+        "chinese": "他不是你的朋友！— 他是！— 他不是！"
+      },
+      {
+        "english": "Obedience does NOT equal friendship!!!",
+        "chinese": "服从不等于友谊！！！"
+      },
+      {
+        "english": "How does he get any power at night? — He doesn't. He sleeps at night just like me!",
+        "chinese": "他晚上怎么有电？— 他没有。他和我一样晚上睡觉！"
+      },
+      {
+        "english": "THAT DOES IT! YOU AND I NEED to have a TALK! — No we don't! — No we don't!!!",
+        "chinese": "够了！你和我需要谈谈！— 不需要！— 不需要！！！"
+      },
+      {
+        "english": "Look—I'll buy you some ice cream! OK! Let's go!",
+        "chinese": "听着——我给你买冰淇淋！OK！走吧！"
+      }
     ]
   }
 }

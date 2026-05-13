@@ -110,6 +110,48 @@
         "english": "Cat Kid replaced all of 80-HD's Atomic batteries with Solar Panels!",
         "chinese": "Cat Kid把80-HD的所有原子电池换成了太阳能板！"
       }
+    ],
+    "dialogues": [
+      {
+        "english": "ALRIGHT, ALRIGHT! I was just doin' my job!",
+        "chinese": "好了好了！我只是在做好我的工作！"
+      },
+      {
+        "english": "All I wanted to do was HELP you!!!",
+        "chinese": "我只是想帮你！！！"
+      },
+      {
+        "english": "I tried my best, but... ya didn't have to be so mean!",
+        "chinese": "我尽力了，但……你没必要这么刻薄！"
+      },
+      {
+        "english": "All ya had to do was ask NICELY!!! Ya know!!!",
+        "chinese": "你只需要好好说！！！你知道吗！！！"
+      },
+      {
+        "english": "I'm sorry. You're right! — I'll ask nicely, OK?",
+        "chinese": "对不起。你说得对！— 我会好好说的，好吗？"
+      },
+      {
+        "english": "May I please have a can of Cannery Grow? — Sorry, we're closed today!",
+        "chinese": "请问我可以要一罐Cannery Grow吗？— 抱歉，我们今天关门！"
+      },
+      {
+        "english": "Oh yeah? Well I'm callin' 9-1-1!!!",
+        "chinese": "哦是吗？那我打911！！！"
+      },
+      {
+        "english": "THOU MAYEST! — You have a CHOICE!",
+        "chinese": "你可以！— 你有选择权！"
+      },
+      {
+        "english": "80-HD chooses to be GOOD! He's my FRIEND!",
+        "chinese": "80-HD选择做好人！他是我的朋友！"
+      },
+      {
+        "english": "Solar panels replace the atomic battery! Freedom is yours, 80-HD!",
+        "chinese": "太阳能板取代了原子电池！80-HD，你自由了！"
+      }
     ]
   }
 }

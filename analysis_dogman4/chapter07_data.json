@@ -3,30 +3,146 @@
     "title": "Chapter 7: A Buncha Stuff That Happened Next",
     "pages": "113-146",
     "vocabulary": [
-      { "word": "trap", "meaning": "n. 陷阱", "example": "\"I'm setting a trap!\"" },
-      { "word": "capture", "meaning": "v. 捕获", "example": "\"So we can capture Yolay Caprese in this Lasso!\"" },
-      { "word": "kidnap", "meaning": "v. 绑架", "example": "\"So we can kidnap her!\"" },
-      { "word": "controller", "meaning": "n. 控制器", "example": "\"I lost the controller.\"" },
-      { "word": "survive", "meaning": "v. 生存", "example": "\"The only way to survive... is to be even More Rotten!\"" },
-      { "word": "rotten", "meaning": "adj. 腐烂的，糟糕的", "example": "\"Be even more rotten!\"" },
-      { "word": "unfair", "meaning": "adj. 不公平的", "example": "\"More UNFAIR... AND MORE HORRIBLE!\"" },
-      { "word": "horrible", "meaning": "adj. 可怕的", "example": "\"AND MORE HORRIBLE!\"" },
-      { "word": "motto", "meaning": "n. 座右铭", "example": "\"Check out our brand-new motto!\"" },
-      { "word": "obey", "meaning": "v. 服从", "example": "\"THOU SHALT OBEY!!!\"" }
+      {
+        "word": "trap",
+        "meaning": "n. 陷阱",
+        "example": "\"I'm setting a trap!\""
+      },
+      {
+        "word": "capture",
+        "meaning": "v. 捕获",
+        "example": "\"So we can capture Yolay Caprese in this Lasso!\""
+      },
+      {
+        "word": "kidnap",
+        "meaning": "v. 绑架",
+        "example": "\"So we can kidnap her!\""
+      },
+      {
+        "word": "controller",
+        "meaning": "n. 控制器",
+        "example": "\"I lost the controller.\""
+      },
+      {
+        "word": "survive",
+        "meaning": "v. 生存",
+        "example": "\"The only way to survive... is to be even More Rotten!\""
+      },
+      {
+        "word": "rotten",
+        "meaning": "adj. 腐烂的，糟糕的",
+        "example": "\"Be even more rotten!\""
+      },
+      {
+        "word": "unfair",
+        "meaning": "adj. 不公平的",
+        "example": "\"More UNFAIR... AND MORE HORRIBLE!\""
+      },
+      {
+        "word": "horrible",
+        "meaning": "adj. 可怕的",
+        "example": "\"AND MORE HORRIBLE!\""
+      },
+      {
+        "word": "motto",
+        "meaning": "n. 座右铭",
+        "example": "\"Check out our brand-new motto!\""
+      },
+      {
+        "word": "obey",
+        "meaning": "v. 服从",
+        "example": "\"THOU SHALT OBEY!!!\""
+      }
     ],
     "phrases": [
-      { "phrase": "figure out a plan", "meaning": "想出计划", "example": "\"I've finally figured out a plan to shut this movie DOWN!\"" },
-      { "phrase": "the world is not a nice place", "meaning": "世界不是一个美好地方", "example": "\"The world is NOT A Very Nice Place!!\"" },
-      { "phrase": "brand-new", "meaning": "全新的", "example": "\"Check out our brand-new motto!\"" },
-      { "phrase": "shut down", "meaning": "关闭，停掉", "example": "\"Shut this movie DOWN!\"" }
+      {
+        "phrase": "figure out a plan",
+        "meaning": "想出计划",
+        "example": "\"I've finally figured out a plan to shut this movie DOWN!\""
+      },
+      {
+        "phrase": "the world is not a nice place",
+        "meaning": "世界不是一个美好地方",
+        "example": "\"The world is NOT A Very Nice Place!!\""
+      },
+      {
+        "phrase": "brand-new",
+        "meaning": "全新的",
+        "example": "\"Check out our brand-new motto!\""
+      },
+      {
+        "phrase": "shut down",
+        "meaning": "关闭，停掉",
+        "example": "\"Shut this movie DOWN!\""
+      }
     ],
     "sentences": [
-      { "english": "Don't call me 'kid.' Call me 'Cat Kid.'", "chinese": "不要叫我'孩子'。叫我'猫小子'。" },
-      { "english": "I've finally figured out a plan to shut this movie DOWN!!!", "chinese": "我终于想出了一个让这部电影停拍的方案！！！" },
-      { "english": "The only way to survive... is to be even More Rotten... MORE UNFAIR... AND MORE HORRIBLE!", "chinese": "唯一的生存之道……就是更堕落……更不公平……更可怕！" },
-      { "english": "Thou Shalt Obey! Thou Shalt Follow Thy Destiny!", "chinese": "汝当服从！汝当遵从你的命运！" },
-      { "english": "How could things get any Worse?", "chinese": "事情怎么能变得更糟呢？" },
-      { "english": "Cat Kid--- You Saved US !!!!!!!", "chinese": "猫小子——你救了我们！！！！！！" }
+      {
+        "english": "Don't call me 'kid.' Call me 'Cat Kid.'",
+        "chinese": "不要叫我'孩子'。叫我'猫小子'。"
+      },
+      {
+        "english": "I've finally figured out a plan to shut this movie DOWN!!!",
+        "chinese": "我终于想出了一个让这部电影停拍的方案！！！"
+      },
+      {
+        "english": "The only way to survive... is to be even More Rotten... MORE UNFAIR... AND MORE HORRIBLE!",
+        "chinese": "唯一的生存之道……就是更堕落……更不公平……更可怕！"
+      },
+      {
+        "english": "Thou Shalt Obey! Thou Shalt Follow Thy Destiny!",
+        "chinese": "汝当服从！汝当遵从你的命运！"
+      },
+      {
+        "english": "How could things get any Worse?",
+        "chinese": "事情怎么能变得更糟呢？"
+      },
+      {
+        "english": "Cat Kid--- You Saved US !!!!!!!",
+        "chinese": "猫小子——你救了我们！！！！！！"
+      }
+    ],
+    "dialogues": [
+      {
+        "english": "I've finally figured out a plan to shut this movie DOWN! C'mon, Kid!",
+        "chinese": "我终于想出了搞垮这部电影的计划！来，孩子！"
+      },
+      {
+        "english": "Don't call me 'kid.' Call me 'Cat Kid.'",
+        "chinese": "别叫我'孩子'。叫我'Cat Kid'。"
+      },
+      {
+        "english": "We're NOT superheroes! We're super villains! We're the BAD GUYS, remember?",
+        "chinese": "我们不是超级英雄！我们是超级反派！我们是坏蛋，记得吗？"
+      },
+      {
+        "english": "The pretend bad guys. Right? — C'mon, Cat Kid!!!",
+        "chinese": "假装当坏蛋。对吧？— 来吧，Cat Kid！！！"
+      },
+      {
+        "english": "So we can capture Yolay Caprese in this lasso!",
+        "chinese": "这样我们就可以用这个套索抓住Yolay Caprese！"
+      },
+      {
+        "english": "I finally have a plan that's EVIL enough!",
+        "chinese": "我终于想出了一个够邪恶的计划！"
+      },
+      {
+        "english": "Cat Kid is having second thoughts about being a villain...",
+        "chinese": "Cat Kid对当反派开始动摇了……"
+      },
+      {
+        "english": "But I don't WANT to be a bad guy!",
+        "chinese": "但我不想当坏蛋！"
+      },
+      {
+        "english": "It's in your blood! You can't fight destiny!",
+        "chinese": "这是你的血统！你无法对抗命运！"
+      },
+      {
+        "english": "The robot weenies are out of control! This is a catastrophe!",
+        "chinese": "机器人热狗失控了！这是一场灾难！"
+      }
     ]
   }
 }
