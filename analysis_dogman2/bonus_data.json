@@ -3,88 +3,41 @@
     "title": "Bonus Comic: Dog Man and the Wrath of Petey + How to Draw",
     "pages": "198-229",
     "vocabulary": [
-      {
-        "word": "bonus",
-        "meaning": "n. 额外内容，奖励",
-        "example": "\"BONUS COMIX\""
-      },
-      {
-        "word": "kindergarten",
-        "meaning": "n. 幼儿园",
-        "example": "\"back when we were in Kindergarten\""
-      },
-      {
-        "word": "wrath",
-        "meaning": "n. 愤怒，暴怒",
-        "example": "\"The Wrath of Petey\""
-      },
-      {
-        "word": "carefree",
-        "meaning": "adj. 无忧无虑的",
-        "example": "\"the carefree days of our youths\""
-      },
-      {
-        "word": "youth",
-        "meaning": "n. 青春",
-        "example": "\"the carefree days of our youths\""
-      },
-      {
-        "word": "juice box",
-        "meaning": "n. 果汁盒",
-        "example": "\"Juice boxes.. nap time..\""
-      },
-      {
-        "word": "nap",
-        "meaning": "n. 小睡，午觉",
-        "example": "\"nap time\""
-      },
-      {
-        "word": "draw",
-        "meaning": "v. 画画",
-        "example": "\"How to Draw\""
-      }
+      {"word": "bonus", "meaning": "n. 额外内容，附赠", "example": "\"BONUS COMIX\""},
+      {"word": "kindergarten", "meaning": "n. 幼儿园", "example": "\"back when we were in Kindergarten\""},
+      {"word": "carefree", "meaning": "adj. 无忧无虑的", "example": "\"the carefree days of our youths\""},
+      {"word": "youth", "meaning": "n. 青春，年轻时代", "example": "\"the carefree days of our youths\""},
+      {"word": "wrath", "meaning": "n. 愤怒，暴怒", "example": "\"The Wrath of Petey\""},
+      {"word": "scented", "meaning": "adj. 有香味的", "example": "\"scented markers\""},
+      {"word": "garbage", "meaning": "n. 垃圾", "example": "\"Quit eating out of that garbage can!\""},
+      {"word": "alley", "meaning": "n. 小巷，胡同", "example": "\"Dog Man was hiding in an alley trash can\""},
+      {"word": "ashamed", "meaning": "adj. 羞愧的，惭愧的", "example": "\"Dog Man felt ashamed.\""},
+      {"word": "hideout", "meaning": "n. 藏身处，窝点", "example": "\"It led straight to Petey's hideout.\""},
+      {"word": "reek", "meaning": "v. 散发恶臭", "example": "\"P.U. You reek!\""},
+      {"word": "clog", "meaning": "v. 堵塞", "example": "\"The toilet got clogged and over-flowish!\""}
     ],
     "phrases": [
-      {
-        "phrase": "bonus comic",
-        "meaning": "附赠漫画",
-        "example": "\"BONUS COMIX\""
-      },
-      {
-        "phrase": "how to draw",
-        "meaning": "如何画...",
-        "example": "\"How to Draw\""
-      },
-      {
-        "phrase": "chapter books",
-        "meaning": "章节书",
-        "example": "\"A fun introduction to chapter books.\""
-      },
-      {
-        "phrase": "nap time",
-        "meaning": "午睡时间",
-        "example": "\"Juice boxes.. nap time..\""
-      }
+      {"phrase": "garbage can", "meaning": "垃圾桶", "example": "\"Quit eating out of that garbage can!\""},
+      {"phrase": "save the day", "meaning": "拯救世界/化险为夷", "example": "\"Dog Man returned bravishly to save the day\""},
+      {"phrase": "pick up a trail", "meaning": "找到踪迹", "example": "\"Soon he picked up a trail.\""},
+      {"phrase": "juice box", "meaning": "果汁盒", "example": "\"Juice boxes.. nap time..\""},
+      {"phrase": "nap time", "meaning": "午睡时间", "example": "\"Juice boxes.. nap time..\""},
+      {"phrase": "safety scissors", "meaning": "安全剪刀", "example": "\"safety scissors... scented markers...\""}
     ],
     "sentences": [
-      {
-        "english": "This next comic was something we made back when we were in Kindergarten... back in the carefree days of our youths.",
-        "chinese": "下一个漫画是我们在幼儿园时画的……在那无忧无虑的青春岁月。"
-      },
-      {
-        "english": "Ahhh, I remember them well. Juice boxes.. nap time..",
-        "chinese": "啊，我记得很清楚。果汁盒……午睡时间……"
-      },
-      {
-        "english": "A fun introduction to chapter books.",
-        "chinese": "章节书的趣味入门。"
-      }
+      {"english": "This next comic was something we made back when we were in Kindergarten... back in the carefree days of our youths.", "chinese": "下一个漫画是我们在幼儿园时画的……在那无忧无虑的青春岁月里。"},
+      {"english": "Ahhh, I remember them well. Juice boxes.. nap time.. safety scissors... scented markers...", "chinese": "啊，我记得真清楚。果汁盒……午睡时间……安全剪刀……香味马克笔……"},
+      {"english": "Hey, Dog Man, quit eating out of that garbage can! And quit rolling in that dead fish! And quit sniffing that other dog! You need a bath, Dog Man!", "chinese": "嘿Dog Man，别再翻垃圾桶吃了！别再在死鱼里打滚了！别再闻别的狗了！你需要洗澡，Dog Man！"},
+      {"english": "Dog Man felt ashamed. So Dog Man returned bravishly to save the day!", "chinese": "Dog Man感到羞愧。于是他勇敢地回去拯救了这一天！"},
+      {"english": "It led straight to Petey's hideout. Petey the world's most evilest cat.", "chinese": "它直接通向Petey的藏身处。Petey，世界上最邪恶的猫。"}
     ],
     "dialogues": [
-      {
-        "english": "Ahhh, I remember them well. Juice boxes.. nap time..",
-        "chinese": "啊，我记得很清楚。果汁盒……午睡时间……"
-      }
+      {"english": "Hey, Dog Man, quit eating out of that garbage can! And quit rolling in that dead fish! And quit sniffing that other dog! You need a bath, Dog Man!", "chinese": "嘿Dog Man，别再翻垃圾桶吃了！别再在死鱼里打滚了！别再闻别的狗了！你需要洗澡，Dog Man！"},
+      {"english": "Dog Man runs away 'cuz he hates baths!", "chinese": "Dog Man跑了，因为他讨厌洗澡！"},
+      {"english": "Now is my big chance! If I could only reach that window, I could escape the jail.", "chinese": "现在是我的大好机会！只要我能够到那扇窗户，就能逃出监狱。"},
+      {"english": "Dog Man felt ashamed. So Dog Man returned bravishly to save the day!", "chinese": "Dog Man感到羞愧。于是他勇敢地回去拯救了这一天！"},
+      {"english": "Soon he picked up a trail. It led straight to Petey's hideout.", "chinese": "很快他找到了踪迹。直接通向Petey的藏身处。"},
+      {"english": "Here I come! — Let me out of here! — P.U. You reek! — You're going to jail, Buster!", "chinese": "我来了！— 放我出去！— 呸！你臭死了！— 你要进监狱了，小子！"}
     ]
   }
 }

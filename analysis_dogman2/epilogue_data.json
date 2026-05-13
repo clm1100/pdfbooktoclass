@@ -3,58 +3,39 @@
     "title": "Epilogue + Epi-Epilogue",
     "pages": "183-197",
     "vocabulary": [
-      {
-        "word": "epilogue",
-        "meaning": "n. 尾声，后记",
-        "example": "\"Epilogue\""
-      },
-      {
-        "word": "celebrate",
-        "meaning": "v. 庆祝",
-        "example": "\"celebrate the victory\""
-      },
-      {
-        "word": "birthday",
-        "meaning": "n. 生日",
-        "example": "\"The BEST Birthday EVER!\""
-      },
-      {
-        "word": "forgive",
-        "meaning": "v. 原谅",
-        "example": "\"forgive and forget\""
-      }
+      {"word": "scratched", "meaning": "adj. 被刮花的，被划伤的", "example": "\"Now I'm all scratched up!!!\""},
+      {"word": "shear", "meaning": "n./v. 剪切，剪断", "example": "\"Shear Terror\""},
+      {"word": "atonement", "meaning": "n. 赎罪，弥补", "example": "\"there was no atonement..\""},
+      {"word": "rebirth", "meaning": "n. 重生，新生", "example": "\"no rebirth...\""},
+      {"word": "revelation", "meaning": "n. 启示，揭露", "example": "\"no revelations...\""},
+      {"word": "character development", "meaning": "n. 角色成长", "example": "\"not an ounce of character development\""},
+      {"word": "mindless", "meaning": "adj. 无脑的，不需思考的", "example": "\"mindless action and dumb luck\""},
+      {"word": "adventure", "meaning": "n. 冒险", "example": "\"our adventure\""},
+      {"word": "epic", "meaning": "adj. 史诗般的", "example": "\"their NEXT Dog Man Epic novel\""},
+      {"word": "dawn", "meaning": "n. 黎明，开端", "example": "\"it was the dawn of hope\""},
+      {"word": "eve", "meaning": "n. 前夕", "example": "\"the eve of Supa Sadness\""}
     ],
     "phrases": [
-      {
-        "phrase": "best ever",
-        "meaning": "有史以来最好",
-        "example": "\"The BEST Birthday EVER!\""
-      },
-      {
-        "phrase": "happy ending",
-        "meaning": "美满结局",
-        "example": "\"a happy ending\""
-      }
+      {"phrase": "rock, paper, scissors", "meaning": "石头剪刀布", "example": "\"Have you ever played Rock, Paper, Scissors?\""},
+      {"phrase": "dumb luck", "meaning": "狗屎运，纯粹的运气", "example": "\"mindless action and dumb luck\""},
+      {"phrase": "a long walk home", "meaning": "漫长的回家路", "example": "\"it looks like it's gonna be a long walk home!\""},
+      {"phrase": "the best birthday ever", "meaning": "有史以来最棒的生日", "example": "\"The BEST Birthday EVER!\""},
+      {"phrase": "personal growth", "meaning": "个人成长", "example": "\"not an ounce of character development or personal growth\""}
     ],
     "sentences": [
-      {
-        "english": "The BEST Birthday EVER!",
-        "chinese": "有史以来最棒的生日！"
-      },
-      {
-        "english": "And they all lived happily ever after... sort of.",
-        "chinese": "从此他们过上了幸福的生活……差不多吧。"
-      }
+      {"english": "Today was quite a day! Nobody learned anything... there was no atonement... no rebirth... no revelations... and not an ounce of character development or personal growth. It was all just a bunch of mindless action and dumb luck!", "chinese": "今天真是个大日子！没人学到任何东西……没有赎罪……没有重生……没有启示……连一丁点角色成长或个人进步都没有。全都是一堆无脑动作和狗屎运！"},
+      {"english": "What I mean is, today was... The BEST Birthday EVER!", "chinese": "我的意思是，今天是……有史以来最棒的生日！"},
+      {"english": "If you thought our adventure was over... YOU ain't read nothin' yet!", "chinese": "如果你以为我们的冒险结束了……你还没读什么呢！"},
+      {"english": "It was the best of dogs... it was the worst of dogs.", "chinese": "这是最好的狗狗时代……也是最坏的狗狗时代。"},
+      {"english": "It was the age of invention... it was the season of surprise. It was the eve of Supa Sadness... it was the dawn of hope.", "chinese": "这是发明的时代……是惊喜的季节。是超级悲伤的前夕……是希望的黎明。"}
     ],
     "dialogues": [
-      {
-        "english": "Happy Birthday, Chief!",
-        "chinese": "生日快乐，局长！"
-      },
-      {
-        "english": "This is the BEST birthday EVER!!!",
-        "chinese": "这是有史以来最棒的生日！！！"
-      }
+      {"english": "HEY!!! You guys froze me and used me like a snowboard! Now I'm all scratched up!!! You can't treat paper like that!!!", "chinese": "嘿！！！你们把我冻住还当滑雪板用！我现在全身都刮花了！！！你们不能这样对待纸！！！"},
+      {"english": "Flat Petey, have you ever played Rock, Paper, Scissors? — I'm AWARE of the game — Why? — 'Cuz scissors ALWAYS beats Paper!!!!", "chinese": "Flat Petey，你玩过石头剪刀布吗？— 我知道这个游戏——为什么问？— 因为剪刀永远赢纸！！！！"},
+      {"english": "Well, Dog Man, it looks like it's gonna be a long walk home! You know, today was quite a day!", "chinese": "嗯，Dog Man，看来要走很长的路回家啦！你知道，今天真是个大日子！"},
+      {"english": "It was all just a bunch of mindless action and dumb luck! What I mean is, today was... The BEST Birthday EVER!", "chinese": "全都是一堆无脑动作和狗屎运！我的意思是，今天是……有史以来最棒的生日！"},
+      {"english": "If you thought our adventure was over... YOU ain't read nothin' yet!", "chinese": "如果你以为我们的冒险结束了……你还没读什么呢！"},
+      {"english": "What the Dickens is going on?!?", "chinese": "到底发生了什么？！？(狄更斯风格)"}
     ]
   }
 }

@@ -3,77 +3,47 @@
     "title": "Chapter 7: Big Fight",
     "pages": "101-121",
     "vocabulary": [
-      {
-        "word": "convince",
-        "meaning": "v. 说服，使信服",
-        "example": "\"Sarah tried to convince him...\""
-      },
-      {
-        "word": "reason",
-        "meaning": "n. 理性，道理",
-        "example": "\"Even Chief couldn't make Dog Man listen to reason.\""
-      },
-      {
-        "word": "tension",
-        "meaning": "n. 紧张局势",
-        "example": "\"Tensions were still high...\""
-      },
-      {
-        "word": "fever",
-        "meaning": "n. 狂热，发烧",
-        "example": "\"Flat Cat Fever\""
-      },
-      {
-        "word": "natural",
-        "meaning": "adj. 自然的",
-        "example": "\"Museum of Natural History\""
-      },
-      {
-        "word": "flat",
-        "meaning": "adj. 扁平的",
-        "example": "\"Flat Cat Fever\""
-      },
-      {
-        "word": "patented",
-        "meaning": "adj. 专利的",
-        "example": "\"my patented Love Ray\""
-      }
+      {"word": "loot", "meaning": "n. 掠夺物，战利品，财物", "example": "\"People are giving me their loot 'cuz they love me!\""},
+      {"word": "patented", "meaning": "adj. 专利的，独创的", "example": "\"With my patented Love Ray, I can make anybody fall in love with me!\""},
+      {"word": "smooch", "meaning": "v. 亲吻，拥抱", "example": "\"Let's smooch it up, brah!\""},
+      {"word": "telekinetic", "meaning": "adj. 意念移物的，心灵致动的", "example": "\"With my amazing telekinetic mind powers, all matter is under my control!!!\""},
+      {"word": "matter", "meaning": "n. 物质，物体", "example": "\"all matter is under my control!!!\""},
+      {"word": "spell", "meaning": "n. 咒语，魔法", "example": "\"everybody was falling under his spell\""},
+      {"word": "tragedy", "meaning": "n. 悲剧，灾难", "example": "\"watching the tragedy unfold beneath him\""},
+      {"word": "unfold", "meaning": "v. 展开，展现", "example": "\"watching the tragedy unfold beneath him\""},
+      {"word": "sophisticated", "meaning": "adj. 精密的，复杂的", "example": "\"That's a sophisticated piece of machinery!\""},
+      {"word": "machinery", "meaning": "n. 机械，机器", "example": "\"a sophisticated piece of machinery\""},
+      {"word": "reasonable", "meaning": "adj. 讲道理的，合理的", "example": "\"Hey, let's be reasonable!!!!\""},
+      {"word": "alive", "meaning": "adj. 活着的", "example": "\"Petey! You're alive!!!\""}
     ],
     "phrases": [
-      {
-        "phrase": "listen to reason",
-        "meaning": "听道理，听从劝告",
-        "example": "\"Even Chief couldn't make Dog Man listen to reason.\""
-      },
-      {
-        "phrase": "let go of",
-        "meaning": "放手，松开",
-        "example": "\"Dog Man would not let go of the ball.\""
-      }
+      {"phrase": "fall in love with", "meaning": "爱上(某人)", "example": "\"I can make anybody fall in love with me!\""},
+      {"phrase": "get married", "meaning": "结婚", "example": "\"Let's get married and stuff!!!\""},
+      {"phrase": "under one's control", "meaning": "在某人的控制之下", "example": "\"all matter is under my control!!!\""},
+      {"phrase": "fall under one's spell", "meaning": "被某人的魔法/魅力迷住", "example": "\"everybody was falling under his spell\""},
+      {"phrase": "out of control", "meaning": "失控", "example": "\"Things began to get out of control.\""},
+      {"phrase": "show up", "meaning": "出现，露面", "example": "\"Well, well, well! Look who finally showed up!\""},
+      {"phrase": "wind beneath my wings", "meaning": "我翅膀下的风(你是我的力量)", "example": "\"You are the wind beneath my wings!!!\""}
     ],
     "sentences": [
-      {
-        "english": "Dog Man would not let go of the ball.",
-        "chinese": "Dog Man就是不肯松开那个球。"
-      },
-      {
-        "english": "Even Chief couldn't make Dog Man listen to reason.",
-        "chinese": "连局长都无法让Dog Man听道理。"
-      },
-      {
-        "english": "That crazy dog-headed cop is never gonna let go!",
-        "chinese": "那个疯狗头警察永远不会松手！"
-      }
+      {"english": "With my patented Love Ray, I can make anybody fall in love with me!", "chinese": "用我专利的爱情光线，我可以让任何人爱上我！"},
+      {"english": "With my amazing telekinetic mind powers, all matter is under my control!", "chinese": "用我惊人的意念移物超能力，所有物质都在我掌控之下！"},
+      {"english": "People are giving me their loot 'cuz they love me!", "chinese": "大家在给我他们的财物，因为他们爱我！"},
+      {"english": "Things began to get out of control. Petey was zapping everybody with his Love Ray... and everybody was falling under his spell.", "chinese": "事情开始失控。Petey用爱情光线照射每个人……所有人都被他的魔法迷住了。"},
+      {"english": "Dog Man stood atop a nearby building, watching the tragedy unfold beneath him.", "chinese": "Dog Man站在附近一栋楼的楼顶，看着悲剧在脚下展开。"},
+      {"english": "When it feels so much better... to LOVE!", "chinese": "当爱让人感觉好得多……来爱吧！"},
+      {"english": "Hey! How'd you get over there? You let go of that controller right now! That is NOT a ball! That's a sophisticated piece of machinery!", "chinese": "嘿！你怎么到那边去的？立刻放下那个控制器！那不是球！那是一台精密机器！"}
     ],
     "dialogues": [
-      {
-        "english": "Drop the Ball, Dog Man!!!",
-        "chinese": "放下球，Dog Man！！！"
-      },
-      {
-        "english": "That crazy dog-headed cop is never gonna let go! - Fortunately, I have a plan!",
-        "chinese": "那个疯狗头警察永远不会松手的！- 幸好，我有个计划！"
-      }
+      {"english": "People are giving me their loot 'cuz they love me! Here, I'll show ya!!! Hey, Look---it's Petey! Let's run!", "chinese": "大家在给我他们的财物，因为他们爱我！来，我演示给你看！！！嘿看——是Petey！快跑！"},
+      {"english": "With my patented Love Ray, I can make anybody fall in love with me! — Ooh, Look! There's Petey! I think I'm in Love!!!", "chinese": "用我专利的爱情光线，我可以让任何人爱上我！— 哦看！那是Petey！我想我恋爱了！！！"},
+      {"english": "Hey, Petey! Let's get married and stuff!!! — Yo! Let's smooch it up, brah! — No thanks. Just gimme all your money if ya love me so much! — Here's all our loot, handsome!", "chinese": "嘿Petey！我们结婚吧！！！— 哟！亲一个，兄弟！— 不用了。既然那么爱我，把钱都给我就行！— 我们的钱都给你，帅哥！"},
+      {"english": "I must steal that treasure chest! — Right. But you can't steal that! That's stealing! — Don't tell ME what I can't do!", "chinese": "我必须偷那个宝箱！— 好吧。但你不能偷！那是偷窃！— 别告诉我什么不能做！"},
+      {"english": "With my amazing telekinetic mind powers, all matter is under my control!!! Be gone from me! — Thank you. Come again.", "chinese": "用我惊人的意念移物超能力，所有物质都在我掌控之下！！！从我面前消失！— 谢谢。欢迎再次光临。"},
+      {"english": "Well, well, well! Look who finally showed up! I suppose you wanna fight!!! — But why should we spend our time fighting... when it feels so much better... to LOVE!", "chinese": "哎呀呀！看看谁终于出现了！我猜你想打架吧！！！— 但我们何必花时间打架呢……当爱让人感觉好得多……来爱吧！"},
+      {"english": "Hey! How'd you get over there? You let go of that controller right now! That is NOT a ball! That's a sophisticated piece of machinery!", "chinese": "嘿！你怎么到那边去的？立刻放下那个控制器！那不是球！那是一台精密机器！"},
+      {"english": "Petey! Are you OK?? — Oh, Goody! Now we can get married! — Yeah, I guess so... — Hey! I saw him first! — Now wait just a minute--- — Kiss me Petey! — No, me! — No! Kiss me! — Hey, let's be reasonable!!!!", "chinese": "Petey！你还好吗？？— 哦太好了！现在我们可以结婚了！— 嗯，我想是吧……— 嘿！我先看到他的！— 等等—— — 亲我Petey！— 不，亲我！— 不！亲我！— 嘿，大家讲点道理！！！！"},
+      {"english": "Petey! You're alive!!! You've come back to me!! My prayers have been answered!!! ...'Cuz you are the wind beneath my wings!!!", "chinese": "Petey！你还活着！！！你回到我身边了！！我的祈祷应验了！！！……因为你就是我翅膀下的风！！！"}
     ]
   }
 }

@@ -3,68 +3,45 @@
     "title": "Chapter 8: Flat Cat Fever",
     "pages": "122-145",
     "vocabulary": [
-      {
-        "word": "museum",
-        "meaning": "n. 博物馆",
-        "example": "\"Museum of Natural History and Stuff\""
-      },
-      {
-        "word": "history",
-        "meaning": "n. 历史",
-        "example": "\"Museum of Natural History\""
-      },
-      {
-        "word": "experiment",
-        "meaning": "n. 实验",
-        "example": "\"scientific experiment\""
-      },
-      {
-        "word": "scientific",
-        "meaning": "adj. 科学的",
-        "example": "\"scientific experiment\""
-      },
-      {
-        "word": "giant",
-        "meaning": "adj. 巨大的",
-        "example": "\"giant fan\""
-      },
-      {
-        "word": "convince",
-        "meaning": "v. 说服",
-        "example": "\"Sarah tried to convince him\""
-      }
+      {"word": "tension", "meaning": "n. 紧张局势，紧张感", "example": "\"Tensions were still high...\""},
+      {"word": "convince", "meaning": "v. 说服，使信服", "example": "\"Sarah tried to convince him...\""},
+      {"word": "reason", "meaning": "n. 理性，道理", "example": "\"Even Chief couldn't make Dog Man listen to reason.\""},
+      {"word": "fortunately", "meaning": "adv. 幸运的是", "example": "\"Fortunately, I have a plan!\""},
+      {"word": "spray", "meaning": "n./v. 喷雾，喷洒", "example": "\"Gimme that can of Living Spray!\""},
+      {"word": "obey", "meaning": "v. 服从，听从", "example": "\"From now on, you have to OBEY me!!!\""},
+      {"word": "destroy", "meaning": "v. 摧毁，消灭", "example": "\"I order you to DESTROY DOG MAN!!!\""},
+      {"word": "terrified", "meaning": "adj. 极度恐惧的", "example": "\"Everyone was terrified...\""},
+      {"word": "skeleton", "meaning": "n. 骨骼，骷髅", "example": "\"Skeletons are made out of bones!!!\""},
+      {"word": "naturally", "meaning": "adv. 自然地，天生地", "example": "\"he just did what came naturally\""},
+      {"word": "purse", "meaning": "n. 手提包(女用)", "example": "\"What are you doing in my purse, Zuzu?\""},
+      {"word": "moolah", "meaning": "n. 钱(俚语)", "example": "\"It's time to start spendin' some o' this moolah!\""}
     ],
     "phrases": [
-      {
-        "phrase": "natural history",
-        "meaning": "自然历史",
-        "example": "\"Museum of Natural History\""
-      },
-      {
-        "phrase": "c'mon",
-        "meaning": "来吧，快点",
-        "example": "\"C'mon, Dr. Boog E. Feeva.\""
-      }
+      {"phrase": "listen to reason", "meaning": "听道理，听从劝告", "example": "\"Even Chief couldn't make Dog Man listen to reason.\""},
+      {"phrase": "let go of", "meaning": "放手，松开", "example": "\"Dog Man would not let go of the ball.\""},
+      {"phrase": "living spray", "meaning": "活化喷雾", "example": "\"Gimme that can of Living Spray!\""},
+      {"phrase": "say your prayers", "meaning": "祈祷吧(你完了)", "example": "\"Say your prayers, Dog Man!!!\""},
+      {"phrase": "made out of", "meaning": "由……制成", "example": "\"Skeletons are made out of bones!!!\""},
+      {"phrase": "not so fast", "meaning": "别那么快/慢着", "example": "\"Not so fast!!!\""},
+      {"phrase": "come naturally", "meaning": "自然发生，天生就会", "example": "\"he just did what came naturally\""}
     ],
     "sentences": [
-      {
-        "english": "Tensions were still high...",
-        "chinese": "紧张气氛仍然很浓……"
-      },
-      {
-        "english": "Sarah tried to convince him... Zuzu tried, too!",
-        "chinese": "Sarah试着说服他……Zuzu也试了！"
-      },
-      {
-        "english": "Drop the Ball, Dog Man!!!",
-        "chinese": "放下球，Dog Man！！！"
-      }
+      {"english": "Dog Man would not let go of the ball. Sarah tried to convince him... Zuzu tried, too! Even Chief couldn't make Dog Man listen to reason.", "chinese": "Dog Man就是不肯松开那个球。Sarah试着说服他……Zuzu也试了！连局长都无法让Dog Man听道理。"},
+      {"english": "That crazy dog-headed cop is never gonna let go! Fortunately, I have a plan!", "chinese": "那个疯狗头警察永远不会松手的！幸运的是，我有个计划！"},
+      {"english": "From now on, you have to OBEY me!!! And I order you to DESTROY DOG MAN!!!", "chinese": "从现在起，你必须服从我！！！我命令你消灭Dog Man！！！"},
+      {"english": "It looked like this was the end for Dog Man... Everyone was terrified... but then... Zuzu got an idea.", "chinese": "看起来Dog Man的大限已到……大家都吓坏了……但接着……Zuzu想到了一个主意。"},
+      {"english": "Skeletons are made out of bones!!! When Dog Man realized the truth, he stopped being afraid.", "chinese": "骷髅是骨头做的！！！当Dog Man明白这个真相后，他不再害怕了。"},
+      {"english": "Dog Man loved bones! So he just did what came naturally.", "chinese": "Dog Man爱骨头！所以他做了自然而然的事。"}
     ],
     "dialogues": [
-      {
-        "english": "C'mon, Dr. Boog E. Feeva. - What are we doing here? - You'll see...",
-        "chinese": "来吧，Boog E. Feeva博士。- 我们来这里干嘛？- 你等会就知道了……"
-      }
+      {"english": "Drop the Ball, Dog Man!!! — RUFF RUFF RUFF", "chinese": "放下球，Dog Man！！！— 汪 汪 汪"},
+      {"english": "That crazy dog-headed cop is never gonna let go! — Fortunately, I have a plan! C'mon, Dr. Boog E. Feeva.", "chinese": "那个疯狗头警察永远不会松手！— 幸好，我有个计划！来吧，Boog E. Feeva博士。"},
+      {"english": "What are we doing here? — You'll see...", "chinese": "我们来这里干嘛？— 你等会就知道了……"},
+      {"english": "Gimme that can of Living Spray! — Here ya go, Boss!!! — EET'S ALIVE!", "chinese": "把那罐活化喷雾给我！— 给你，老大！！！— 它活了！"},
+      {"english": "ALRIGHT, LISTEN UP, BUB! FROM NOW ON, YOU HAVE TO OBEY ME!!! And I order you to DESTROY DOG MAN!!! — Say your prayers, Dog Man!!! We're comin' to git'cha! — Yee-HAAAAW!!!", "chinese": "好了，听好了小子！从现在起你必须服从我！！！我命令你消灭Dog Man！！！— 祈祷吧Dog Man！！！我们来抓你了！— 咿——哈！！！"},
+      {"english": "What are you doing in my purse, Zuzu? — ZUZU, You're a Genius!", "chinese": "Zuzu你在我的包里干嘛？— Zuzu，你真是个天才！"},
+      {"english": "Chief! You gotta tell him! — DOG MAN---IT'S BONES! Skeletons are made out of bones!!!", "chinese": "局长！你得告诉他！— DOG MAN——那是骨头！骷髅是骨头做的！！！"},
+      {"english": "Hey!!! — Oh well, at least I got the treasure chest! — Hey, bub. Guess what time it is? It's time to start spendin' some o' this moolah! — Not so fast!!!", "chinese": "嘿！！！— 算了，至少我拿到了宝箱！— 嘿小子，猜猜现在是什么时间？是该开始花这些钞票了！— 慢着！！！"}
     ]
   }
 }

@@ -3,92 +3,47 @@
     "title": "Chapter 6: A Buncha Stuff That Happened Next",
     "pages": "85-100",
     "vocabulary": [
-      {
-        "word": "obedient",
-        "meaning": "adj. 服从的，顺从的",
-        "example": "\"I am your obedient servant, Flat Petey!!!\""
-      },
-      {
-        "word": "servant",
-        "meaning": "n. 仆人",
-        "example": "\"I am your obedient servant\""
-      },
-      {
-        "word": "clue",
-        "meaning": "n. 线索",
-        "example": "\"I just found out a clue!\""
-      },
-      {
-        "word": "crook",
-        "meaning": "n. 骗子，罪犯",
-        "example": "\"The pet store crook didn't steal money!!!\""
-      },
-      {
-        "word": "patented",
-        "meaning": "adj. 专利的",
-        "example": "\"With my patented Love Ray...\""
-      },
-      {
-        "word": "smooch",
-        "meaning": "v. 亲吻，拥抱",
-        "example": "\"Let's smooch it up, brah!\""
-      },
-      {
-        "word": "loot",
-        "meaning": "n. 战利品，掠夺物",
-        "example": "\"Here's all our loot, handsome!\""
-      },
-      {
-        "word": "meanwhile",
-        "meaning": "adv. 与此同时",
-        "example": "\"Meanwhile...\""
-      }
+      {"word": "clue", "meaning": "n. 线索", "example": "\"I just found out a clue!\""},
+      {"word": "crook", "meaning": "n. 骗子，罪犯", "example": "\"The pet store crook didn't steal money!!!\""},
+      {"word": "plastic", "meaning": "n./adj. 塑料(的)", "example": "\"They were made out of plastic!!!\""},
+      {"word": "impostor", "meaning": "n. 冒充者，冒牌货", "example": "\"So---my impostor is obsessed with treasure chests, huh?\""},
+      {"word": "obsessed", "meaning": "adj. 着迷的，痴迷的", "example": "\"my impostor is obsessed with treasure chests\""},
+      {"word": "trap", "meaning": "v./n. 设陷阱(抓捕)", "example": "\"I know just how to trap him!\""},
+      {"word": "obedient", "meaning": "adj. 服从的，顺从的", "example": "\"I am your obedient servant, Flat Petey!!!\""},
+      {"word": "servant", "meaning": "n. 仆人", "example": "\"I am your obedient servant\""},
+      {"word": "invention", "meaning": "n. 发明，发明物", "example": "\"invention closet\""},
+      {"word": "patented", "meaning": "adj. 专利的", "example": "\"With my patented Love Ray...\""},
+      {"word": "estate", "meaning": "n. 房地产，庄园", "example": "\"Kinney's Real Estate\""},
+      {"word": "treasure", "meaning": "n. 宝藏，财宝", "example": "\"fill it up with treasure\""},
+      {"word": "force", "meaning": "v. 强迫，迫使", "example": "\"Petey the cat is forcing people to fill his treasure chest with loot!\""}
     ],
     "phrases": [
-      {
-        "phrase": "find out",
-        "meaning": "发现，查明",
-        "example": "\"I just found out a clue\""
-      },
-      {
-        "phrase": "made out of",
-        "meaning": "由...制成",
-        "example": "\"guess what they were made out of?\""
-      },
-      {
-        "phrase": "fall in love with",
-        "meaning": "爱上",
-        "example": "\"I can make anybody fall in love with me!\""
-      },
-      {
-        "phrase": "love ray",
-        "meaning": "爱情光线",
-        "example": "\"With my patented Love Ray\""
-      }
+      {"phrase": "find out", "meaning": "发现，查明", "example": "\"I just found out a clue\""},
+      {"phrase": "made out of", "meaning": "由……制成", "example": "\"guess what they were made out of? Plastic!!!\""},
+      {"phrase": "breaking news", "meaning": "突发新闻", "example": "\"Breaking News by Sarah Hatoff\""},
+      {"phrase": "do the trick", "meaning": "奏效，管用", "example": "\"This Love Ray should do the trick!\""},
+      {"phrase": "up to no good", "meaning": "不怀好意，在干坏事", "example": "\"a mysterious stranger was up to no good!\""},
+      {"phrase": "real estate", "meaning": "房地产", "example": "\"Kinney's Real Estate\""},
+      {"phrase": "a buncha", "meaning": "一堆 (a bunch of的口语)", "example": "\"It's a buncha treasure chests filled with gold.\""}
     ],
     "sentences": [
-      {
-        "english": "The pet store crook didn't steal money! He only stole little treasure chests!",
-        "chinese": "宠物店罪犯没偷钱！他只偷了小宝箱！"
-      },
-      {
-        "english": "With my patented Love Ray, I can make anybody fall in love with me!",
-        "chinese": "用我专利的爱情光线，我可以让任何人爱上我！"
-      }
+      {"english": "I just found out a clue: The pet store crook didn't steal money! He only stole little treasure chests!", "chinese": "我刚发现一个线索：宠物店罪犯没偷钱！他只偷了小宝箱！"},
+      {"english": "They were made out of plastic! I just wrote a story about it on my news blog.", "chinese": "它们是塑料做的！我刚在我的新闻博客上写了这件事。"},
+      {"english": "So---my impostor is obsessed with treasure chests, huh? I know just how to trap him!", "chinese": "所以——我的冒牌货痴迷于宝箱，嗯？我知道该怎么设陷阱抓他了！"},
+      {"english": "With my patented Love Ray, I can make anybody fall in love with me!", "chinese": "用我专利的爱情光线，我可以让任何人爱上我！"},
+      {"english": "Meanwhile, on the other side of town... a mysterious stranger was up to no good!", "chinese": "与此同时，在镇的另一头……一个神秘陌生人正在干坏事！"},
+      {"english": "Real treasure chests are wooden and filled with gold, right? Like that one on TV.", "chinese": "真正的宝箱是木头做的，装满金子，对吧？就像电视上那个。"},
+      {"english": "Oh, NO! Petey the cat is forcing people to fill his treasure chest with loot!", "chinese": "哦不！猫Petey在强迫人们往他的宝箱里装财物！"}
     ],
     "dialogues": [
-      {
-        "english": "Hi, Dog Man. It's me, Sarah! I just found out a clue: The pet store crook didn't steal money! He only stole little treasure chests!",
-        "chinese": "嗨Dog Man，是我Sarah！我刚发现线索：宠物店罪犯没偷钱！他只偷了小宝箱！"
-      },
-      {
-        "english": "Ooh, Look! There's Petey! I think I'm in Love!!! - Hey, Petey! Let's get married and stuff!!!",
-        "chinese": "哦看！那是Petey！我想我恋爱了！！！- 嘿Petey！我们结婚吧！！！"
-      },
-      {
-        "english": "Just gimme all your money if ya love me so much! - Here's all our loot, handsome!",
-        "chinese": "既然那么爱我，就把钱都给我！- 我们的钱都给你，帅哥！"
-      }
+      {"english": "Hi, Dog Man. It's me, Sarah! I just found out a clue: The pet store crook didn't steal money! He only stole little treasure chests! And guess what they were made out of? Bark! — No. They were made out of plastic!", "chinese": "嗨Dog Man，是我Sarah！我刚发现线索：宠物店罪犯没偷钱！他只偷了小宝箱！你猜宝箱是什么做的？汪！— 不。是塑料做的！"},
+      {"english": "I just wrote a story about it on my news blog. — Breaking News by Sarah Hatoff: Pet Store Crook Steals Treasure Chests... but Why?", "chinese": "我刚在我的新闻博客上写了这件事。— Sarah Hatoff突发新闻：宠物店罪犯偷宝箱……但为什么？"},
+      {"english": "So---my impostor is obsessed with treasure chests, huh? Hmmm... A-HA! I know just how to trap him!", "chinese": "所以——我的冒牌货痴迷于宝箱，嗯？嗯……啊哈！我知道该怎么设陷阱抓他了！"},
+      {"english": "Soon, the Treasure Tank 2000 was built. Now I just need to fill it up with treasure---but how? Of course!!! This Love Ray should do the trick!", "chinese": "很快，财宝坦克2000造好了。现在只需要装满财宝——但怎么装呢？当然啦！！！这个爱情光线应该能搞定！"},
+      {"english": "May I help you? — Yeah, I wanna buy the biggest castle in the city! — Right! That'll be a million bucks plus tax. — OK, here you go.", "chinese": "请问需要什么？— 对，我想买城里最大的城堡！— 好的！那要一百万加税。— OK，给你。"},
+      {"english": "It's a buncha treasure chests filled with gold. — Right. But these aren't real treasure chests. This is just a buncha plastic toys, right? They're not real gold, right? — They're NOT???", "chinese": "这是一堆装满金子的宝箱。— 好吧。但这些不是真宝箱呀。这只是一堆塑料玩具，对吧？不是真金子，对吧？— 不是真的？？？"},
+      {"english": "Real treasure chests are wooden and filled with gold, right? Like that one on TV. — Haw! Haw! Haw!", "chinese": "真正的宝箱是木头做的，装满金子，对吧？就像电视上那个。— 哈！哈！哈！"},
+      {"english": "C'mon everybody! Fill this chest up with your treasure and stuff!!! — Oh, NO! Petey the cat is forcing people to fill his treasure chest with loot! — No I'm not!!!", "chinese": "来吧各位！把你们的财宝都装进这个宝箱！！！— 哦不！猫Petey在强迫人们往他宝箱里装财物！— 我没有！！！"}
     ]
   }
 }

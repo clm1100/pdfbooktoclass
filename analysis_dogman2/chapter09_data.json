@@ -3,67 +3,45 @@
     "title": "Chapter 9: The Mysterious Stranger Returns",
     "pages": "146-162",
     "vocabulary": [
-      {
-        "word": "levitate",
-        "meaning": "v. 使飘浮",
-        "example": "\"The mysterious stranger levitated a stack of newspapers.\""
-      },
-      {
-        "word": "phone booth",
-        "meaning": "n. 电话亭",
-        "example": "\"used his mind powers to pick up a phone booth\""
-      },
-      {
-        "word": "stack",
-        "meaning": "n. 一叠，一堆",
-        "example": "\"a stack of newspapers\""
-      },
-      {
-        "word": "newspaper",
-        "meaning": "n. 报纸",
-        "example": "\"a stack of newspapers\""
-      },
-      {
-        "word": "mind",
-        "meaning": "n. 头脑，思想",
-        "example": "\"mind powers\""
-      }
+      {"word": "mysterious", "meaning": "adj. 神秘的", "example": "\"The Mysterious Stranger Returns\""},
+      {"word": "levitate", "meaning": "v. 使飘浮，使升空", "example": "\"The mysterious stranger then levitated a stack of newspapers.\""},
+      {"word": "phone booth", "meaning": "n. 电话亭", "example": "\"What's a phone booth?\""},
+      {"word": "newspaper", "meaning": "n. 报纸", "example": "\"a stack of newspapers\""},
+      {"word": "mailbox", "meaning": "n. 邮箱", "example": "\"next, he grabbed a mailbox\""},
+      {"word": "fax machine", "meaning": "n. 传真机", "example": "\"What's a fax machine? Beats me!\""},
+      {"word": "hopeless", "meaning": "adj. 绝望的，无望的", "example": "\"Things were beginning to seem hopeless...\""},
+      {"word": "ingenuity", "meaning": "n. 聪明才智，心灵手巧", "example": "\"with a little ingenuity\""},
+      {"word": "exposition", "meaning": "n. 解释，阐述", "example": "\"during your expositional monologue\""},
+      {"word": "monologue", "meaning": "n. 独白", "example": "\"your expositional monologue\""},
+      {"word": "universe", "meaning": "n. 宇宙", "example": "\"I became aware of universes beyond my own\""},
+      {"word": "concentrate", "meaning": "v. 集中注意力，专注", "example": "\"All I need to do is concentrate!\""}
     ],
     "phrases": [
-      {
-        "phrase": "mind powers",
-        "meaning": "意念力，心灵力量",
-        "example": "\"used his mind powers\""
-      },
-      {
-        "phrase": "beats me",
-        "meaning": "我也不知道/搞不懂",
-        "example": "\"What's a phone booth? Beats me.\""
-      }
+      {"phrase": "mind powers", "meaning": "意念力，心灵力量", "example": "\"used his mind powers to pick up a phone booth\""},
+      {"phrase": "beats me", "meaning": "我也不知道", "example": "\"What's a newspaper? Beats me.\""},
+      {"phrase": "come up with", "meaning": "想出(主意)", "example": "\"Zuzu came up with a plan!\""},
+      {"phrase": "pass as", "meaning": "冒充，被当作", "example": "\"I could even pass as human\""},
+      {"phrase": "bend to one's will", "meaning": "屈从于某人的意志", "example": "\"I could make stuff bend to my will\""},
+      {"phrase": "mind one's own business", "meaning": "管好自己的事", "example": "\"I was minding my own business\""}
     ],
     "sentences": [
-      {
-        "english": "Who I am is not important... The important thing is what I can DO!",
-        "chinese": "我是谁不重要……重要的是我能做什么！"
-      },
-      {
-        "english": "The mysterious stranger used his mind powers to pick up a phone booth.",
-        "chinese": "神秘陌生人用意念力举起了一个电话亭。"
-      },
-      {
-        "english": "What's a phone booth? - Beats me.",
-        "chinese": "电话亭是什么？- 我也不知道。"
-      }
+      {"english": "Who I am is not important... The important thing is what I can DO!", "chinese": "我是谁不重要……重要的是我能做什么！"},
+      {"english": "The mysterious stranger used his mind powers to pick up a phone booth.", "chinese": "神秘陌生人用意念力举起了一个电话亭。"},
+      {"english": "Suddenly, my brain began to think like never before. I became aware of universes beyond my own.", "chinese": "突然间，我的大脑前所未有地思考了起来。我开始感知到自身之外的宇宙。"},
+      {"english": "I could make stuff bend to my will... I could talk... I could walk... and with a little ingenuity, I could even pass as human.", "chinese": "我能让东西屈从于我的意志……我能说话……我能走路……再动点脑筋，我甚至能冒充人类。"},
+      {"english": "Things were beginning to seem hopeless... until Zuzu came up with a plan!", "chinese": "事情开始变得绝望……直到Zuzu想出了一个计划！"},
+      {"english": "I just love frozen fish! — Haw Haw Haw!!!", "chinese": "我就是喜欢冻鱼！— 哈哈哈！！！"}
     ],
     "dialogues": [
-      {
-        "english": "Who I am is not important... The important thing is what I can DO!",
-        "chinese": "我是谁不重要……重要的是我能做什么！"
-      },
-      {
-        "english": "What's a phone booth? - Beats me.",
-        "chinese": "电话亭是什么？- 我也搞不懂。"
-      }
+      {"english": "Hey, Look! Some old dudes are fighting! Let's watch!", "chinese": "嘿，看！一些老家伙在打架！我们去看看！"},
+      {"english": "That treasure chest belongs to me!!! — Oh, yeah? Who are you?? — Who I am is not important... The important thing is what I can DO!", "chinese": "那个宝箱是我的！！！— 哦，是吗？你是谁？？— 我是谁不重要……重要的是我能做什么！"},
+      {"english": "What's a phone booth? — What's a newspaper? — Beats me! — What's a mailbox? — Beats me! — What's a fax machine? — Beats me! — What's a VCR? — Beats me! — What's an Apple Watch? — Beats me!", "chinese": "电话亭是什么？— 报纸是什么？— 不知道！— 邮箱是什么？— 不知道！— 传真机是什么？— 不知道！— VCR是什么？— 不知道！— Apple Watch是什么？— 不知道！"},
+      {"english": "Hey! That's my orange table! And this overcoat looks familiar, too! — Property of Chief", "chinese": "嘿！那是我的橙色桌子！这件大衣看起来也很眼熟！— 局长财产"},
+      {"english": "FLIPPY?!? Why, FLIPPY... why???", "chinese": "FLIPPY？！？为什么，FLIPPY……为什么？？？"},
+      {"english": "What I'd like to know is: HOW? — Well, I'll tell you... Earlier today, I was minding my own business... when I heard a loud sound... followed by a lot of little sounds.", "chinese": "我想知道的是：怎么做到的？— 好吧，我告诉你……今天早些时候，我正管自己的事……突然听到一声巨响……接着是很多小声音。"},
+      {"english": "Suddenly, my brain began to think like never before. I became aware of universes beyond my own. Soon, I found that I could move things with my mind.", "chinese": "突然间，我的大脑前所未有地思考了起来。我开始感知到自身之外的宇宙。很快，我发现自己可以用意念移动物体。"},
+      {"english": "And now, I shall use my Supa Mind Powers to steal that treasure ch— — Where did it go??? — That tank thingy took off during your expositional monologue. It went up that mountain over there.", "chinese": "现在，我要用我的超级意念力去偷那个宝—— — 它去哪了？？？— 那个坦克玩意儿在你做解释性独白的时候跑了。它上了那边那座山。"},
+      {"english": "I'll get you, Flat Petey... if it's the LAST thing I do!! — C'mon, Gang! Let's follow them in my cop car!!!", "chinese": "我会抓到你的，Flat Petey……如果这是我做的最后一件事！！— 来吧，伙计们！坐我的警车追他们！！！"}
     ]
   }
 }

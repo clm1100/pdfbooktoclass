@@ -3,59 +3,44 @@
     "title": "Chapter 10: An Ice Ending",
     "pages": "163-182",
     "vocabulary": [
-      {
-        "word": "freeze",
-        "meaning": "v. 冻结，结冰",
-        "example": "\"An Ice Ending\""
-      },
-      {
-        "word": "defeat",
-        "meaning": "v. 打败",
-        "example": "\"defeat the bad guy\""
-      },
-      {
-        "word": "battle",
-        "meaning": "n. 战斗",
-        "example": "\"final battle\""
-      },
-      {
-        "word": "rescue",
-        "meaning": "v. 营救",
-        "example": "\"rescue the chief\""
-      },
-      {
-        "word": "hero",
-        "meaning": "n. 英雄",
-        "example": "\"our hero\""
-      }
+      {"word": "soul", "meaning": "n. 灵魂", "example": "\"FLIPPY'S soul was transformed into pure energy.\""},
+      {"word": "transform", "meaning": "v. 转变，变形", "example": "\"his soul was transformed into pure energy\""},
+      {"word": "transfer", "meaning": "v. 转移，传输", "example": "\"I must transfer my soul into somebody else!\""},
+      {"word": "snatch", "meaning": "v. 抢夺，夺取", "example": "\"Then I can snatch their body and live forever!!!\""},
+      {"word": "outrun", "meaning": "v. 跑得过，逃脱", "example": "\"You can't outrun a ball of pure energy!!!\""},
+      {"word": "freeze", "meaning": "v. 冻结，结冰", "example": "\"You're supposed to FREEZE!\""},
+      {"word": "melt", "meaning": "v. 融化", "example": "\"I'm melting!!!\""},
+      {"word": "solid", "meaning": "adj. 固体的，坚硬的", "example": "\"You'd still be frozen solid\""},
+      {"word": "monkey business", "meaning": "n. 胡闹，恶作剧", "example": "\"I've had enough of your monkey business!!!\""},
+      {"word": "gross", "meaning": "adj. 恶心的", "example": "\"AW, GROSS! You got dog slobber all over me!!!\""},
+      {"word": "slobber", "meaning": "n. 口水", "example": "\"You got dog slobber all over me!!!\""}
     ],
     "phrases": [
-      {
-        "phrase": "save the day",
-        "meaning": "拯救世界/化险为夷",
-        "example": "\"save the day\""
-      },
-      {
-        "phrase": "get away with",
-        "meaning": "逃脱(惩罚)",
-        "example": "\"You'll never get away with this!\""
-      }
+      {"phrase": "pure energy", "meaning": "纯能量", "example": "\"FLIPPY'S soul was transformed into pure energy.\""},
+      {"phrase": "live forever", "meaning": "永生", "example": "\"I can snatch their body and live forever!!!\""},
+      {"phrase": "run out", "meaning": "耗尽，用光", "example": "\"My time is running out!!!\""},
+      {"phrase": "monkey business", "meaning": "胡闹，恶作剧", "example": "\"I've had enough of your monkey business!!!\""},
+      {"phrase": "spit it out", "meaning": "说出来，吐出来", "example": "\"Well? Spit it out, man!!!\""},
+      {"phrase": "frozen solid", "meaning": "冻成冰块", "example": "\"You'd STILL be frozen solid\""}
     ],
     "sentences": [
-      {
-        "english": "Dog Man saved the day once again!",
-        "chinese": "Dog Man又一次拯救了世界！"
-      },
-      {
-        "english": "The mysterious stranger was finally defeated!",
-        "chinese": "神秘陌生人终于被打败了！"
-      }
+      {"english": "FLIPPY'S soul was transformed into pure energy. IT WORKED!!!", "chinese": "Flippy的灵魂变成了纯能量。成功了！！！"},
+      {"english": "I must act quickly! I've only got two minutes to transfer my soul into somebody else!", "chinese": "我必须赶快行动！我只有两分钟把灵魂转移到别人身上！"},
+      {"english": "Then I can snatch their body and live forever! I think I'll snatch Chief's body!", "chinese": "然后我就能夺取他们的身体并永生！我想我要夺取局长的身体！"},
+      {"english": "When Dog Man heard the word 'ball'... he stopped being afraid... and just did what came naturally!", "chinese": "当Dog Man听到'球'这个词……他不再害怕……做了自然而然的事！"},
+      {"english": "Paper doesn't freeze... but you guys WILL! Even if you started walking down the mountain right now, you'd still be frozen solid before you got halfway to the bottom!", "chinese": "纸不会结冰……但你们会！就算你们现在开始走下山，走到一半之前就会被冻成冰块！"},
+      {"english": "Flat Petey was right---paper doesn't freeze... but FLAT CATTY freezes very quickly!", "chinese": "Flat Petey说得对——纸不会结冰……但Flat Catty冻得很快！"}
     ],
     "dialogues": [
-      {
-        "english": "You'll never get away with this! - Oh yeah? Watch me!",
-        "chinese": "你逃不掉的！- 哦是吗？看着吧！"
-      }
+      {"english": "IT WORKED!!! But I must act quickly! I've only got two minutes to transfer my soul into somebody else! Then I can snatch their body and live forever! I think I'll snatch Chief's body! — Run, Chief, Run!", "chinese": "成功了！！！但我必须赶快行动！我只有两分钟把灵魂转移到别人身上！然后我就能夺取他们的身体并永生！我想我要夺取局长的身体！— 快跑，局长，快跑！"},
+      {"english": "Ready or not, Chief... Here I come! I'm comin' to git'cha!!!", "chinese": "准备好了吗，局长……我来了！我来抓你了！！！"},
+      {"english": "Hey! Let go of me, Dog Man! I am NOT a toy for you to play with! Drop me! Drop me right NOW! My time is running out!!!", "chinese": "嘿！放开我，Dog Man！我不是你玩的玩具！放开我！现在就放开我！我的时间不多了！！！"},
+      {"english": "I'm melting!!! ...What a world--what a world!!!", "chinese": "我在融化！！！……这世界啊——这世界！！！"},
+      {"english": "Good Boy, Dog Man!", "chinese": "乖狗狗，Dog Man！"},
+      {"english": "Alright, Flat Petey... I've had enough of your monkey business!!! — Ya mean that car? You destroyed my car!!! Now how are we supposed to get offa this mountain?", "chinese": "好了，Flat Petey……我受够你的胡闹了！！！— 你是说那辆车？你毁了我的车！！！现在我们怎么下山？"},
+      {"english": "You're not! You're supposed to FREEZE! Let's face it. I WON!!! Ya see, paper doesn't freeze... but you guys WILL!!", "chinese": "你们不下山！你们要冻死！面对现实吧。我赢了！！！你看，纸不会结冰……但你们会！！"},
+      {"english": "So---do you LOSERS have any last words??? What could YOU possibly have to say?!? Well? Spit it out, man!!! — AW, GROSS! You got dog slobber all over me!!!", "chinese": "那么——你们这些失败者有什么遗言吗？？？你能有什么可说的？！？嗯？吐出来吧老兄！！！— 啊，恶心！你弄了我满脸狗口水！！！"},
+      {"english": "Ain't you glad you ain't got a obey nobody no more? — I sure amn't!", "chinese": "你不高兴再也不用服从任何人了吗？— 我当然高兴！"}
     ]
   }
 }
