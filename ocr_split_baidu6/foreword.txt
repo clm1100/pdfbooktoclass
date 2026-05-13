@@ -1,4 +1,5 @@
-CHAPTERS
+#### CHAPTERS
+
 
 Fore-Foreword: Dog Man: Behind the Profundity
 
@@ -55,9 +56,9 @@ How to Draw
 -212-
 
 
-DOG MAN
+# DOG MAN
 
-Behind the Profundity
+# Behind the Profundity
 
 Wazzup, Rovers?
 
@@ -72,6 +73,7 @@ We're 5th graders
 now, so we're
 
 totally mature.
+
 
 And deep!
 
@@ -92,13 +94,16 @@ we can
 never
 
 return.
+
 For we are too deep. And too mature. So true. So true!!!
 
 As a very wise man* once said...
 
+
 * Harold
 
 "Enlightenment is not merely Volition... ...but duty!"
+
 
 What?
 
@@ -122,14 +127,17 @@ Anyhoo, we've been reading this really awesome book Lately...
 
 So Get ready for another EP!c tale of Glorious Ginormity!!!
 
+
 But First...
 
 ... a recap of our
 
 story thus far.
 
+
 Turn the page...
-George AND HAROLD Present: A George And Harold Production OF George AND HAROLD'S RECAP OF OUR STORY Thus FAR BY GEORGE AND HAROLD
+
+# George AND HAROLD Present: A George And Harold Production OF George AND HAROLD'S RECAP OF OUR STORY Thus FAR BY GEORGE AND HAROLD
 
 "We're George and Harold, and we approve this recap."
 
@@ -141,11 +149,13 @@ Cop and a police dog...
 
 in an explosion
 
+
 They were rushed to the hospital...
 
 Wee-000-Wee-000
 
 ... Where the doctor had very sad news:
+
 
 Boo
 
@@ -161,16 +171,18 @@ is dying!
 
 Bummer, dude!!!
 
-
 And your body is dying, too, cop doggy.
 
 But then, the nurse Lady got a cool idea.
+
 
 HeY!
 
 Let's sew the dog's head onto the cop's body! Great idea, nurse Lady! You Rule!!!
 
+
 operation…
+
 And soon, a new crime-fighting
 
 sensation was unleashed.
