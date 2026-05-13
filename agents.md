@@ -162,6 +162,18 @@ python split_baidu.py dogman6
 - **对白**: 从对话气泡中提取角色对话交换, 8-15段, 确保中英对照准确
 - **翻译**: 中文翻译要准确自然, 符合学生理解水平
 
+**AI 辅助**: 可用 LLM 自动生成初稿，人工只需校对修改
+```bash
+# 方式1: 直接在 Claude Code 对话中说
+#   "读取 ocr_split_baidu4/chapter01.txt，按标准格式生成分析 JSON"
+
+# 方式2: 用辅助脚本生成 prompt 喂给其他 LLM
+python ai_draft_materials.py dogman4 chapter01
+# → 输出 temp_prompt_*.txt，复制内容给 LLM → JSON → 保存为 chapterXX_data_ai_draft.json
+# → 人工校对后 rename 为 chapterXX_data.json
+```
+效率提升约 3-5 倍（从零创作 → 校对修改）。
+
 ### Step 5: 生成HTML课件
 
 **脚本**: `generate_html_dogmanX.py`
@@ -207,6 +219,7 @@ courseware/dogmanX/
 | `generate_html_dogman4.py` | Dog Man 4 课件生成（纯配置） | 生成所有章节HTML |
 | `inject_dialogues_dogman4.py` | Dog Man 4 对白注入工具 | 对白数据写入JSON |
 | `extract_all_dialogues.py` | 从OCR提取对白候选 | 辅助Step 4 |
+| `ai_draft_materials.py` | **AI辅助素材生成**，生成prompt | 加速Step 4 |
 
 ---
 
