@@ -1,0 +1,339 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>📖 第6章 - Even More Stuff Happens! - Dog Man 6 英文教学课件</title>
+  <link rel="stylesheet" href="../style.css">
+  <style>
+    .dialogue-icon { color: var(--accent); }
+    .audio-btn {
+      cursor: pointer; display: inline-block;
+      font-size: 1.1rem; margin-right: 4px;
+      transition: transform 0.2s; user-select: none;
+      vertical-align: middle;
+    }
+    .audio-btn:hover { transform: scale(1.3); }
+    .audio-btn-sm { font-size: 0.85rem; }
+    .vocab-card .word .audio-btn { font-size: 1.3rem; }
+    .phrase-item .phrase .audio-btn { font-size: 1.2rem; }
+  </style>
+  <script>
+    function speak(el) {
+      if (window._utterance) { window.speechSynthesis.cancel(); }
+      let text = el.getAttribute('data-text') || el.textContent;
+      text = text.replace(/^["'"]|["'"]$/g, '');
+      window._utterance = new SpeechSynthesisUtterance(text);
+      window._utterance.lang = 'en-US';
+      window._utterance.rate = 0.85;
+      window.speechSynthesis.speak(window._utterance);
+    }
+  </script>
+</head>
+<body>
+
+<div class="top-bar">
+  <div class="logo"><span>🐶</span> Dog Man 6 英文课件</div>
+  <nav>
+    <a href="../index.html" class="back-home">🏠 返回目录</a>
+    <a href="../chapter05/index.html">⑤ 第5章</a>
+    <a href="../chapter07/index.html">⑦ 第7章</a>
+  </nav>
+</div>
+
+<div class="container">
+
+  <div class="hero">
+    <div class="chapter-badge">📖 第6章</div>
+    <h1>Even More Stuff Happens!</h1>
+    <p class="subtitle">第6章 · 第93-112页</p>
+  </div>
+
+  <!-- Vocabulary -->
+  <div class="section-title">
+    <span class="icon">📝</span>
+    <h2>Vocabulary · 核心词汇</h2>
+  </div>
+  <div class="vocab-grid">
+    <div class="vocab-card">
+      <div class="word">
+        <span class="audio-btn" data-text="centimeter" onclick="speak(this)">🔊</span>
+        centimeter
+      </div>
+      <div class="meaning">厘米</div>
+      <div class="example">
+        <span class="audio-btn audio-btn-sm" data-text="This part should be centimeters, not millimeters." onclick="speak(this)">🔊</span>
+        This part should be centimeters, not millimeters.
+      </div>
+    </div>
+    <div class="vocab-card">
+      <div class="word">
+        <span class="audio-btn" data-text="millimeter" onclick="speak(this)">🔊</span>
+        millimeter
+      </div>
+      <div class="meaning">毫米</div>
+      <div class="example">
+        <span class="audio-btn audio-btn-sm" data-text="This part should be centimeters, not millimeters." onclick="speak(this)">🔊</span>
+        This part should be centimeters, not millimeters.
+      </div>
+    </div>
+    <div class="vocab-card">
+      <div class="word">
+        <span class="audio-btn" data-text="adjustment" onclick="speak(this)">🔊</span>
+        adjustment
+      </div>
+      <div class="meaning">调整</div>
+      <div class="example">
+        <span class="audio-btn audio-btn-sm" data-text="I guess I'll make some adjustments!" onclick="speak(this)">🔊</span>
+        I guess I'll make some adjustments!
+      </div>
+    </div>
+    <div class="vocab-card">
+      <div class="word">
+        <span class="audio-btn" data-text="sneaky" onclick="speak(this)">🔊</span>
+        sneaky
+      </div>
+      <div class="meaning">狡猾的，鬼鬼祟祟的</div>
+      <div class="example">
+        <span class="audio-btn audio-btn-sm" data-text="I've come up with a very sneaky scheme!" onclick="speak(this)">🔊</span>
+        I've come up with a very sneaky scheme!
+      </div>
+    </div>
+    <div class="vocab-card">
+      <div class="word">
+        <span class="audio-btn" data-text="scheme" onclick="speak(this)">🔊</span>
+        scheme
+      </div>
+      <div class="meaning">阴谋，计划</div>
+      <div class="example">
+        <span class="audio-btn audio-btn-sm" data-text="A very sneaky scheme!" onclick="speak(this)">🔊</span>
+        A very sneaky scheme!
+      </div>
+    </div>
+    <div class="vocab-card">
+      <div class="word">
+        <span class="audio-btn" data-text="fertilizer" onclick="speak(this)">🔊</span>
+        fertilizer
+      </div>
+      <div class="meaning">肥料</div>
+      <div class="example">
+        <span class="audio-btn audio-btn-sm" data-text="I sell it to this fertilizer factory." onclick="speak(this)">🔊</span>
+        I sell it to this fertilizer factory.
+      </div>
+    </div>
+    <div class="vocab-card">
+      <div class="word">
+        <span class="audio-btn" data-text="dangerous" onclick="speak(this)">🔊</span>
+        dangerous
+      </div>
+      <div class="meaning">危险的</div>
+      <div class="example">
+        <span class="audio-btn audio-btn-sm" data-text="That's dangerous!" onclick="speak(this)">🔊</span>
+        That's dangerous!
+      </div>
+    </div>
+    <div class="vocab-card">
+      <div class="word">
+        <span class="audio-btn" data-text="irresponsible" onclick="speak(this)">🔊</span>
+        irresponsible
+      </div>
+      <div class="meaning">不负责任的</div>
+      <div class="example">
+        <span class="audio-btn audio-btn-sm" data-text="That's irresponsible!" onclick="speak(this)">🔊</span>
+        That's irresponsible!
+      </div>
+    </div>
+    <div class="vocab-card">
+      <div class="word">
+        <span class="audio-btn" data-text="illegal" onclick="speak(this)">🔊</span>
+        illegal
+      </div>
+      <div class="meaning">非法的</div>
+      <div class="example">
+        <span class="audio-btn audio-btn-sm" data-text="That's illegal!" onclick="speak(this)">🔊</span>
+        That's illegal!
+      </div>
+    </div>
+    <div class="vocab-card">
+      <div class="word">
+        <span class="audio-btn" data-text="joke" onclick="speak(this)">🔊</span>
+        joke
+      </div>
+      <div class="meaning">笑话</div>
+      <div class="example">
+        <span class="audio-btn audio-btn-sm" data-text="Do ya wanna hear another joke?" onclick="speak(this)">🔊</span>
+        Do ya wanna hear another joke?
+      </div>
+    </div>
+  </div>
+
+  <!-- Phrases -->
+  <div class="section-title">
+    <span class="icon">🔤</span>
+    <h2>Phrases · 常用短语</h2>
+  </div>
+  <div class="phrases-list">
+    <div class="phrase-item">
+      <div class="phrase">
+        <span class="audio-btn" data-text="come up with" onclick="speak(this)">🔊</span>
+        come up with
+      </div>
+      <div class="meaning">想出，提出</div>
+      <div class="example">
+        <span class="audio-btn audio-btn-sm" data-text="I've come up with a very sneaky scheme!" onclick="speak(this)">🔊</span>
+        I've come up with a very sneaky scheme!
+      </div>
+    </div>
+    <div class="phrase-item">
+      <div class="phrase">
+        <span class="audio-btn" data-text="once a week" onclick="speak(this)">🔊</span>
+        once a week
+      </div>
+      <div class="meaning">每周一次</div>
+      <div class="example">
+        <span class="audio-btn audio-btn-sm" data-text="Once a week, I collect all the dog poop." onclick="speak(this)">🔊</span>
+        Once a week, I collect all the dog poop.
+      </div>
+    </div>
+    <div class="phrase-item">
+      <div class="phrase">
+        <span class="audio-btn" data-text="go against the law" onclick="speak(this)">🔊</span>
+        go against the law
+      </div>
+      <div class="meaning">违法</div>
+      <div class="example">
+        <span class="audio-btn audio-btn-sm" data-text="It goes against every law I've sworn to uphold!" onclick="speak(this)">🔊</span>
+        It goes against every law I've sworn to uphold!
+      </div>
+    </div>
+    <div class="phrase-item">
+      <div class="phrase">
+        <span class="audio-btn" data-text="bust out" onclick="speak(this)">🔊</span>
+        bust out
+      </div>
+      <div class="meaning">救出，使逃脱</div>
+      <div class="example">
+        <span class="audio-btn audio-btn-sm" data-text="Help ya bust Dog Man out of jail?" onclick="speak(this)">🔊</span>
+        Help ya bust Dog Man out of jail?
+      </div>
+    </div>
+    <div class="phrase-item">
+      <div class="phrase">
+        <span class="audio-btn" data-text="be sworn to" onclick="speak(this)">🔊</span>
+        be sworn to
+      </div>
+      <div class="meaning">宣誓要……</div>
+      <div class="example">
+        <span class="audio-btn audio-btn-sm" data-text="Every law I've sworn to uphold." onclick="speak(this)">🔊</span>
+        Every law I've sworn to uphold.
+      </div>
+    </div>
+  </div>
+
+  <!-- Sentences -->
+  <div class="section-title">
+    <span class="icon">💬</span>
+    <h2>Sentences · 经典例句</h2>
+  </div>
+  <table class="sentences-table">
+    <tr><td><div class="num">1</div></td><td>
+      <div class="eng"><span class="audio-btn" data-text="This part should be centimeters, not millimeters." onclick="speak(this)">🔊</span> This part should be centimeters, not millimeters.</div>
+      <div class="cn">这部分应该是厘米，不是毫米。</div>
+    </td></tr>
+    <tr><td><div class="num">2</div></td><td>
+      <div class="eng"><span class="audio-btn" data-text="Hey, Papa, do ya wanna hear a joke?" onclick="speak(this)">🔊</span> Hey, Papa, do ya wanna hear a joke?</div>
+      <div class="cn">嘿，爸爸，你想听个笑话吗？</div>
+    </td></tr>
+    <tr><td><div class="num">3</div></td><td>
+      <div class="eng"><span class="audio-btn" data-text="I've come up with a very sneaky scheme!" onclick="speak(this)">🔊</span> I've come up with a very sneaky scheme!</div>
+      <div class="cn">我想出了一个非常狡猾的诡计！</div>
+    </td></tr>
+    <tr><td><div class="num">4</div></td><td>
+      <div class="eng"><span class="audio-btn" data-text="Once a week, I collect all the dog poop from the jail... and then you guys pull it up the mountain." onclick="speak(this)">🔊</span> Once a week, I collect all the dog poop from the jail... and then you guys pull it up the mountain.</div>
+      <div class="cn">每周一次，我收集监狱里所有的狗屎……然后你们把它拉上山。</div>
+    </td></tr>
+    <tr><td><div class="num">5</div></td><td>
+      <div class="eng"><span class="audio-btn" data-text="You'll never be a real man! You're too much of a dog!" onclick="speak(this)">🔊</span> You'll never be a real man! You're too much of a dog!</div>
+      <div class="cn">你永远成不了真正的男人！你太像一条狗了！</div>
+    </td></tr>
+    <tr><td><div class="num">6</div></td><td>
+      <div class="eng"><span class="audio-btn" data-text="That goes against every law I've sworn to uphold!!!" onclick="speak(this)">🔊</span> That goes against every law I've sworn to uphold!!!</div>
+      <div class="cn">这违背了我宣誓维护的每一条法律！！！</div>
+    </td></tr>
+  </table>
+
+  <div class="section-title">
+    <span class="icon">🎭</span>
+    <h2>Dialogues · 经典对白</h2>
+  </div>
+  <table class="sentences-table">
+    <tr><td><div class="num">1</div></td><td>
+      <div class="eng"><span class="audio-btn" data-text="Once a week, I collect all the dog poop from the jail..." onclick="speak(this)">🔊</span> Once a week, I collect all the dog poop from the jail...</div>
+      <div class="cn">每周一次，我收集监狱里所有的狗屎……</div>
+    </td></tr>
+    <tr><td><div class="num">2</div></td><td>
+      <div class="eng"><span class="audio-btn" data-text="And then you guys pull this sled up the hill!" onclick="speak(this)">🔊</span> And then you guys pull this sled up the hill!</div>
+      <div class="cn">然后你们拉这个雪橇上山！</div>
+    </td></tr>
+    <tr><td><div class="num">3</div></td><td>
+      <div class="eng"><span class="audio-btn" data-text="This is SO disgusting!" onclick="speak(this)">🔊</span> This is SO disgusting!</div>
+      <div class="cn">这太恶心了！</div>
+    </td></tr>
+    <tr><td><div class="num">4</div></td><td>
+      <div class="eng"><span class="audio-btn" data-text="Petey! What are you doing here?" onclick="speak(this)">🔊</span> Petey! What are you doing here?</div>
+      <div class="cn">Petey！你在这儿干嘛？</div>
+    </td></tr>
+    <tr><td><div class="num">5</div></td><td>
+      <div class="eng"><span class="audio-btn" data-text="I am here to rescue you, obviously!" onclick="speak(this)">🔊</span> I am here to rescue you, obviously!</div>
+      <div class="cn">我来救你，显然的！</div>
+    </td></tr>
+    <tr><td><div class="num">6</div></td><td>
+      <div class="eng"><span class="audio-btn" data-text="Why are you helping me? You know I am the bad guy, right?" onclick="speak(this)">🔊</span> Why are you helping me? You know I am the bad guy, right?</div>
+      <div class="cn">你为什么帮我？你知道我是坏人吧？</div>
+    </td></tr>
+    <tr><td><div class="num">7</div></td><td>
+      <div class="eng"><span class="audio-btn" data-text="No, you are not!" onclick="speak(this)">🔊</span> No, you are not!</div>
+      <div class="cn">不，你不是！</div>
+    </td></tr>
+    <tr><td><div class="num">8</div></td><td>
+      <div class="eng"><span class="audio-btn" data-text="Yes, I AM!" onclick="speak(this)">🔊</span> Yes, I AM!</div>
+      <div class="cn">我是！</div>
+    </td></tr>
+    <tr><td><div class="num">9</div></td><td>
+      <div class="eng"><span class="audio-btn" data-text="You are not! We think you are changing!" onclick="speak(this)">🔊</span> You are not! We think you are changing!</div>
+      <div class="cn">你不是！我们觉得你在改变！</div>
+    </td></tr>
+    <tr><td><div class="num">10</div></td><td>
+      <div class="eng"><span class="audio-btn" data-text="Okay, what do ya get when you cross a chicken with a monkey?" onclick="speak(this)">🔊</span> Okay, what do ya get when you cross a chicken with a monkey?</div>
+      <div class="cn">好吧，你把一只鸡和一只猴子杂交会得到什么？</div>
+    </td></tr>
+    <tr><td><div class="num">11</div></td><td>
+      <div class="eng"><span class="audio-btn" data-text="THAT DOES NOT EVEN MAKE SENSE!" onclick="speak(this)">🔊</span> THAT DOES NOT EVEN MAKE SENSE!</div>
+      <div class="cn">那根本说不通！</div>
+    </td></tr>
+  </table>
+  <!-- Summary -->
+  <div class="summary-box">
+    <h3>🌟 📖 第6章 小结</h3>
+    <p>监狱里Dog Man做苦力——拉雪橇运狗屎上山！Petey和80-HD计划营救他。Petey的笑话时间又到了！</p>
+    <div class="key-points">
+      <span>📝 10 个核心单词</span>
+      <span>🔤 5 个常用短语</span>
+      <span>💬 6 个经典例句</span>
+      <span>🎭 11 段经典对白</span>
+    </div>
+  </div>
+
+  <div class="page-nav">
+    <a href="../chapter05/index.html">◀ ⑤ 第5章</a>
+    <a href="../chapter07/index.html">⑦ 第7章 ▶</a>
+  </div>
+
+</div>
+
+<div class="footer">
+  <p>📚 Dog Man: Brawl of the Wild · 英文教学课件 | 使用 PaddleOCR 提取</p>
+</div>
+
+</body>
+</html>

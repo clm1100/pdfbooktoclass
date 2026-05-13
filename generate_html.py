@@ -114,9 +114,20 @@ def top_nav(prev, next_info):
 
 def render_chapter(folder, badge, ch_title, subtitle, badge_text, summary, prev, next_info):
     base_dir = r'C:\Users\15787\Desktop\book1'
-    with open(os.path.join(base_dir, 'analysis', f'{folder}_data.json'), 'r', encoding='utf-8') as f:
+    data_dir = os.path.join(base_dir, 'analysis_dogman6')
+    with open(os.path.join(data_dir, f'{folder}_data.json'), 'r', encoding='utf-8') as f:
         data = json.load(f)
     ch = data[folder]
+    
+    # 加载原文文本（百度OCR提取）
+    ocr_text = ''
+    ocr_path = os.path.join(base_dir, 'ocr_split_baidu6', f'{folder}.txt')
+    if os.path.exists(ocr_path):
+        with open(ocr_path, 'r', encoding='utf-8') as f:
+            raw = f.read().strip()
+        ocr_text = re.sub(r'\n{4,}', '\n\n\n', raw)
+        if len(ocr_text) > 8000:
+            ocr_text = ocr_text[:8000] + '\n\n... (文本过长，已截断)'
 
     # 渲染各模块
     vocab_html = '\n'.join(make_vocab(v) for v in ch['vocabulary'])
@@ -149,7 +160,7 @@ def render_chapter(folder, badge, ch_title, subtitle, badge_text, summary, prev,
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>{badge} - {ch_title} - Dog Man 6 英文教学课件</title>
-  <link rel="stylesheet" href="../style.css">
+  <link rel="stylesheet" href="../../style.css">
   <style>
     .dialogue-icon {{ color: var(--accent); }}
     .audio-btn {{

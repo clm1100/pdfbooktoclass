@@ -34,14 +34,27 @@ positions.sort()
 print(f'\n共找到 {len(positions)} 个章节位置')
 
 # 找附录（跳过TOC里的第一次出现，找正文中的实际附录）
-all_positions = [(m.start(), i) for m in re.finditer(r'NEWS BLOG', clean_text)]
-print(f'NEWS BLOG 出现位置: {[p[0] for p in all_positions]}')
+# 使用完整的标题"NEWS BLOG WITH SARAH HATOFF"避免匹配TOC
+all_positions = [(m.start(), i) for m in re.finditer(r'NEWS BLOG WITH SARAH HATOFF', clean_text)]
+print(f'附录标题出现位置: {[p[0] for p in all_positions]}')
+
+# 也找 "Sarah Hatoff" 作为备选
+if not all_positions:
+    all_positions = [(m.start(), i) for m in re.finditer(r'Sarah Hatoff', clean_text)]
+    print(f'Sarah Hatoff 出现位置: {[p[0] for p in all_positions]}')
 
 appendix_pos = -1
 for pos, _ in all_positions:
-    if pos > 30000:  # 跳过TOC里的（大约4500），找正文里的
+    if pos > 30000:  # 跳过TOC里的，找正文里的
         appendix_pos = pos
         break
+
+# 如果还没找到，试试 "How to Draw"
+if appendix_pos < 0:
+    how_draw = clean_text.rfind('How to Draw')
+    if how_draw > 0:
+        appendix_pos = how_draw
+        print(f'使用 "How to Draw" 位置: {appendix_pos}')
 
 if appendix_pos > 0:
     positions.append((appendix_pos, 'appendix'))
