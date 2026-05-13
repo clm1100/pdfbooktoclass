@@ -20,8 +20,8 @@
 ```
 book1/
 ├── courseware/                    # 课件HTML
-│   ├── index.html                # 首页：多书选择
-│   ├── style.css                 # 全局漫画风格CSS
+│   ├── index.html                # 首页：多书选择入口
+│   ├── style.css                 # 全局漫画风格CSS（所有书共用）
 │   ├── dogman4/                  # Dog Man 4
 │   │   ├── index.html            # 章节目录页
 │   │   ├── foreword/index.html
@@ -30,7 +30,11 @@ book1/
 │   └── dogman6/                  # Dog Man 6
 │       ├── index.html
 │       ├── foreword/index.html
+│       ├── appendix/index.html
 │       └── ...
+```
+
+> **规则**: 每本书一个 `courseware/dogmanX/` 子目录，章节页深度为3层，CSS引用路径为 `../../style.css`；章节目录页深度为2层，CSS引用路径为 `../style.css`。
 │
 ├── analysis_dogman4/             # Dog Man 4 素材JSON
 ├── analysis_dogman6/             # Dog Man 6 素材JSON
@@ -184,7 +188,20 @@ python generate_html_dogmanX.py
 
 ### Step 6: 更新首页
 
-编辑 `courseware/index.html`, 添加新书的卡片入口
+编辑 `courseware/index.html`，添加新书的卡片入口，链接指向 `dogmanX/index.html`。
+
+### 新增一本书的标准目录模板
+
+```
+courseware/dogmanX/
+├── index.html          # 章节目录页 (引用 ../style.css)
+├── foreword/
+│   └── index.html      # (引用 ../../style.css)
+├── chapter01/ ~ chapter11/
+│   └── index.html      # (引用 ../../style.css)
+└── appendix/           # 可选
+    └── index.html
+```
 
 ---
 
