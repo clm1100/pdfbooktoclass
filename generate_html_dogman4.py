@@ -147,7 +147,7 @@ def render_chapter(folder, badge, ch_title, subtitle, badge_text, summary, prev,
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>{badge} - {ch_title} - Dog Man 4 英文教学课件</title>
-  <link rel="stylesheet" href="../style.css">
+  <link rel="stylesheet" href="../../style.css">
   <style>
     .dialogue-icon {{ color: var(--accent); }}
     .audio-btn {{
