@@ -1,0 +1,36 @@
+{
+  "chapter08": {
+    "title": "Chapter 8: How to Draw",
+    "pages": "426-459",
+    "vocabulary": [
+      {"word": "ruined", "meaning": "adj. 被毁坏的，完蛋的", "example": "\"Chief's New Couch is Ruined!\""},
+      {"word": "ridiculously", "meaning": "adv. 荒谬地，可笑地", "example": "\"IN 28 Ridiculously easy steps!\""},
+      {"word": "expressive", "meaning": "adj. 富有表现力的", "example": "\"BE EXPRESSIVE!!!\""},
+      {"word": "sinister", "meaning": "adj. 邪恶的，阴险的", "example": "\"Supa Sinister\""},
+      {"word": "behavior", "meaning": "n. 行为，举止", "example": "\"I engaged in unacceptable behavior\""},
+      {"word": "unacceptable", "meaning": "adj. 不可接受的", "example": "\"I engaged in unacceptable behavior\""},
+      {"word": "refocus", "meaning": "v. 重新集中注意力", "example": "\"REFOCUS FORM\""},
+      {"word": "signature", "meaning": "n. 签名", "example": "\"Student signature:\""}
+    ],
+    "phrases": [
+      {"phrase": "dog-eat-hot-dog world", "meaning": "狗吃热狗的世界(残酷世界)", "example": "\"Looks like it's a Dog-Eat-Hot-Dog World after all!\""},
+      {"phrase": "fly through the air", "meaning": "飞过空中", "example": "\"Dog Man flew through the air.\""},
+      {"phrase": "how many times", "meaning": "还要多少次", "example": "\"HOW MANY TIMES DO WE HAVE TO TALK ABOUT THIS???\""},
+      {"phrase": "supper time", "meaning": "晚饭时间", "example": "\"Supper Time!\""},
+      {"phrase": "ain't you glad", "meaning": "你不高兴吗", "example": "\"Ain't you glad chief ain't mad at Dog Man no more?\""}
+    ],
+    "sentences": [
+      {"english": "Looks like it's a Dog-Eat-Hot-Dog World after all!", "chinese": "看来这终究是个狗吃热狗的世界！"},
+      {"english": "Ain't you glad chief ain't mad at Dog Man no more?", "chinese": "局长不再生Dog Man的气了，你不高兴吗？"},
+      {"english": "I engaged in unacceptable behavior by making coffee of dog man complex in office.", "chinese": "我因在办公室做狗人综合咖啡而做出了不可接受的行为。"},
+      {"english": "Dog Man in 28 ridiculously easy steps!", "chinese": "28个荒谬简单的步骤画出Dog Man！"}
+    ],
+    "dialogues": [
+      {"english": "But whatever happened to Dog Man and Petey? — Supper Time! It's a nice, juicy hot dog!", "chinese": "但Dog Man和Petey后来怎么了？— 晚饭时间！美味多汁的热狗！"},
+      {"english": "OH, NO! Chief's New Couch is Ruined! — D-Dog Man?? Dog Man?? Are you OK?", "chinese": "哦不！局长的新沙发毁了！— D-Dog Man？？Dog Man？？你还好吗？"},
+      {"english": "Hip! Hip! Hooray!!! — I sure amn't!", "chinese": "万岁！万岁！万岁！！！— 我当然高兴！"},
+      {"english": "Ain't you glad chief ain't mad at Dog Man no more?", "chinese": "局长不再生Dog Man的气了，你不高兴吗？"},
+      {"english": "HOW MANY TIMES DO WE HAVE TO TALK ABOUT THIS???", "chinese": "这件事我们还要谈多少次？？？"}
+    ]
+  }
+}

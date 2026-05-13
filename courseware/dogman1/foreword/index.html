@@ -1,0 +1,361 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>📖 前言 - Foreword: Behind the Scenes - Dog Man 1 英文教学课件</title>
+  <link href="https://fonts.googleapis.com/css2?family=Bangers&family=Fredoka:wght@400;500;600;700&family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../../style.css">
+  <style>
+    .dialogue-icon { color: var(--accent); }
+    .audio-btn {
+      cursor: pointer; display: inline-block;
+      font-size: 1.1rem; margin-right: 4px;
+      transition: transform 0.2s; user-select: none;
+      vertical-align: middle;
+    }
+    .audio-btn:hover { transform: scale(1.3); }
+    .audio-btn-sm { font-size: 0.85rem; }
+    .vocab-card .word .audio-btn { font-size: 1.3rem; }
+    .phrase-item .phrase .audio-btn { font-size: 1.2rem; }
+  </style>
+  <script>
+    function speak(el) {
+      if (window._utterance) { window.speechSynthesis.cancel(); }
+      let text = el.getAttribute('data-text') || el.textContent;
+      text = text.replace(/^["'"]|["'"]$/g, '');
+      window._utterance = new SpeechSynthesisUtterance(text);
+      window._utterance.lang = 'en-US';
+      window._utterance.rate = 0.85;
+      window.speechSynthesis.speak(window._utterance);
+    }
+  </script>
+</head>
+<body>
+
+<div class="top-bar">
+  <div class="logo"><span>🐶</span> Dog Man 1 英文课件</div>
+  <nav>
+    <a href="../index.html" class="back-home">🏠 返回目录</a>
+    <a href="../chapter01/index.html">第1章</a>
+  </nav>
+</div>
+
+<div class="container">
+
+  <div class="hero">
+    <div class="chapter-badge">📖 前言</div>
+    <h1>Foreword: Behind the Scenes</h1>
+    <p class="subtitle">前言 · 第10-21页</p>
+  </div>
+
+  <!-- Vocabulary -->
+  <div class="section-title">
+    <span class="icon">📝</span>
+    <h2>Vocabulary · 核心词汇</h2>
+  </div>
+  <div class="vocab-grid">
+    <div class="vocab-card">
+      <div class="word">
+        <span class="audio-btn" data-text="foreword" onclick="speak(this)">🔊</span>
+        foreword
+      </div>
+      <div class="meaning">n. 前言，序言</div>
+      <div class="example">
+        <span class="audio-btn audio-btn-sm" data-text="Foreword: Behind the Scenes" onclick="speak(this)">🔊</span>
+        Foreword: Behind the Scenes
+      </div>
+    </div>
+    <div class="vocab-card">
+      <div class="word">
+        <span class="audio-btn" data-text="epic" onclick="speak(this)">🔊</span>
+        epic
+      </div>
+      <div class="meaning">adj. 史诗般的；宏大的</div>
+      <div class="example">
+        <span class="audio-btn audio-btn-sm" data-text="Their very first comic was an epic novella called: The Adventures of Dog Man" onclick="speak(this)">🔊</span>
+        Their very first comic was an epic novella called: The Adventures of Dog Man
+      </div>
+    </div>
+    <div class="vocab-card">
+      <div class="word">
+        <span class="audio-btn" data-text="complicated" onclick="speak(this)">🔊</span>
+        complicated
+      </div>
+      <div class="meaning">adj. 复杂的，棘手的</div>
+      <div class="example">
+        <span class="audio-btn audio-btn-sm" data-text="Soon, their lives got really complicated!" onclick="speak(this)">🔊</span>
+        Soon, their lives got really complicated!
+      </div>
+    </div>
+    <div class="vocab-card">
+      <div class="word">
+        <span class="audio-btn" data-text="convoluted" onclick="speak(this)">🔊</span>
+        convoluted
+      </div>
+      <div class="meaning">adj. 复杂的；迂回曲折的</div>
+      <div class="example">
+        <span class="audio-btn audio-btn-sm" data-text="...and ridiculously convoluted plot lines." onclick="speak(this)">🔊</span>
+        ...and ridiculously convoluted plot lines.
+      </div>
+    </div>
+    <div class="vocab-card">
+      <div class="word">
+        <span class="audio-btn" data-text="distracted" onclick="speak(this)">🔊</span>
+        distracted
+      </div>
+      <div class="meaning">adj. 分心的；注意力分散的</div>
+      <div class="example">
+        <span class="audio-btn audio-btn-sm" data-text="George and Harold searched their tree house for clues... but soon, they got distracted." onclick="speak(this)">🔊</span>
+        George and Harold searched their tree house for clues... but soon, they got distracted.
+      </div>
+    </div>
+    <div class="vocab-card">
+      <div class="word">
+        <span class="audio-btn" data-text="reborn" onclick="speak(this)">🔊</span>
+        reborn
+      </div>
+      <div class="meaning">adj. 重生的；再生的</div>
+      <div class="example">
+        <span class="audio-btn audio-btn-sm" data-text="And thus, Dog Man was reborn anew!" onclick="speak(this)">🔊</span>
+        And thus, Dog Man was reborn anew!
+      </div>
+    </div>
+    <div class="vocab-card">
+      <div class="word">
+        <span class="audio-btn" data-text="clue" onclick="speak(this)">🔊</span>
+        clue
+      </div>
+      <div class="meaning">n. 线索；提示</div>
+      <div class="example">
+        <span class="audio-btn audio-btn-sm" data-text="George and Harold searched their tree house for clues..." onclick="speak(this)">🔊</span>
+        George and Harold searched their tree house for clues...
+      </div>
+    </div>
+    <div class="vocab-card">
+      <div class="word">
+        <span class="audio-btn" data-text="ridiculous" onclick="speak(this)">🔊</span>
+        ridiculous
+      </div>
+      <div class="meaning">adj. 荒谬的；可笑的</div>
+      <div class="example">
+        <span class="audio-btn audio-btn-sm" data-text="...and ridiculously convoluted plot lines." onclick="speak(this)">🔊</span>
+        ...and ridiculously convoluted plot lines.
+      </div>
+    </div>
+    <div class="vocab-card">
+      <div class="word">
+        <span class="audio-btn" data-text="drama" onclick="speak(this)">🔊</span>
+        drama
+      </div>
+      <div class="meaning">n. 戏剧；剧情</div>
+      <div class="example">
+        <span class="audio-btn audio-btn-sm" data-text="ALL the drama had come to an end." onclick="speak(this)">🔊</span>
+        ALL the drama had come to an end.
+      </div>
+    </div>
+    <div class="vocab-card">
+      <div class="word">
+        <span class="audio-btn" data-text="novella" onclick="speak(this)">🔊</span>
+        novella
+      </div>
+      <div class="meaning">n. 中篇小说</div>
+      <div class="example">
+        <span class="audio-btn audio-btn-sm" data-text="Their very first comic was an epic novella called: The Adventures of Dog Man" onclick="speak(this)">🔊</span>
+        Their very first comic was an epic novella called: The Adventures of Dog Man
+      </div>
+    </div>
+    <div class="vocab-card">
+      <div class="word">
+        <span class="audio-btn" data-text="plot" onclick="speak(this)">🔊</span>
+        plot
+      </div>
+      <div class="meaning">n. 故事情节</div>
+      <div class="example">
+        <span class="audio-btn audio-btn-sm" data-text="...and ridiculously convoluted plot lines." onclick="speak(this)">🔊</span>
+        ...and ridiculously convoluted plot lines.
+      </div>
+    </div>
+  </div>
+
+  <!-- Phrases -->
+  <div class="section-title">
+    <span class="icon">🔤</span>
+    <h2>Phrases · 常用短语</h2>
+  </div>
+  <div class="phrases-list">
+    <div class="phrase-item">
+      <div class="phrase">
+        <span class="audio-btn" data-text="behind the scenes" onclick="speak(this)">🔊</span>
+        behind the scenes
+      </div>
+      <div class="meaning">在幕后；秘密地</div>
+      <div class="example">
+        <span class="audio-btn audio-btn-sm" data-text="Behind the scenes" onclick="speak(this)">🔊</span>
+        Behind the scenes
+      </div>
+    </div>
+    <div class="phrase-item">
+      <div class="phrase">
+        <span class="audio-btn" data-text="best friends" onclick="speak(this)">🔊</span>
+        best friends
+      </div>
+      <div class="meaning">最好的朋友</div>
+      <div class="example">
+        <span class="audio-btn audio-btn-sm" data-text="They became best friends and started making comics." onclick="speak(this)">🔊</span>
+        They became best friends and started making comics.
+      </div>
+    </div>
+    <div class="phrase-item">
+      <div class="phrase">
+        <span class="audio-btn" data-text="get any worse" onclick="speak(this)">🔊</span>
+        get any worse
+      </div>
+      <div class="meaning">变得更糟</div>
+      <div class="example">
+        <span class="audio-btn audio-btn-sm" data-text="And just when it seemed like things couldn't get any worse..." onclick="speak(this)">🔊</span>
+        And just when it seemed like things couldn't get any worse...
+      </div>
+    </div>
+    <div class="phrase-item">
+      <div class="phrase">
+        <span class="audio-btn" data-text="got distracted" onclick="speak(this)">🔊</span>
+        got distracted
+      </div>
+      <div class="meaning">分心了</div>
+      <div class="example">
+        <span class="audio-btn audio-btn-sm" data-text="...but soon, they got distracted." onclick="speak(this)">🔊</span>
+        ...but soon, they got distracted.
+      </div>
+    </div>
+    <div class="phrase-item">
+      <div class="phrase">
+        <span class="audio-btn" data-text="all afternoon" onclick="speak(this)">🔊</span>
+        all afternoon
+      </div>
+      <div class="meaning">整个下午</div>
+      <div class="example">
+        <span class="audio-btn audio-btn-sm" data-text="And together, the two friends wrote and drew and laughed all afternoon." onclick="speak(this)">🔊</span>
+        And together, the two friends wrote and drew and laughed all afternoon.
+      </div>
+    </div>
+    <div class="phrase-item">
+      <div class="phrase">
+        <span class="audio-btn" data-text="over the years" onclick="speak(this)">🔊</span>
+        over the years
+      </div>
+      <div class="meaning">这些年来</div>
+      <div class="example">
+        <span class="audio-btn audio-btn-sm" data-text="Over the years they made tons of Dog Man comic books." onclick="speak(this)">🔊</span>
+        Over the years they made tons of Dog Man comic books.
+      </div>
+    </div>
+  </div>
+
+  <!-- Sentences -->
+  <div class="section-title">
+    <span class="icon">💬</span>
+    <h2>Sentences · 经典例句</h2>
+  </div>
+  <table class="sentences-table">
+    <tr><td><div class="num">1</div></td><td>
+      <div class="eng"><span class="audio-btn" data-text="They became best friends and started making comics." onclick="speak(this)">🔊</span> They became best friends and started making comics.</div>
+      <div class="cn">他们成了最好的朋友，开始画漫画。</div>
+    </td></tr>
+    <tr><td><div class="num">2</div></td><td>
+      <div class="eng"><span class="audio-btn" data-text="Soon, their lives got really complicated!" onclick="speak(this)">🔊</span> Soon, their lives got really complicated!</div>
+      <div class="cn">很快，他们的生活变得非常复杂！</div>
+    </td></tr>
+    <tr><td><div class="num">3</div></td><td>
+      <div class="eng"><span class="audio-btn" data-text="And just when it seemed like things couldn't get any worse... things got better." onclick="speak(this)">🔊</span> And just when it seemed like things couldn't get any worse... things got better.</div>
+      <div class="cn">就在一切看起来不会更糟的时候……事情变好了。</div>
+    </td></tr>
+    <tr><td><div class="num">4</div></td><td>
+      <div class="eng"><span class="audio-btn" data-text="The drama had come to an end." onclick="speak(this)">🔊</span> The drama had come to an end.</div>
+      <div class="cn">戏剧结束了。</div>
+    </td></tr>
+    <tr><td><div class="num">5</div></td><td>
+      <div class="eng"><span class="audio-btn" data-text="But they soon got distracted." onclick="speak(this)">🔊</span> But they soon got distracted.</div>
+      <div class="cn">但他们很快分心了。</div>
+    </td></tr>
+    <tr><td><div class="num">6</div></td><td>
+      <div class="eng"><span class="audio-btn" data-text="And thus, Dog Man was reborn anew!" onclick="speak(this)">🔊</span> And thus, Dog Man was reborn anew!</div>
+      <div class="cn">就这样，Dog Man 浴火重生了！</div>
+    </td></tr>
+    <tr><td><div class="num">7</div></td><td>
+      <div class="eng"><span class="audio-btn" data-text="Let's do something different!" onclick="speak(this)">🔊</span> Let's do something different!</div>
+      <div class="cn">让我们做点不一样的吧！</div>
+    </td></tr>
+  </table>
+
+      <div class="section-title">
+        <span class="icon">🎭</span>
+        <h2>Dialogues · 经典对白</h2>
+      </div>
+      <table class="sentences-table">
+        <tr><td><div class="num">1</div></td><td>
+      <div class="eng"><span class="audio-btn" data-text="Where are our doubles? Where's Tony, Orlando, and Dawn?" onclick="speak(this)">🔊</span> Where are our doubles? Where's Tony, Orlando, and Dawn?</div>
+      <div class="cn">我们的分身在哪里？托尼、奥兰多和道恩呢？</div>
+    </td></tr>
+    <tr><td><div class="num">2</div></td><td>
+      <div class="eng"><span class="audio-btn" data-text="Hey! Look! — Aw, cool! It's a box full of old Dog Man comics we made when we were kids." onclick="speak(this)">🔊</span> Hey! Look! — Aw, cool! It's a box full of old Dog Man comics we made when we were kids.</div>
+      <div class="cn">嘿！看！— 哇，酷！这是一箱我们小时候画的 Dog Man 旧漫画。</div>
+    </td></tr>
+    <tr><td><div class="num">3</div></td><td>
+      <div class="eng"><span class="audio-btn" data-text="Hey, I forgot all about these!!!" onclick="speak(this)">🔊</span> Hey, I forgot all about these!!!</div>
+      <div class="cn">嘿，我全忘光了！！！</div>
+    </td></tr>
+    <tr><td><div class="num">4</div></td><td>
+      <div class="eng"><span class="audio-btn" data-text="Look how you used to draw! Old school!" onclick="speak(this)">🔊</span> Look how you used to draw! Old school!</div>
+      <div class="cn">看你以前画的！老派风格！</div>
+    </td></tr>
+    <tr><td><div class="num">5</div></td><td>
+      <div class="eng"><span class="audio-btn" data-text="And look how bad you used to spell!!!" onclick="speak(this)">🔊</span> And look how bad you used to spell!!!</div>
+      <div class="cn">再看看你以前拼写多差！！！</div>
+    </td></tr>
+    <tr><td><div class="num">6</div></td><td>
+      <div class="eng"><span class="audio-btn" data-text="Well, what should we do now? — Let's make a new comic book." onclick="speak(this)">🔊</span> Well, what should we do now? — Let's make a new comic book.</div>
+      <div class="cn">那么我们现在该做什么？— 让我们画一本新漫画书吧。</div>
+    </td></tr>
+    <tr><td><div class="num">7</div></td><td>
+      <div class="eng"><span class="audio-btn" data-text="About Captain Underpants? Nah! Let's do something different! — How about a Dog Man Comic? — OK!" onclick="speak(this)">🔊</span> About Captain Underpants? Nah! Let's do something different! — How about a Dog Man Comic? — OK!</div>
+      <div class="cn">关于内裤队长？不要！让我们做点不一样的！— 做 Dog Man 怎么样？— 好！</div>
+    </td></tr>
+    <tr><td><div class="num">8</div></td><td>
+      <div class="eng"><span class="audio-btn" data-text="George tried to spell more better... — ...Harold tried to draw more simpler..." onclick="speak(this)">🔊</span> George tried to spell more better... — ...Harold tried to draw more simpler...</div>
+      <div class="cn">乔治试着把拼写练得更好……— ……哈罗德试着把画画得更简单……</div>
+    </td></tr>
+    <tr><td><div class="num">9</div></td><td>
+      <div class="eng"><span class="audio-btn" data-text="Hey! LOOK!" onclick="speak(this)">🔊</span> Hey! LOOK!</div>
+      <div class="cn">嘿！看！</div>
+    </td></tr>
+    <tr><td><div class="num">10</div></td><td>
+      <div class="eng"><span class="audio-btn" data-text="Enjoy it!!!" onclick="speak(this)">🔊</span> Enjoy it!!!</div>
+      <div class="cn">好好享受吧！！！</div>
+    </td></tr>
+      </table>
+  <!-- Summary -->
+  <div class="summary-box">
+    <h3>🌟 📖 前言 小结</h3>
+    <p>George和Harold讲述他们如何在幼儿园相遇，开始一起画漫画。他们的第一个Dog Man漫画诞生记！</p>
+    <div class="key-points">
+      <span>📝 11 个核心单词</span>
+      <span>🔤 6 个常用短语</span>
+      <span>💬 7 个经典例句</span>
+      <span>🎭 10 段经典对白</span>
+    </div>
+  </div>
+
+  <div class="page-nav">
+    <a class="disabled">◀ 首页</a>
+    <a href="../chapter01/index.html">第1章 ▶</a>
+  </div>
+
+</div>
+
+<div class="footer">
+  <p>📚 Dog Man · 英文教学课件 | 使用 PaddleOCR 提取</p>
+</div>
+
+</body>
+</html>

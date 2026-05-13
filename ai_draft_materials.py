@@ -80,6 +80,18 @@ TITLES = {
         'chapter11': 'Chapter 11: March of the Misfits',
         'appendix': 'Appendix: Sarah Hatoff News Blog + How to Draw',
     },
+    'dogman1': {
+        'foreword': 'Foreword: Behind the Scenes',
+        'chapter01': 'Chapter 1: A Hero is Unleashed (Part 1)',
+        'chapter02': 'Chapter 2: A Hero is Unleashed (Part 2)',
+        'chapter03': 'Chapter 3: Robo Chief and the Mayor',
+        'chapter04': 'Chapter 4: Invisible Petey',
+        'chapter05': 'Chapter 5: Bonus Comic - Book Em Dog Man (Part 1)',
+        'chapter06': 'Chapter 6: Bonus Comic (Part 2)',
+        'chapter07': 'Chapter 7: Bonus Comic (Part 3)',
+        'chapter08': 'Chapter 8: How to Draw',
+        'chapter09': 'Chapter 9: End Matter',
+    },
     'dogman2': {
         'foreword': 'Foreword: Dog Man: Our Story Thus Far',
         'chapter01': 'Chapter 1: The Secret Meeting',

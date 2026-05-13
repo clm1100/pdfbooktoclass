@@ -1,0 +1,187 @@
+{
+  "chapter06": {
+    "title": "Chapter 6: Bonus Comic (Part 2)",
+    "pages": "11-22",
+    "vocabulary": [
+      {
+        "word": "trail",
+        "meaning": "n. 痕迹，小径",
+        "example": "Followed the trail of books"
+      },
+      {
+        "word": "capture",
+        "meaning": "v. 捕获，抓住",
+        "example": "So Peter got captured"
+      },
+      {
+        "word": "reverse",
+        "meaning": "v. 反转，逆转",
+        "example": "DOG MAN reversed the Word-B-Gone 2000"
+      },
+      {
+        "word": "security camera",
+        "meaning": "n. 监控摄像头",
+        "example": "DOG Man found a security camera video"
+      },
+      {
+        "word": "discover",
+        "meaning": "v. 发现",
+        "example": "They Discovered who pooed in the Chief's Office"
+      },
+      {
+        "word": "unlock",
+        "meaning": "v. 解锁，打开",
+        "example": "I can unlock my jail cell"
+      },
+      {
+        "word": "drool",
+        "meaning": "n. 口口水",
+        "example": "There's drool on the couch"
+      },
+      {
+        "word": "couch",
+        "meaning": "n. 沙发，长椅",
+        "example": "Stay off my new couch"
+      },
+      {
+        "word": "pressure",
+        "meaning": "n. 压力",
+        "example": "Warning: Contents under pressure"
+      },
+      {
+        "word": "snappy",
+        "meaning": "adj. 快的，利落的",
+        "example": "Make it Snappy"
+      },
+      {
+        "word": "jail cell",
+        "meaning": "n. 牢房，监狱单间",
+        "example": "I can unlock my jail cell"
+      },
+      {
+        "word": "triple",
+        "meaning": "adj. 三倍的，三重的",
+        "example": "Triple Flip-E-RAMA"
+      },
+      {
+        "word": "pooped",
+        "meaning": "adj. 拉屎了的(俚语)",
+        "example": "They Discovered who pooed in the Chief's Office"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "FLIPE-RAMA",
+        "meaning": "翻筋斗大挑战（漫画特效名称）",
+        "example": "## FLIPE-RAMA"
+      },
+      {
+        "phrase": "make it snappy",
+        "meaning": "快点，麻利点",
+        "example": "Go get me the keys to this Jail cell... and make it Snappy!!!"
+      },
+      {
+        "phrase": "cut it out",
+        "meaning": "住手，停下来（命令语气）",
+        "example": "Cut it out!"
+      },
+      {
+        "phrase": "quit it",
+        "meaning": "别做了，停止",
+        "example": "QUIT IT!!"
+      },
+      {
+        "phrase": "down, boy",
+        "meaning": "趴下（对狗的命令语）",
+        "example": "DOWN, BOY!"
+      },
+      {
+        "phrase": "stay off",
+        "meaning": "别碰，远离",
+        "example": "How Many Times Have I Told You to stay offa my new couch"
+      },
+      {
+        "phrase": "come to life",
+        "meaning": "活过来，动起来",
+        "example": "Watch it come to Life and stuff"
+      },
+      {
+        "phrase": "watch out",
+        "meaning": "小心，当心",
+        "example": "Watch it come to Life and stuff"
+      }
+    ],
+    "sentences": [
+      {
+        "english": "There's a warm spot on my New Couch!!!",
+        "chinese": "我的新沙发上有一个暖和的地方！！！"
+      },
+      {
+        "english": "Why do you always do that?",
+        "chinese": "你为什么总是那样做？"
+      },
+      {
+        "english": "How many times have I told you to stay off my new couch?!?",
+        "chinese": "我跟你说过多少次了别碰我的新沙发？！？"
+      },
+      {
+        "english": "DOG Man ran OUT OF the Police Station---but Why?",
+        "chinese": "狗警察跑出了警察局——但为什么？"
+      },
+      {
+        "english": "Let's be Friends!",
+        "chinese": "我们做朋友吧！"
+      },
+      {
+        "english": "Hi, Everybody! I'm Back From Lunch!!!",
+        "chinese": "大家好！我午餐回来了！！！"
+      },
+      {
+        "english": "I Hope You weren't lying on my new couch!!!!!!",
+        "chinese": "我希望你没有躺在我的新沙发上！！！！！！"
+      }
+    ],
+    "dialogues": [
+      {
+        "english": "Hey, Petey! You got something, too! — Watch it come to Life and stuff.",
+        "chinese": "嘿，皮蒂！你也有东西！— 看看它活过来之类的。"
+      },
+      {
+        "english": "Hi, There! Let's be Friends! — Let's NOT!",
+        "chinese": "你好！我们做朋友吧！— 才不要！"
+      },
+      {
+        "english": "Go get me the keys to this Jail cell... and make it Snappy!!! — Here's your keys!",
+        "chinese": "去给我拿牢房的钥匙...快点！！！— 给您钥匙！"
+      },
+      {
+        "english": "I'm free! Can we be friends now? — Friends!!!",
+        "chinese": "我自由了！我们现在能做朋友吗？— 朋友！！！"
+      },
+      {
+        "english": "You?!?! Wanna Be Friends with me?!? — HAW HAW HAW",
+        "chinese": "你？！！想和我做朋友？！？— 哈哈哈"
+      },
+      {
+        "english": "Hi, everybody! I'm Back From Lunch!!! — Stop it, DOG Man! Stop!!! Get OFF!!!",
+        "chinese": "大家好！我午餐回来了！！！— 停下来，狗警察！停！！！下来！！！"
+      },
+      {
+        "english": "Welcome Back, Chief! — BAD DOG MAN!!! Why do you always do that?",
+        "chinese": "欢迎回来，长官！— 坏狗狗！！！你为什么总是那样做？"
+      },
+      {
+        "english": "You Just saw me, Like, Thirty minutes ago!!! — I Hope You weren't lying on my new couch!!!!!!",
+        "chinese": "你大概三十分钟前才见过我！！！— 我希望你没有躺在我的新沙发上！！！！！！"
+      },
+      {
+        "english": "There's a warm spot on my New Couch!!! — and there's drool... and Dog hairs!!! — How Many Times Have I Told You to stay off my new couch?!?",
+        "chinese": "我的新沙发上有一个暖和的地方！！！— 还有口水...和狗毛！！！— 我跟你说过多少次了别碰我的新沙发？！？"
+      },
+      {
+        "english": "What do you have to say for yourself? — Hey! Where are you going? — HeY!!!",
+        "chinese": "你有什么要为自己辩解的吗？— 嘿！你要去哪里？— 嘿！！！"
+      }
+    ]
+  }
+}

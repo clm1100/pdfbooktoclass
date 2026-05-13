@@ -19,6 +19,21 @@ BASE = r'C:\Users\15787\Desktop\book1'
 # ═══════════════════════════════════════════
 
 BOOKS = {
+    'dogman1': {
+        'json_file': 'Dog_Man_1_by_PaddleOCR-VL-1.5.json',
+        'pages': [
+            ('foreword',  10, 21),
+            ('chapter01', 22, 71),
+            ('chapter02', 72, 97),
+            ('chapter03', 98, 157),
+            ('chapter04', 158, 225),
+            ('chapter05', 226, 291),
+            ('chapter06', 292, 357),
+            ('chapter07', 358, 425),
+            ('chapter08', 426, 459),
+            ('chapter09', 460, 491),
+        ],
+    },
     'dogman4': {
         'json_file': 'Dog_Man_4_by_PaddleOCR-VL-1.5.json',
         'pages': [
@@ -84,17 +99,26 @@ def clean_markdown(text):
 
 
 def load_pages_array(json_path):
-    """加载 JSON 数组格式 (每元素=1页)"""
+    """加载 JSON 数组格式 (每元素=1页) 或 数组包装的batch格式"""
     with open(json_path, 'r', encoding='utf-8') as f:
         data = json.load(f)
     pages = {}
-    for i, page in enumerate(data):
-        md = page.get('markdown', {})
-        if isinstance(md, dict):
-            text = md.get('text', '')
-        else:
-            text = str(md)
-        pages[i] = text
+    page_idx = 0
+    for item in data:
+        # 批量格式: 有 result.layoutParsingResults
+        if 'result' in item:
+            layouts = item['result']['layoutParsingResults']
+            for layout in layouts:
+                md = layout.get('markdown', {})
+                text = md.get('text', '') if isinstance(md, dict) else str(md)
+                pages[page_idx] = text
+                page_idx += 1
+        # 单页格式: 有 markdown
+        elif 'markdown' in item:
+            md = item.get('markdown', {})
+            text = md.get('text', '') if isinstance(md, dict) else str(md)
+            pages[page_idx] = text
+            page_idx += 1
     return pages
 
 

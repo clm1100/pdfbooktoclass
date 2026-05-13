@@ -1,0 +1,169 @@
+{
+  "chapter03": {
+    "title": "Chapter 3: Robo Chief and the Mayor",
+    "pages": "pages 10-11",
+    "vocabulary": [
+      {
+        "word": "suspicious",
+        "meaning": "形容词，怀疑的",
+        "example": "Just as I suspected"
+      },
+      {
+        "word": "evidence",
+        "meaning": "名词，证据",
+        "example": "recorded evidence on his phone"
+      },
+      {
+        "word": "factory",
+        "meaning": "名词，工厂",
+        "example": "Dog Man followed Mayor to a Strange Factory"
+      },
+      {
+        "word": "invisible",
+        "meaning": "形容词，看不见的；隐形的",
+        "example": "Now I'm completely invisible!"
+      },
+      {
+        "word": "replacement",
+        "meaning": "名词，替代者",
+        "example": "Send in the chief's replacement!"
+      },
+      {
+        "word": "obey",
+        "meaning": "动词，服从",
+        "example": "must OBEY Mayor!"
+      },
+      {
+        "word": "junkyard",
+        "meaning": "名词，垃圾场",
+        "example": "end up in the Junkyard!"
+      },
+      {
+        "word": "escape",
+        "meaning": "名词/动词，逃跑；越狱",
+        "example": "There's Been a Jail escape!"
+      },
+      {
+        "word": "replace",
+        "meaning": "动词，取代",
+        "example": "I'll Replace you with a ROBOT!"
+      },
+      {
+        "word": "soft",
+        "meaning": "形容词，软弱的",
+        "example": "Chief is Soft on crime"
+      },
+      {
+        "word": "prob/problem",
+        "meaning": "名词，问题（非正式）",
+        "example": "No Prob!"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "big trouble",
+        "meaning": "大麻烦",
+        "example": "you are in BIG TROUBLE, chief!"
+      },
+      {
+        "phrase": "straighten up",
+        "meaning": "振作起来；改正",
+        "example": "You Better STRaightEn UP..."
+      },
+      {
+        "phrase": "in big trouble",
+        "meaning": "陷入大麻烦",
+        "example": "you are in BIG TROUBLE, chief!"
+      },
+      {
+        "phrase": "run this town",
+        "meaning": "掌管这个城市",
+        "example": "I can Run this Town MY Way!"
+      },
+      {
+        "phrase": "put into action",
+        "meaning": "付诸行动",
+        "example": "it's time to put our evil plan into action"
+      },
+      {
+        "phrase": "free at last",
+        "meaning": "终于自由了",
+        "example": "Free at Last!"
+      },
+      {
+        "phrase": "check this out",
+        "meaning": "看这个（非正式）",
+        "example": "check This out!!!"
+      },
+      {
+        "phrase": "howdy",
+        "meaning": "（非正式）打招呼用语",
+        "example": "OH, HOWDY, Mayor!"
+      }
+    ],
+    "sentences": [
+      {
+        "english": "Why do you always have to do that?",
+        "chinese": "你为什么总是要那样做？"
+      },
+      {
+        "english": "Send her right in!!!",
+        "chinese": "让她直接进来！"
+      },
+      {
+        "english": "Soon I shall use him to take over the city!",
+        "chinese": "很快我就会用它来接管这座城市！"
+      },
+      {
+        "english": "I am Robo Chief!",
+        "chinese": "我是机器人警长！"
+      },
+      {
+        "english": "I got fired!",
+        "chinese": "我被解雇了！"
+      },
+      {
+        "english": "It's good to be the king!",
+        "chinese": "当国王真好！"
+      },
+      {
+        "english": "I Love Being invisible!",
+        "chinese": "我喜欢当隐形人的感觉！"
+      },
+      {
+        "english": "You must go on without me.",
+        "chinese": "你们没有我也必须继续走下去。"
+      }
+    ],
+    "dialogues": [
+      {
+        "english": "Chief: ALRIGHT, which one of you chewed up my tissues and ate my slippers and peed on my floor? — Dog Man: Just as I suspected",
+        "chinese": "警长：好吧，是谁咬了我的纸巾、吃了我的拖鞋还在地板上撒尿？— 狗超人：果然如此"
+      },
+      {
+        "english": "Mayor: you are in BIG TROUBLE, chief! You Better STRaightEn UP... OR I'll Replace you with a ROBOT!!!",
+        "chinese": "市长：你惹上大麻烦了，警长！你最好给我振作起来……否则我就用机器人取代你！"
+      },
+      {
+        "english": "Mayor: So, Dr. Scum... How is our evil Robot coming along? — Dr. Scum: Pretty good. — Mayor: Awesome! Soon I shall use him to take over the city!",
+        "chinese": "市长：史坎姆博士……我们的邪恶机器人进展如何？— 博士：非常好。— 市长：太棒了！很快我就能用它来接管这座城市！"
+      },
+      {
+        "english": "Mayor: DR. Scum, send in the chief's replacement!!! — Robo Chief: I am Robo Chief! — Mayor: I am Robo chief's Boss!",
+        "chinese": "市长：史坎姆博士，把警长的替代品带进来！— 机器人警长：我是机器人警长！— 市长：我是机器人警长的老板！"
+      },
+      {
+        "english": "Mayor: now that Chief is gone, I can Run this Town MY WAY! ...or you'll end up in the Junkyard!!!",
+        "chinese": "市长：既然警长走了，我可以按我的方式来管理这个城市！……否则你就等着进垃圾场吧！"
+      },
+      {
+        "english": "Chief: Sorry, Dog Man. I got fired! You must go on without me. Be a good boy. Make me proud.",
+        "chinese": "警长：对不起，狗超人。我被解雇了！你们必须没有我也继续走下去。要做个好孩子。让我为你骄傲。"
+      },
+      {
+        "english": "Mayor: OK, DR. Scum, it's time to put our evil plan into action!!! — Dr. Scum: No Prob!",
+        "chinese": "市长：好的，史坎姆博士，是时候把我们的邪恶计划付诸行动了！— 博士：没问题！"
+      }
+    ]
+  }
+}

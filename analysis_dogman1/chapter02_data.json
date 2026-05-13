@@ -1,0 +1,143 @@
+{
+  "chapter02": {
+    "title": "Chapter 2: A Hero is Unleashed (Part 2)",
+    "pages": "Page 1-2",
+    "vocabulary": [
+      {
+        "word": "unleashed",
+        "meaning": "释放的，解封的 (adj.)",
+        "example": "A Hero is Unleashed"
+      },
+      {
+        "word": "vacuum",
+        "meaning": "吸尘器，真空 (n.)",
+        "example": "The Vacuum Cleaner had won the war."
+      },
+      {
+        "word": "battle",
+        "meaning": "战斗，战役 (n.)",
+        "example": "Dog Man was Losing the battle."
+      },
+      {
+        "word": "grab",
+        "meaning": "抓住，揪住 (v.)",
+        "example": "Petey grabbed on with his Claws."
+      },
+      {
+        "word": "rip",
+        "meaning": "撕裂，裂开 (v.)",
+        "example": "the vacuum bag began to rip."
+      },
+      {
+        "word": "tidal wave",
+        "meaning": "海啸，潮汐波 (n.)",
+        "example": "Petey got washed away in the supa tidal wave."
+      },
+      {
+        "word": "captured",
+        "meaning": "捕获，抓住 (v.)",
+        "example": "Dog man captured Peter!"
+      },
+      {
+        "word": "celebration",
+        "meaning": "庆祝，庆典 (n.)",
+        "example": "This calls for a celebration!"
+      },
+      {
+        "word": "horizontally",
+        "meaning": "水平地 (adv.)",
+        "example": "if your device is turned vertically"
+      },
+      {
+        "word": "animated",
+        "meaning": "动画的，活的 (adj.)",
+        "example": "until the picture appears to be poorly animated"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "lose the battle",
+        "meaning": "输了战斗",
+        "example": "Dog Man was Losing the battle."
+      },
+      {
+        "phrase": "wash away",
+        "meaning": "冲走",
+        "example": "Petey got washed away in the supa tidal wave."
+      },
+      {
+        "phrase": "get out of here",
+        "meaning": "离开这里",
+        "example": "I gotta get out of here before this bag of sea water busts!"
+      },
+      {
+        "phrase": "one word to say",
+        "meaning": "有话说",
+        "example": "I've got one word to say to you: RATS!"
+      },
+      {
+        "phrase": "calls for",
+        "meaning": "需要，呼吁",
+        "example": "This calls for a celebration!"
+      },
+      {
+        "phrase": "after all",
+        "meaning": "毕竟，终究",
+        "example": "You're not such a bad guy after all!"
+      },
+      {
+        "phrase": "put 'er there",
+        "meaning": "击掌（表示友好）",
+        "example": "Put er there!!!"
+      }
+    ],
+    "sentences": [
+      {
+        "english": "I gotta get out of here before this bag of sea water busts!",
+        "chinese": "我得在這袋海水爆炸之前離開這裡！"
+      },
+      {
+        "english": "It looked like this was the end.",
+        "chinese": "看起來這就是結局了。"
+      },
+      {
+        "english": "Don't forget to add your own sound-effects!",
+        "chinese": "別忘了加上你自己的音效！"
+      },
+      {
+        "english": "FLIP-E-RAMA works best if your device is turned vertically.",
+        "chinese": "翻頁動畫在設備垂直擺放時效果最好。"
+      },
+      {
+        "english": "Well, Dog Man, I guess I was wrong about you.",
+        "chinese": "好吧，狗人，我想我之前誤會你了。"
+      }
+    ],
+    "dialogues": [
+      {
+        "english": "Hey! You saved me!!! You're not such a bad guy after all!",
+        "chinese": "嘿！你救了我！！！你也不是壞人嘛！"
+      },
+      {
+        "english": "I've got one word to say to you: RATS!",
+        "chinese": "我有話要跟你說：老鼠！"
+      },
+      {
+        "english": "Hey Cops!!! Dog man captured Peter!!!",
+        "chinese": "嘿警察！！！狗人抓住皮得了！！！"
+      },
+      {
+        "english": "This calls for a celebration!!!",
+        "chinese": "這值得慶祝！！！"
+      },
+      {
+        "english": "For he's a jolly good doggy!",
+        "chinese": "因為他是一隻快樂的好狗狗！"
+      },
+      {
+        "english": "Well, Dog Man, I guess I was wrong about you. — Put er there!!!",
+        "chinese": "好吧，狗人，我想我誤會你了。— 來擊個掌吧！！！"
+      }
+    ]
+  }
+}

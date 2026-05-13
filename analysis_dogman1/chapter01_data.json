@@ -1,0 +1,186 @@
+{
+  "chapter01": {
+    "title": "Chapter 1: A Hero is Unleashed (Part 1)",
+    "pages": "1-3",
+    "vocabulary": [
+      {
+        "word": "unleash",
+        "meaning": "释放，解封（动词）",
+        "example": "a brand-new crime-Fighting sensation was unleashed"
+      },
+      {
+        "word": "defuse",
+        "meaning": "拆除（炸弹），使失去威胁（动词）",
+        "example": "OFFICER Knight and Greg ran to defuse the bomb"
+      },
+      {
+        "word": "operation",
+        "meaning": "手术（名词）",
+        "example": "So they had a big operation"
+      },
+      {
+        "word": "sensation",
+        "meaning": "引起轰动的人或事（名词）",
+        "example": "a brand-new crime-Fighting sensation was unleashed"
+      },
+      {
+        "word": "genius",
+        "meaning": "天才，极其聪明的人（名词）",
+        "example": "You're a genius!!!"
+      },
+      {
+        "word": "motor",
+        "meaning": "马达，发动机（名词）",
+        "example": "This vacuum has a 6000 H.P. motor"
+      },
+      {
+        "word": "expand",
+        "meaning": "扩大，膨胀（动词）",
+        "example": "the bag expands, so it can suck up almost anything"
+      },
+      {
+        "word": "bummer",
+        "meaning": "倒霉的事，扫兴（名词）",
+        "example": "Bummer, dude"
+      },
+      {
+        "word": "surfboard",
+        "meaning": "冲浪板（名词）",
+        "example": "that giant vacuum cleaner just swallowed my Surfboard"
+      },
+      {
+        "word": "couch",
+        "meaning": "沙发，长椅（名词）",
+        "example": "My new Couch is here!!!"
+      },
+      {
+        "word": "weakness",
+        "meaning": "弱点，缺陷（名词）",
+        "example": "but his body is his weakness!"
+      },
+      {
+        "word": "whisker",
+        "meaning": "胡须（名词，指猫的胡须，漫画中Greg是狗警察，这里原文应该是head，OCR可能误识别）",
+        "example": "and your head is dying Too, Cop"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "break in",
+        "meaning": "break in a new couch (breaking in new furniture by using it)",
+        "example": "You can watch me break in my brand new couch!!!"
+      },
+      {
+        "phrase": "work together",
+        "meaning": "合作，协同工作",
+        "example": "What if they work Together???"
+      },
+      {
+        "phrase": "watch out",
+        "meaning": "小心，当心",
+        "example": "You better Watch your Step around here, bub!"
+      },
+      {
+        "phrase": "turn on",
+        "meaning": "打开（机器），启动",
+        "example": "and once I Turn it on..."
+      },
+      {
+        "phrase": "get out",
+        "meaning": "离开，出去",
+        "example": "Let's get out of this water, ok?"
+      },
+      {
+        "phrase": "get wet",
+        "meaning": "弄湿，变湿",
+        "example": "This vacuum cleaner isn't supposed to get wet!!!"
+      },
+      {
+        "phrase": "keep an eye on",
+        "meaning": "密切关注，监视",
+        "example": "I'm gonna keep my eye on you!"
+      },
+      {
+        "phrase": "color blind",
+        "meaning": "色盲",
+        "example": "I forgot Dogs are colored blind!!!"
+      }
+    ],
+    "sentences": [
+      {
+        "english": "She's a real beauty, chief!",
+        "chinese": "老板，她真的很漂亮！"
+      },
+      {
+        "english": "Get out of my sight!!",
+        "chinese": "给我滚出去！！"
+      },
+      {
+        "english": "Hooray for Dog Man!",
+        "chinese": "狗侠万岁！"
+      },
+      {
+        "english": "I'm sorry, Greg, but your body is dying.",
+        "chinese": "对不起，格雷格，但你的身体正在衰竭。"
+      },
+      {
+        "english": "You haven't got a chance!!!",
+        "chinese": "你没有机会了！！！"
+      },
+      {
+        "english": "This vacuum has a 6000 H.P. motor.",
+        "chinese": "这个吸尘器有一个6000马力的发动机。"
+      },
+      {
+        "english": "But Just when all seemed Lost.",
+        "chinese": "但就在一切看似绝望的时候。"
+      },
+      {
+        "english": "Poor Dog Man's Day had started out badly...",
+        "chinese": "可怜的狗侠今天一开始就很倒霉..."
+      }
+    ],
+    "dialogues": [
+      {
+        "english": "She's a real beauty, chief! We put it in your office. — Thanks, Fellas. I can't wait to be the first one to sit on it!!!",
+        "chinese": "老板，她真的很漂亮！我们把它放在你办公室了。— 谢谢，伙计们。我等不及要第一个坐上去了！！！"
+      },
+      {
+        "english": "You're the worst cops 7.EVER! Get out OF my sight!!",
+        "chinese": "你们是有史以来最烂的警察！给我滚出去！！"
+      },
+      {
+        "english": "aw man! chief is really Mad at us again! I wish we could do something heroic to impress him!",
+        "chinese": "哎呦！长官又对我们生气了！我希望我们能做些英勇的事来给他留下深刻印象！"
+      },
+      {
+        "english": "OFFICER KNIGHT is a tough cop... but he ain't got brains! and Greg The dog is smart... but his body is his weakness!",
+        "chinese": "奈特警官是个硬汉警察...但他没有脑子！格雷格这只狗很聪明...但他的身体是他的弱点！"
+      },
+      {
+        "english": "Heck, No!!! Fortunately, I've got a Solution!",
+        "chinese": "才不呢！！！幸运的是，我有一个解决方案！"
+      },
+      {
+        "english": "How do you feel, old friend? — Ruff! Me +oo!",
+        "chinese": "老朋友，你感觉怎么样？— 汪！我很好！"
+      },
+      {
+        "english": "I'm sorry, Greg, but your body is dying. and your head is dying Too, Cop. — Rats! I sure hate my dying head!",
+        "chinese": "对不起，格雷格，但你的身体正在衰竭。你的头也在衰竭，警官。— 糟了！我真讨厌我这颗快死的头！"
+      },
+      {
+        "english": "Well? What do you have To say for yourself? — Hmm...",
+        "chinese": "好吧？你有什么要为自己辩解的？— 嗯..."
+      },
+      {
+        "english": "Tell me, what are all dogs afraid of? — firecrackers? Well---Yes, I suppose That's true.... But Dogs are ALSO afraid of vacuum cleaners.",
+        "chinese": "告诉我，所有狗都怕什么？— 鞭炮？嗯——是的，我想那是真的....但狗还怕吸尘器。"
+      },
+      {
+        "english": "I built this baby Last night. Gee, I Think firecrackers would have been easier. — Who asked You? You did. This has Thousands OF dollars of the Latest Technology!!!",
+        "chinese": "我昨晚造了这个宝贝。天哪，我觉得鞭炮会更容易些。— 谁问你了？是你自己问的。这个花了成千上万美元的最新科技！！！"
+      }
+    ]
+  }
+}

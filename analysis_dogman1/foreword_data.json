@@ -1,0 +1,167 @@
+{
+  "foreword": {
+    "title": "Foreword: Behind the Scenes",
+    "pages": "unnumbered",
+    "vocabulary": [
+      {
+        "word": "foreword",
+        "meaning": "n. 前言，序言",
+        "example": "Foreword: Behind the Scenes"
+      },
+      {
+        "word": "epic",
+        "meaning": "adj. 史诗般的；宏大的",
+        "example": "Their very first comic was an epic novella called: The Adventures of Dog Man"
+      },
+      {
+        "word": "complicated",
+        "meaning": "adj. 复杂的，棘手的",
+        "example": "Soon, their lives got really complicated!"
+      },
+      {
+        "word": "convoluted",
+        "meaning": "adj. 复杂的；迂回曲折的",
+        "example": "...and ridiculously convoluted plot lines."
+      },
+      {
+        "word": "distracted",
+        "meaning": "adj. 分心的；注意力分散的",
+        "example": "George and Harold searched their tree house for clues... but soon, they got distracted."
+      },
+      {
+        "word": "reborn",
+        "meaning": "adj. 重生的；再生的",
+        "example": "And thus, Dog Man was reborn anew!"
+      },
+      {
+        "word": "clue",
+        "meaning": "n. 线索；提示",
+        "example": "George and Harold searched their tree house for clues..."
+      },
+      {
+        "word": "ridiculous",
+        "meaning": "adj. 荒谬的；可笑的",
+        "example": "...and ridiculously convoluted plot lines."
+      },
+      {
+        "word": "drama",
+        "meaning": "n. 戏剧；剧情",
+        "example": "ALL the drama had come to an end."
+      },
+      {
+        "word": "novella",
+        "meaning": "n. 中篇小说",
+        "example": "Their very first comic was an epic novella called: The Adventures of Dog Man"
+      },
+      {
+        "word": "plot",
+        "meaning": "n. 故事情节",
+        "example": "...and ridiculously convoluted plot lines."
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "behind the scenes",
+        "meaning": "在幕后；秘密地",
+        "example": "Behind the scenes"
+      },
+      {
+        "phrase": "best friends",
+        "meaning": "最好的朋友",
+        "example": "They became best friends and started making comics."
+      },
+      {
+        "phrase": "get any worse",
+        "meaning": "变得更糟",
+        "example": "And just when it seemed like things couldn't get any worse..."
+      },
+      {
+        "phrase": "got distracted",
+        "meaning": "分心了",
+        "example": "...but soon, they got distracted."
+      },
+      {
+        "phrase": "all afternoon",
+        "meaning": "整个下午",
+        "example": "And together, the two friends wrote and drew and laughed all afternoon."
+      },
+      {
+        "phrase": "over the years",
+        "meaning": "这些年来",
+        "example": "Over the years they made tons of Dog Man comic books."
+      }
+    ],
+    "sentences": [
+      {
+        "english": "They became best friends and started making comics.",
+        "chinese": "他们成了最好的朋友，开始画漫画。"
+      },
+      {
+        "english": "Soon, their lives got really complicated!",
+        "chinese": "很快，他们的生活变得非常复杂！"
+      },
+      {
+        "english": "And just when it seemed like things couldn't get any worse... things got better.",
+        "chinese": "就在一切看起来不会更糟的时候……事情变好了。"
+      },
+      {
+        "english": "The drama had come to an end.",
+        "chinese": "戏剧结束了。"
+      },
+      {
+        "english": "But they soon got distracted.",
+        "chinese": "但他们很快分心了。"
+      },
+      {
+        "english": "And thus, Dog Man was reborn anew!",
+        "chinese": "就这样，Dog Man 浴火重生了！"
+      },
+      {
+        "english": "Let's do something different!",
+        "chinese": "让我们做点不一样的吧！"
+      }
+    ],
+    "dialogues": [
+      {
+        "english": "Where are our doubles? Where's Tony, Orlando, and Dawn?",
+        "chinese": "我们的分身在哪里？托尼、奥兰多和道恩呢？"
+      },
+      {
+        "english": "Hey! Look! — Aw, cool! It's a box full of old Dog Man comics we made when we were kids.",
+        "chinese": "嘿！看！— 哇，酷！这是一箱我们小时候画的 Dog Man 旧漫画。"
+      },
+      {
+        "english": "Hey, I forgot all about these!!!",
+        "chinese": "嘿，我全忘光了！！！"
+      },
+      {
+        "english": "Look how you used to draw! Old school!",
+        "chinese": "看你以前画的！老派风格！"
+      },
+      {
+        "english": "And look how bad you used to spell!!!",
+        "chinese": "再看看你以前拼写多差！！！"
+      },
+      {
+        "english": "Well, what should we do now? — Let's make a new comic book.",
+        "chinese": "那么我们现在该做什么？— 让我们画一本新漫画书吧。"
+      },
+      {
+        "english": "About Captain Underpants? Nah! Let's do something different! — How about a Dog Man Comic? — OK!",
+        "chinese": "关于内裤队长？不要！让我们做点不一样的！— 做 Dog Man 怎么样？— 好！"
+      },
+      {
+        "english": "George tried to spell more better... — ...Harold tried to draw more simpler...",
+        "chinese": "乔治试着把拼写练得更好……— ……哈罗德试着把画画得更简单……"
+      },
+      {
+        "english": "Hey! LOOK!",
+        "chinese": "嘿！看！"
+      },
+      {
+        "english": "Enjoy it!!!",
+        "chinese": "好好享受吧！！！"
+      }
+    ]
+  }
+}

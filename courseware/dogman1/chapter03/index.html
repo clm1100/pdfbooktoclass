@@ -1,0 +1,376 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>📖 第3章 - Robo Chief and the Mayor - Dog Man 1 英文教学课件</title>
+  <link href="https://fonts.googleapis.com/css2?family=Bangers&family=Fredoka:wght@400;500;600;700&family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../../style.css">
+  <style>
+    .dialogue-icon { color: var(--accent); }
+    .audio-btn {
+      cursor: pointer; display: inline-block;
+      font-size: 1.1rem; margin-right: 4px;
+      transition: transform 0.2s; user-select: none;
+      vertical-align: middle;
+    }
+    .audio-btn:hover { transform: scale(1.3); }
+    .audio-btn-sm { font-size: 0.85rem; }
+    .vocab-card .word .audio-btn { font-size: 1.3rem; }
+    .phrase-item .phrase .audio-btn { font-size: 1.2rem; }
+  </style>
+  <script>
+    function speak(el) {
+      if (window._utterance) { window.speechSynthesis.cancel(); }
+      let text = el.getAttribute('data-text') || el.textContent;
+      text = text.replace(/^["'"]|["'"]$/g, '');
+      window._utterance = new SpeechSynthesisUtterance(text);
+      window._utterance.lang = 'en-US';
+      window._utterance.rate = 0.85;
+      window.speechSynthesis.speak(window._utterance);
+    }
+  </script>
+</head>
+<body>
+
+<div class="top-bar">
+  <div class="logo"><span>🐶</span> Dog Man 1 英文课件</div>
+  <nav>
+    <a href="../index.html" class="back-home">🏠 返回目录</a>
+    <a href="../chapter02/index.html">第2章</a>
+    <a href="../chapter04/index.html">第4章</a>
+  </nav>
+</div>
+
+<div class="container">
+
+  <div class="hero">
+    <div class="chapter-badge">📖 第3章</div>
+    <h1>Robo Chief and the Mayor</h1>
+    <p class="subtitle">第3章 · 第98-157页</p>
+  </div>
+
+  <!-- Vocabulary -->
+  <div class="section-title">
+    <span class="icon">📝</span>
+    <h2>Vocabulary · 核心词汇</h2>
+  </div>
+  <div class="vocab-grid">
+    <div class="vocab-card">
+      <div class="word">
+        <span class="audio-btn" data-text="suspicious" onclick="speak(this)">🔊</span>
+        suspicious
+      </div>
+      <div class="meaning">形容词，怀疑的</div>
+      <div class="example">
+        <span class="audio-btn audio-btn-sm" data-text="Just as I suspected" onclick="speak(this)">🔊</span>
+        Just as I suspected
+      </div>
+    </div>
+    <div class="vocab-card">
+      <div class="word">
+        <span class="audio-btn" data-text="evidence" onclick="speak(this)">🔊</span>
+        evidence
+      </div>
+      <div class="meaning">名词，证据</div>
+      <div class="example">
+        <span class="audio-btn audio-btn-sm" data-text="recorded evidence on his phone" onclick="speak(this)">🔊</span>
+        recorded evidence on his phone
+      </div>
+    </div>
+    <div class="vocab-card">
+      <div class="word">
+        <span class="audio-btn" data-text="factory" onclick="speak(this)">🔊</span>
+        factory
+      </div>
+      <div class="meaning">名词，工厂</div>
+      <div class="example">
+        <span class="audio-btn audio-btn-sm" data-text="Dog Man followed Mayor to a Strange Factory" onclick="speak(this)">🔊</span>
+        Dog Man followed Mayor to a Strange Factory
+      </div>
+    </div>
+    <div class="vocab-card">
+      <div class="word">
+        <span class="audio-btn" data-text="invisible" onclick="speak(this)">🔊</span>
+        invisible
+      </div>
+      <div class="meaning">形容词，看不见的；隐形的</div>
+      <div class="example">
+        <span class="audio-btn audio-btn-sm" data-text="Now I'm completely invisible!" onclick="speak(this)">🔊</span>
+        Now I'm completely invisible!
+      </div>
+    </div>
+    <div class="vocab-card">
+      <div class="word">
+        <span class="audio-btn" data-text="replacement" onclick="speak(this)">🔊</span>
+        replacement
+      </div>
+      <div class="meaning">名词，替代者</div>
+      <div class="example">
+        <span class="audio-btn audio-btn-sm" data-text="Send in the chief's replacement!" onclick="speak(this)">🔊</span>
+        Send in the chief's replacement!
+      </div>
+    </div>
+    <div class="vocab-card">
+      <div class="word">
+        <span class="audio-btn" data-text="obey" onclick="speak(this)">🔊</span>
+        obey
+      </div>
+      <div class="meaning">动词，服从</div>
+      <div class="example">
+        <span class="audio-btn audio-btn-sm" data-text="must OBEY Mayor!" onclick="speak(this)">🔊</span>
+        must OBEY Mayor!
+      </div>
+    </div>
+    <div class="vocab-card">
+      <div class="word">
+        <span class="audio-btn" data-text="junkyard" onclick="speak(this)">🔊</span>
+        junkyard
+      </div>
+      <div class="meaning">名词，垃圾场</div>
+      <div class="example">
+        <span class="audio-btn audio-btn-sm" data-text="end up in the Junkyard!" onclick="speak(this)">🔊</span>
+        end up in the Junkyard!
+      </div>
+    </div>
+    <div class="vocab-card">
+      <div class="word">
+        <span class="audio-btn" data-text="escape" onclick="speak(this)">🔊</span>
+        escape
+      </div>
+      <div class="meaning">名词/动词，逃跑；越狱</div>
+      <div class="example">
+        <span class="audio-btn audio-btn-sm" data-text="There's Been a Jail escape!" onclick="speak(this)">🔊</span>
+        There's Been a Jail escape!
+      </div>
+    </div>
+    <div class="vocab-card">
+      <div class="word">
+        <span class="audio-btn" data-text="replace" onclick="speak(this)">🔊</span>
+        replace
+      </div>
+      <div class="meaning">动词，取代</div>
+      <div class="example">
+        <span class="audio-btn audio-btn-sm" data-text="I'll Replace you with a ROBOT!" onclick="speak(this)">🔊</span>
+        I'll Replace you with a ROBOT!
+      </div>
+    </div>
+    <div class="vocab-card">
+      <div class="word">
+        <span class="audio-btn" data-text="soft" onclick="speak(this)">🔊</span>
+        soft
+      </div>
+      <div class="meaning">形容词，软弱的</div>
+      <div class="example">
+        <span class="audio-btn audio-btn-sm" data-text="Chief is Soft on crime" onclick="speak(this)">🔊</span>
+        Chief is Soft on crime
+      </div>
+    </div>
+    <div class="vocab-card">
+      <div class="word">
+        <span class="audio-btn" data-text="prob/problem" onclick="speak(this)">🔊</span>
+        prob/problem
+      </div>
+      <div class="meaning">名词，问题（非正式）</div>
+      <div class="example">
+        <span class="audio-btn audio-btn-sm" data-text="No Prob!" onclick="speak(this)">🔊</span>
+        No Prob!
+      </div>
+    </div>
+  </div>
+
+  <!-- Phrases -->
+  <div class="section-title">
+    <span class="icon">🔤</span>
+    <h2>Phrases · 常用短语</h2>
+  </div>
+  <div class="phrases-list">
+    <div class="phrase-item">
+      <div class="phrase">
+        <span class="audio-btn" data-text="big trouble" onclick="speak(this)">🔊</span>
+        big trouble
+      </div>
+      <div class="meaning">大麻烦</div>
+      <div class="example">
+        <span class="audio-btn audio-btn-sm" data-text="you are in BIG TROUBLE, chief!" onclick="speak(this)">🔊</span>
+        you are in BIG TROUBLE, chief!
+      </div>
+    </div>
+    <div class="phrase-item">
+      <div class="phrase">
+        <span class="audio-btn" data-text="straighten up" onclick="speak(this)">🔊</span>
+        straighten up
+      </div>
+      <div class="meaning">振作起来；改正</div>
+      <div class="example">
+        <span class="audio-btn audio-btn-sm" data-text="You Better STRaightEn UP..." onclick="speak(this)">🔊</span>
+        You Better STRaightEn UP...
+      </div>
+    </div>
+    <div class="phrase-item">
+      <div class="phrase">
+        <span class="audio-btn" data-text="in big trouble" onclick="speak(this)">🔊</span>
+        in big trouble
+      </div>
+      <div class="meaning">陷入大麻烦</div>
+      <div class="example">
+        <span class="audio-btn audio-btn-sm" data-text="you are in BIG TROUBLE, chief!" onclick="speak(this)">🔊</span>
+        you are in BIG TROUBLE, chief!
+      </div>
+    </div>
+    <div class="phrase-item">
+      <div class="phrase">
+        <span class="audio-btn" data-text="run this town" onclick="speak(this)">🔊</span>
+        run this town
+      </div>
+      <div class="meaning">掌管这个城市</div>
+      <div class="example">
+        <span class="audio-btn audio-btn-sm" data-text="I can Run this Town MY Way!" onclick="speak(this)">🔊</span>
+        I can Run this Town MY Way!
+      </div>
+    </div>
+    <div class="phrase-item">
+      <div class="phrase">
+        <span class="audio-btn" data-text="put into action" onclick="speak(this)">🔊</span>
+        put into action
+      </div>
+      <div class="meaning">付诸行动</div>
+      <div class="example">
+        <span class="audio-btn audio-btn-sm" data-text="it's time to put our evil plan into action" onclick="speak(this)">🔊</span>
+        it's time to put our evil plan into action
+      </div>
+    </div>
+    <div class="phrase-item">
+      <div class="phrase">
+        <span class="audio-btn" data-text="free at last" onclick="speak(this)">🔊</span>
+        free at last
+      </div>
+      <div class="meaning">终于自由了</div>
+      <div class="example">
+        <span class="audio-btn audio-btn-sm" data-text="Free at Last!" onclick="speak(this)">🔊</span>
+        Free at Last!
+      </div>
+    </div>
+    <div class="phrase-item">
+      <div class="phrase">
+        <span class="audio-btn" data-text="check this out" onclick="speak(this)">🔊</span>
+        check this out
+      </div>
+      <div class="meaning">看这个（非正式）</div>
+      <div class="example">
+        <span class="audio-btn audio-btn-sm" data-text="check This out!!!" onclick="speak(this)">🔊</span>
+        check This out!!!
+      </div>
+    </div>
+    <div class="phrase-item">
+      <div class="phrase">
+        <span class="audio-btn" data-text="howdy" onclick="speak(this)">🔊</span>
+        howdy
+      </div>
+      <div class="meaning">（非正式）打招呼用语</div>
+      <div class="example">
+        <span class="audio-btn audio-btn-sm" data-text="OH, HOWDY, Mayor!" onclick="speak(this)">🔊</span>
+        OH, HOWDY, Mayor!
+      </div>
+    </div>
+  </div>
+
+  <!-- Sentences -->
+  <div class="section-title">
+    <span class="icon">💬</span>
+    <h2>Sentences · 经典例句</h2>
+  </div>
+  <table class="sentences-table">
+    <tr><td><div class="num">1</div></td><td>
+      <div class="eng"><span class="audio-btn" data-text="Why do you always have to do that?" onclick="speak(this)">🔊</span> Why do you always have to do that?</div>
+      <div class="cn">你为什么总是要那样做？</div>
+    </td></tr>
+    <tr><td><div class="num">2</div></td><td>
+      <div class="eng"><span class="audio-btn" data-text="Send her right in!!!" onclick="speak(this)">🔊</span> Send her right in!!!</div>
+      <div class="cn">让她直接进来！</div>
+    </td></tr>
+    <tr><td><div class="num">3</div></td><td>
+      <div class="eng"><span class="audio-btn" data-text="Soon I shall use him to take over the city!" onclick="speak(this)">🔊</span> Soon I shall use him to take over the city!</div>
+      <div class="cn">很快我就会用它来接管这座城市！</div>
+    </td></tr>
+    <tr><td><div class="num">4</div></td><td>
+      <div class="eng"><span class="audio-btn" data-text="I am Robo Chief!" onclick="speak(this)">🔊</span> I am Robo Chief!</div>
+      <div class="cn">我是机器人警长！</div>
+    </td></tr>
+    <tr><td><div class="num">5</div></td><td>
+      <div class="eng"><span class="audio-btn" data-text="I got fired!" onclick="speak(this)">🔊</span> I got fired!</div>
+      <div class="cn">我被解雇了！</div>
+    </td></tr>
+    <tr><td><div class="num">6</div></td><td>
+      <div class="eng"><span class="audio-btn" data-text="It's good to be the king!" onclick="speak(this)">🔊</span> It's good to be the king!</div>
+      <div class="cn">当国王真好！</div>
+    </td></tr>
+    <tr><td><div class="num">7</div></td><td>
+      <div class="eng"><span class="audio-btn" data-text="I Love Being invisible!" onclick="speak(this)">🔊</span> I Love Being invisible!</div>
+      <div class="cn">我喜欢当隐形人的感觉！</div>
+    </td></tr>
+    <tr><td><div class="num">8</div></td><td>
+      <div class="eng"><span class="audio-btn" data-text="You must go on without me." onclick="speak(this)">🔊</span> You must go on without me.</div>
+      <div class="cn">你们没有我也必须继续走下去。</div>
+    </td></tr>
+  </table>
+
+      <div class="section-title">
+        <span class="icon">🎭</span>
+        <h2>Dialogues · 经典对白</h2>
+      </div>
+      <table class="sentences-table">
+        <tr><td><div class="num">1</div></td><td>
+      <div class="eng"><span class="audio-btn" data-text="Chief: ALRIGHT, which one of you chewed up my tissues and ate my slippers and peed on my floor? — Dog Man: Just as I suspected" onclick="speak(this)">🔊</span> Chief: ALRIGHT, which one of you chewed up my tissues and ate my slippers and peed on my floor? — Dog Man: Just as I suspected</div>
+      <div class="cn">警长：好吧，是谁咬了我的纸巾、吃了我的拖鞋还在地板上撒尿？— 狗超人：果然如此</div>
+    </td></tr>
+    <tr><td><div class="num">2</div></td><td>
+      <div class="eng"><span class="audio-btn" data-text="Mayor: you are in BIG TROUBLE, chief! You Better STRaightEn UP... OR I'll Replace you with a ROBOT!!!" onclick="speak(this)">🔊</span> Mayor: you are in BIG TROUBLE, chief! You Better STRaightEn UP... OR I'll Replace you with a ROBOT!!!</div>
+      <div class="cn">市长：你惹上大麻烦了，警长！你最好给我振作起来……否则我就用机器人取代你！</div>
+    </td></tr>
+    <tr><td><div class="num">3</div></td><td>
+      <div class="eng"><span class="audio-btn" data-text="Mayor: So, Dr. Scum... How is our evil Robot coming along? — Dr. Scum: Pretty good. — Mayor: Awesome! Soon I shall use him to take over the city!" onclick="speak(this)">🔊</span> Mayor: So, Dr. Scum... How is our evil Robot coming along? — Dr. Scum: Pretty good. — Mayor: Awesome! Soon I shall use him to take over the city!</div>
+      <div class="cn">市长：史坎姆博士……我们的邪恶机器人进展如何？— 博士：非常好。— 市长：太棒了！很快我就能用它来接管这座城市！</div>
+    </td></tr>
+    <tr><td><div class="num">4</div></td><td>
+      <div class="eng"><span class="audio-btn" data-text="Mayor: DR. Scum, send in the chief's replacement!!! — Robo Chief: I am Robo Chief! — Mayor: I am Robo chief's Boss!" onclick="speak(this)">🔊</span> Mayor: DR. Scum, send in the chief's replacement!!! — Robo Chief: I am Robo Chief! — Mayor: I am Robo chief's Boss!</div>
+      <div class="cn">市长：史坎姆博士，把警长的替代品带进来！— 机器人警长：我是机器人警长！— 市长：我是机器人警长的老板！</div>
+    </td></tr>
+    <tr><td><div class="num">5</div></td><td>
+      <div class="eng"><span class="audio-btn" data-text="Mayor: now that Chief is gone, I can Run this Town MY WAY! ...or you'll end up in the Junkyard!!!" onclick="speak(this)">🔊</span> Mayor: now that Chief is gone, I can Run this Town MY WAY! ...or you'll end up in the Junkyard!!!</div>
+      <div class="cn">市长：既然警长走了，我可以按我的方式来管理这个城市！……否则你就等着进垃圾场吧！</div>
+    </td></tr>
+    <tr><td><div class="num">6</div></td><td>
+      <div class="eng"><span class="audio-btn" data-text="Chief: Sorry, Dog Man. I got fired! You must go on without me. Be a good boy. Make me proud." onclick="speak(this)">🔊</span> Chief: Sorry, Dog Man. I got fired! You must go on without me. Be a good boy. Make me proud.</div>
+      <div class="cn">警长：对不起，狗超人。我被解雇了！你们必须没有我也继续走下去。要做个好孩子。让我为你骄傲。</div>
+    </td></tr>
+    <tr><td><div class="num">7</div></td><td>
+      <div class="eng"><span class="audio-btn" data-text="Mayor: OK, DR. Scum, it's time to put our evil plan into action!!! — Dr. Scum: No Prob!" onclick="speak(this)">🔊</span> Mayor: OK, DR. Scum, it's time to put our evil plan into action!!! — Dr. Scum: No Prob!</div>
+      <div class="cn">市长：好的，史坎姆博士，是时候把我们的邪恶计划付诸行动了！— 博士：没问题！</div>
+    </td></tr>
+      </table>
+  <!-- Summary -->
+  <div class="summary-box">
+    <h3>🌟 📖 第3章 小结</h3>
+    <p>市长登场！她用机器局长取代了Chief。Dog Man因为坏习惯惹恼了所有人。邪恶市长和她的机器人统治城市！</p>
+    <div class="key-points">
+      <span>📝 11 个核心单词</span>
+      <span>🔤 8 个常用短语</span>
+      <span>💬 8 个经典例句</span>
+      <span>🎭 7 段经典对白</span>
+    </div>
+  </div>
+
+  <div class="page-nav">
+    <a href="../chapter02/index.html">◀ 第2章</a>
+    <a href="../chapter04/index.html">第4章 ▶</a>
+  </div>
+
+</div>
+
+<div class="footer">
+  <p>📚 Dog Man · 英文教学课件 | 使用 PaddleOCR 提取</p>
+</div>
+
+</body>
+</html>
