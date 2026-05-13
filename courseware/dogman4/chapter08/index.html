@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>📖 第8章 - Destroy All Weenies - Dog Man 4 英文教学课件</title>
+  <link rel="stylesheet" href="../style.css">
+  <style>
+    .dialogue-icon { color: var(--accent); }
+    .audio-btn {
+      cursor: pointer; display: inline-block;
+      font-size: 1.1rem; margin-right: 4px;
+      transition: transform 0.2s; user-select: none;
+      vertical-align: middle;
+    }
+    .audio-btn:hover { transform: scale(1.3); }
+    .audio-btn-sm { font-size: 0.85rem; }
+    .vocab-card .word .audio-btn { font-size: 1.3rem; }
+    .phrase-item .phrase .audio-btn { font-size: 1.2rem; }
+  </style>
+  <script>
+    function speak(el) {
+      if (window._utterance) { window.speechSynthesis.cancel(); }
+      let text = el.getAttribute('data-text') || el.textContent;
+      text = text.replace(/^["'"]|["'"]$/g, '');
+      window._utterance = new SpeechSynthesisUtterance(text);
+      window._utterance.lang = 'en-US';
+      window._utterance.rate = 0.85;
+      window.speechSynthesis.speak(window._utterance);
+    }
+  </script>
+</head>
+<body>
+
+<div class="top-bar">
+  <div class="logo"><span>🐱</span> Dog Man 4 英文课件</div>
+  <nav>
+    <a href="../../index.html" class="back-home">🏠 返回首页</a>
+    <a href="../chapter07/index.html">⑦ 第7章</a>
+    <a href="../chapter09/index.html">⑨ 第9章</a>
+  </nav>
+</div>
+
+<div class="container">
+
+  <div class="hero">
+    <div class="chapter-badge">📖 第8章</div>
+    <h1>Destroy All Weenies</h1>
+    <p class="subtitle">第8章 · 第147-170页</p>
+  </div>
+
+  <!-- Vocabulary -->
+  <div class="section-title">
+    <span class="icon">📝</span>
+    <h2>Vocabulary · 核心词汇</h2>
+  </div>
+  <div class="vocab-grid">
+    <div class="vocab-card">
+      <div class="word">
+        <span class="audio-btn" data-text="disaster" onclick="speak(this)">🔊</span>
+        disaster
+      </div>
+      <div class="meaning">n. 灾难</div>
+      <div class="example">
+        <span class="audio-btn audio-btn-sm" data-text="I have HAD it with these Dog-Gone Disasters!" onclick="speak(this)">🔊</span>
+        "I have HAD it with these Dog-Gone Disasters!"
+      </div>
+    </div>
+    <div class="vocab-card">
+      <div class="word">
+        <span class="audio-btn" data-text="ruined" onclick="speak(this)">🔊</span>
+        ruined
+      </div>
+      <div class="meaning">adj. 毁灭的，破产的</div>
+      <div class="example">
+        <span class="audio-btn audio-btn-sm" data-text="I'm Ruined!" onclick="speak(this)">🔊</span>
+        "I'm Ruined!"
+      </div>
+    </div>
+    <div class="vocab-card">
+      <div class="word">
+        <span class="audio-btn" data-text="organize" onclick="speak(this)">🔊</span>
+        organize
+      </div>
+      <div class="meaning">v. 组织</div>
+      <div class="example">
+        <span class="audio-btn audio-btn-sm" data-text="Soon, the Mecha-Weenies began to Organize!" onclick="speak(this)">🔊</span>
+        "Soon, the Mecha-Weenies began to Organize!"
+      </div>
+    </div>
+    <div class="vocab-card">
+      <div class="word">
+        <span class="audio-btn" data-text="destroy" onclick="speak(this)">🔊</span>
+        destroy
+      </div>
+      <div class="meaning">v. 摧毁，破坏</div>
+      <div class="example">
+        <span class="audio-btn audio-btn-sm" data-text="Destroy This City!" onclick="speak(this)">🔊</span>
+        "Destroy This City!"
+      </div>
+    </div>
+    <div class="vocab-card">
+      <div class="word">
+        <span class="audio-btn" data-text="correction" onclick="speak(this)">🔊</span>
+        correction
+      </div>
+      <div class="meaning">n. 纠正，更正</div>
+      <div class="example">
+        <span class="audio-btn audio-btn-sm" data-text="Correction: Thirty to Six!!!" onclick="speak(this)">🔊</span>
+        "Correction: Thirty to Six!!!"
+      </div>
+    </div>
+    <div class="vocab-card">
+      <div class="word">
+        <span class="audio-btn" data-text="outnumbered" onclick="speak(this)">🔊</span>
+        outnumbered
+      </div>
+      <div class="meaning">adj. 数量上占劣势的</div>
+      <div class="example">
+        <span class="audio-btn audio-btn-sm" data-text="You guys are outnumbered!" onclick="speak(this)">🔊</span>
+        "You guys are outnumbered!"
+      </div>
+    </div>
+    <div class="vocab-card">
+      <div class="word">
+        <span class="audio-btn" data-text="superhero" onclick="speak(this)">🔊</span>
+        superhero
+      </div>
+      <div class="meaning">n. 超级英雄</div>
+      <div class="example">
+        <span class="audio-btn audio-btn-sm" data-text="Make up a Superhero name!" onclick="speak(this)">🔊</span>
+        "Make up a Superhero name!"
+      </div>
+    </div>
+    <div class="vocab-card">
+      <div class="word">
+        <span class="audio-btn" data-text="scary" onclick="speak(this)">🔊</span>
+        scary
+      </div>
+      <div class="meaning">adj. 吓人的</div>
+      <div class="example">
+        <span class="audio-btn audio-btn-sm" data-text="What's so scary about a purse???" onclick="speak(this)">🔊</span>
+        "What's so scary about a purse???"
+      </div>
+    </div>
+    <div class="vocab-card">
+      <div class="word">
+        <span class="audio-btn" data-text="purse" onclick="speak(this)">🔊</span>
+        purse
+      </div>
+      <div class="meaning">n. 钱包，手提包</div>
+      <div class="example">
+        <span class="audio-btn audio-btn-sm" data-text="Bearer of the Purse!" onclick="speak(this)">🔊</span>
+        "Bearer of the Purse!"
+      </div>
+    </div>
+  </div>
+
+  <!-- Phrases -->
+  <div class="section-title">
+    <span class="icon">🔤</span>
+    <h2>Phrases · 常用短语</h2>
+  </div>
+  <div class="phrases-list">
+    <div class="phrase-item">
+      <div class="phrase">
+        <span class="audio-btn" data-text="had it with" onclick="speak(this)">🔊</span>
+        had it with
+      </div>
+      <div class="meaning">受够了</div>
+      <div class="example">
+        <span class="audio-btn audio-btn-sm" data-text="I have HAD it with these Dog-Gone Disasters!" onclick="speak(this)">🔊</span>
+        "I have HAD it with these Dog-Gone Disasters!"
+      </div>
+    </div>
+    <div class="phrase-item">
+      <div class="phrase">
+        <span class="audio-btn" data-text="cutie pie" onclick="speak(this)">🔊</span>
+        cutie pie
+      </div>
+      <div class="meaning">可爱的人</div>
+      <div class="example">
+        <span class="audio-btn audio-btn-sm" data-text="Oh, Look at the little cutie pies!" onclick="speak(this)">🔊</span>
+        "Oh, Look at the little cutie pies!"
+      </div>
+    </div>
+    <div class="phrase-item">
+      <div class="phrase">
+        <span class="audio-btn" data-text="make up a name" onclick="speak(this)">🔊</span>
+        make up a name
+      </div>
+      <div class="meaning">编一个名字</div>
+      <div class="example">
+        <span class="audio-btn audio-btn-sm" data-text="Make up a Superhero name!" onclick="speak(this)">🔊</span>
+        "Make up a Superhero name!"
+      </div>
+    </div>
+    <div class="phrase-item">
+      <div class="phrase">
+        <span class="audio-btn" data-text="totally ripped" onclick="speak(this)">🔊</span>
+        totally ripped
+      </div>
+      <div class="meaning">肌肉发达的</div>
+      <div class="example">
+        <span class="audio-btn audio-btn-sm" data-text="We're ToTally Ripped!" onclick="speak(this)">🔊</span>
+        "We're ToTally Ripped!"
+      </div>
+    </div>
+  </div>
+
+  <!-- Sentences -->
+  <div class="section-title">
+    <span class="icon">💬</span>
+    <h2>Sentences · 经典例句</h2>
+  </div>
+  <table class="sentences-table">
+    <tr><td><div class="num">1</div></td><td>
+      <div class="eng"><span class="audio-btn" data-text="I have HAD it with these Dog-Gone Disasters in this Dog-Gone Studio!!!" onclick="speak(this)">🔊</span> I have HAD it with these Dog-Gone Disasters in this Dog-Gone Studio!!!</div>
+      <div class="cn">我受够了这个该死的工作室里的该死的灾难！！！</div>
+    </td></tr>
+    <tr><td><div class="num">2</div></td><td>
+      <div class="eng"><span class="audio-btn" data-text="How Could Things get Any Worse?" onclick="speak(this)">🔊</span> How Could Things get Any Worse?</div>
+      <div class="cn">事情怎么能变得更糟呢？</div>
+    </td></tr>
+    <tr><td><div class="num">3</div></td><td>
+      <div class="eng"><span class="audio-btn" data-text="Listen up, bubs! Destroy This City!" onclick="speak(this)">🔊</span> Listen up, bubs! Destroy This City!</div>
+      <div class="cn">听好了，小子们！摧毁这座城市！</div>
+    </td></tr>
+    <tr><td><div class="num">4</div></td><td>
+      <div class="eng"><span class="audio-btn" data-text="I think we're gonna have to fight these guys! But you can't eat 'em, Dog Man! They're Robots!" onclick="speak(this)">🔊</span> I think we're gonna have to fight these guys! But you can't eat 'em, Dog Man! They're Robots!</div>
+      <div class="cn">我想我们得跟这些家伙打一架！但你不能吃他们，狗警探！他们是机器人！</div>
+    </td></tr>
+    <tr><td><div class="num">5</div></td><td>
+      <div class="eng"><span class="audio-btn" data-text="Does anybody ELSE think I'm a dumb Superhero?" onclick="speak(this)">🔊</span> Does anybody ELSE think I'm a dumb Superhero?</div>
+      <div class="cn">还有别人觉得我是个愚蠢的超级英雄吗？</div>
+    </td></tr>
+    <tr><td><div class="num">6</div></td><td>
+      <div class="eng"><span class="audio-btn" data-text="Correction: Thirty to Six!!!" onclick="speak(this)">🔊</span> Correction: Thirty to Six!!!</div>
+      <div class="cn">更正：三十对六！！！</div>
+    </td></tr>
+  </table>
+
+  <!-- Summary -->
+  <div class="summary-box">
+    <h3>🌟 📖 第8章 小结</h3>
+    <p>机器人热狗暴动！英雄小队集结——Supa-Fang、Chief Man和"钱包女士"一起对抗热狗大军。但大家嘲笑他们是史上最蠢超级英雄！</p>
+    <div class="key-points">
+      <span>📝 9 个核心单词</span>
+      <span>🔤 4 个常用短语</span>
+      <span>💬 6 个经典例句</span>
+      <span>🎭 0 段经典对白</span>
+    </div>
+  </div>
+
+  <div class="page-nav">
+    <a href="../chapter07/index.html">◀ ⑦ 第7章</a>
+    <a href="../chapter09/index.html">⑨ 第9章 ▶</a>
+  </div>
+
+</div>
+
+<div class="footer">
+  <p>📚 Dog Man: Dog Man and Cat Kid · 英文教学课件 | 使用 PaddleOCR 提取</p>
+</div>
+
+</body>
+</html>

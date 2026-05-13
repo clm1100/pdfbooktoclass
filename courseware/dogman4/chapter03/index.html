@@ -1,0 +1,293 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>📖 第3章 - The Talk - Dog Man 4 英文教学课件</title>
+  <link rel="stylesheet" href="../style.css">
+  <style>
+    .dialogue-icon { color: var(--accent); }
+    .audio-btn {
+      cursor: pointer; display: inline-block;
+      font-size: 1.1rem; margin-right: 4px;
+      transition: transform 0.2s; user-select: none;
+      vertical-align: middle;
+    }
+    .audio-btn:hover { transform: scale(1.3); }
+    .audio-btn-sm { font-size: 0.85rem; }
+    .vocab-card .word .audio-btn { font-size: 1.3rem; }
+    .phrase-item .phrase .audio-btn { font-size: 1.2rem; }
+  </style>
+  <script>
+    function speak(el) {
+      if (window._utterance) { window.speechSynthesis.cancel(); }
+      let text = el.getAttribute('data-text') || el.textContent;
+      text = text.replace(/^["'"]|["'"]$/g, '');
+      window._utterance = new SpeechSynthesisUtterance(text);
+      window._utterance.lang = 'en-US';
+      window._utterance.rate = 0.85;
+      window.speechSynthesis.speak(window._utterance);
+    }
+  </script>
+</head>
+<body>
+
+<div class="top-bar">
+  <div class="logo"><span>🐱</span> Dog Man 4 英文课件</div>
+  <nav>
+    <a href="../../index.html" class="back-home">🏠 返回首页</a>
+    <a href="../chapter02/index.html">② 第2章</a>
+    <a href="../chapter04/index.html">④ 第4章</a>
+  </nav>
+</div>
+
+<div class="container">
+
+  <div class="hero">
+    <div class="chapter-badge">📖 第3章</div>
+    <h1>The Talk</h1>
+    <p class="subtitle">第3章 · 第45-54页</p>
+  </div>
+
+  <!-- Vocabulary -->
+  <div class="section-title">
+    <span class="icon">📝</span>
+    <h2>Vocabulary · 核心词汇</h2>
+  </div>
+  <div class="vocab-grid">
+    <div class="vocab-card">
+      <div class="word">
+        <span class="audio-btn" data-text="suffer" onclick="speak(this)">🔊</span>
+        suffer
+      </div>
+      <div class="meaning">v. 遭受，受苦</div>
+      <div class="example">
+        <span class="audio-btn audio-btn-sm" data-text="You don't understand how I suffer!" onclick="speak(this)">🔊</span>
+        "You don't understand how I suffer!"
+      </div>
+    </div>
+    <div class="vocab-card">
+      <div class="word">
+        <span class="audio-btn" data-text="promise" onclick="speak(this)">🔊</span>
+        promise
+      </div>
+      <div class="meaning">v./n. 承诺，保证</div>
+      <div class="example">
+        <span class="audio-btn audio-btn-sm" data-text="Do you promise?" onclick="speak(this)">🔊</span>
+        "Do you promise?"
+      </div>
+    </div>
+    <div class="vocab-card">
+      <div class="word">
+        <span class="audio-btn" data-text="clone" onclick="speak(this)">🔊</span>
+        clone
+      </div>
+      <div class="meaning">n. 克隆</div>
+      <div class="example">
+        <span class="audio-btn audio-btn-sm" data-text="You're my clone!" onclick="speak(this)">🔊</span>
+        "You're my clone!"
+      </div>
+    </div>
+    <div class="vocab-card">
+      <div class="word">
+        <span class="audio-btn" data-text="choice" onclick="speak(this)">🔊</span>
+        choice
+      </div>
+      <div class="meaning">n. 选择</div>
+      <div class="example">
+        <span class="audio-btn audio-btn-sm" data-text="You don't have any choice in the matter!" onclick="speak(this)">🔊</span>
+        "You don't have any choice in the matter!"
+      </div>
+    </div>
+    <div class="vocab-card">
+      <div class="word">
+        <span class="audio-btn" data-text="law" onclick="speak(this)">🔊</span>
+        law
+      </div>
+      <div class="meaning">n. 法律</div>
+      <div class="example">
+        <span class="audio-btn audio-btn-sm" data-text="That's against the law!" onclick="speak(this)">🔊</span>
+        "That's against the law!"
+      </div>
+    </div>
+    <div class="vocab-card">
+      <div class="word">
+        <span class="audio-btn" data-text="felony" onclick="speak(this)">🔊</span>
+        felony
+      </div>
+      <div class="meaning">n. 重罪</div>
+      <div class="example">
+        <span class="audio-btn audio-btn-sm" data-text="Yep! It's a FELONY!" onclick="speak(this)">🔊</span>
+        "Yep! It's a FELONY!"
+      </div>
+    </div>
+    <div class="vocab-card">
+      <div class="word">
+        <span class="audio-btn" data-text="litter" onclick="speak(this)">🔊</span>
+        litter
+      </div>
+      <div class="meaning">v. 乱扔垃圾</div>
+      <div class="example">
+        <span class="audio-btn audio-btn-sm" data-text="You dripped Ice Cream All over it!!! That's Littering!" onclick="speak(this)">🔊</span>
+        "You dripped Ice Cream All over it!!! That's Littering!"
+      </div>
+    </div>
+    <div class="vocab-card">
+      <div class="word">
+        <span class="audio-btn" data-text="jaywalk" onclick="speak(this)">🔊</span>
+        jaywalk
+      </div>
+      <div class="meaning">v. 乱穿马路</div>
+      <div class="example">
+        <span class="audio-btn audio-btn-sm" data-text="And now You're JAYWALKING!" onclick="speak(this)">🔊</span>
+        "And now You're JAYWALKING!"
+      </div>
+    </div>
+    <div class="vocab-card">
+      <div class="word">
+        <span class="audio-btn" data-text="destiny" onclick="speak(this)">🔊</span>
+        destiny
+      </div>
+      <div class="meaning">n. 命运</div>
+      <div class="example">
+        <span class="audio-btn audio-btn-sm" data-text="It is Your DESTINY!" onclick="speak(this)">🔊</span>
+        "It is Your DESTINY!"
+      </div>
+    </div>
+    <div class="vocab-card">
+      <div class="word">
+        <span class="audio-btn" data-text="training" onclick="speak(this)">🔊</span>
+        training
+      </div>
+      <div class="meaning">n. 训练，培训</div>
+      <div class="example">
+        <span class="audio-btn audio-btn-sm" data-text="We can continue your evil Training!" onclick="speak(this)">🔊</span>
+        "We can continue your evil Training!"
+      </div>
+    </div>
+  </div>
+
+  <!-- Phrases -->
+  <div class="section-title">
+    <span class="icon">🔤</span>
+    <h2>Phrases · 常用短语</h2>
+  </div>
+  <div class="phrases-list">
+    <div class="phrase-item">
+      <div class="phrase">
+        <span class="audio-btn" data-text="throw away the key" onclick="speak(this)">🔊</span>
+        throw away the key
+      </div>
+      <div class="meaning">把钥匙扔掉(永不释放)</div>
+      <div class="example">
+        <span class="audio-btn audio-btn-sm" data-text="They're gonna put me back in jail and throw away the key!" onclick="speak(this)">🔊</span>
+        "They're gonna put me back in jail and throw away the key!"
+      </div>
+    </div>
+    <div class="phrase-item">
+      <div class="phrase">
+        <span class="audio-btn" data-text="move in with" onclick="speak(this)">🔊</span>
+        move in with
+      </div>
+      <div class="meaning">搬来和……一起住</div>
+      <div class="example">
+        <span class="audio-btn audio-btn-sm" data-text="I'm gonna move in with you guys." onclick="speak(this)">🔊</span>
+        "I'm gonna move in with you guys."
+      </div>
+    </div>
+    <div class="phrase-item">
+      <div class="phrase">
+        <span class="audio-btn" data-text="break the law" onclick="speak(this)">🔊</span>
+        break the law
+      </div>
+      <div class="meaning">违法</div>
+      <div class="example">
+        <span class="audio-btn audio-btn-sm" data-text="He Never breaks ANY Laws!" onclick="speak(this)">🔊</span>
+        "He Never breaks ANY Laws!"
+      </div>
+    </div>
+    <div class="phrase-item">
+      <div class="phrase">
+        <span class="audio-btn" data-text="against the law" onclick="speak(this)">🔊</span>
+        against the law
+      </div>
+      <div class="meaning">违法的</div>
+      <div class="example">
+        <span class="audio-btn audio-btn-sm" data-text="That's against the law!" onclick="speak(this)">🔊</span>
+        "That's against the law!"
+      </div>
+    </div>
+    <div class="phrase-item">
+      <div class="phrase">
+        <span class="audio-btn" data-text="take lessons from" onclick="speak(this)">🔊</span>
+        take lessons from
+      </div>
+      <div class="meaning">向……学习</div>
+      <div class="example">
+        <span class="audio-btn audio-btn-sm" data-text="Maybe I should be taking lessons from You!" onclick="speak(this)">🔊</span>
+        "Maybe I should be taking lessons from You!"
+      </div>
+    </div>
+  </div>
+
+  <!-- Sentences -->
+  <div class="section-title">
+    <span class="icon">💬</span>
+    <h2>Sentences · 经典例句</h2>
+  </div>
+  <table class="sentences-table">
+    <tr><td><div class="num">1</div></td><td>
+      <div class="eng"><span class="audio-btn" data-text="You don't understand how I suffer!" onclick="speak(this)">🔊</span> You don't understand how I suffer!</div>
+      <div class="cn">你不明白我有多痛苦！</div>
+    </td></tr>
+    <tr><td><div class="num">2</div></td><td>
+      <div class="eng"><span class="audio-btn" data-text="I'm gonna move in with you guys... and we can continue your evil Training!" onclick="speak(this)">🔊</span> I'm gonna move in with you guys... and we can continue your evil Training!</div>
+      <div class="cn">我要搬来和你们一起住……我们可以继续你的邪恶训练！</div>
+    </td></tr>
+    <tr><td><div class="num">3</div></td><td>
+      <div class="eng"><span class="audio-btn" data-text="You don't have any choice in the matter!" onclick="speak(this)">🔊</span> You don't have any choice in the matter!</div>
+      <div class="cn">在这件事上你没有选择！</div>
+    </td></tr>
+    <tr><td><div class="num">4</div></td><td>
+      <div class="eng"><span class="audio-btn" data-text="He never breaks ANY laws! He never has ANY fun!" onclick="speak(this)">🔊</span> He never breaks ANY laws! He never has ANY fun!</div>
+      <div class="cn">他从不违法！他从来没有任何乐趣！</div>
+    </td></tr>
+    <tr><td><div class="num">5</div></td><td>
+      <div class="eng"><span class="audio-btn" data-text="That's against the law! Yep! It's a FELONY!" onclick="speak(this)">🔊</span> That's against the law! Yep! It's a FELONY!</div>
+      <div class="cn">那是违法的！没错！这是重罪！</div>
+    </td></tr>
+    <tr><td><div class="num">6</div></td><td>
+      <div class="eng"><span class="audio-btn" data-text="And now You're JAYWALKING! Boy, you really ARE EViL!" onclick="speak(this)">🔊</span> And now You're JAYWALKING! Boy, you really ARE EViL!</div>
+      <div class="cn">而且你现在乱穿马路！天哪，你真是太坏了！</div>
+    </td></tr>
+    <tr><td><div class="num">7</div></td><td>
+      <div class="eng"><span class="audio-btn" data-text="Give yourself to the DARK Side! It is Your DESTINY!" onclick="speak(this)">🔊</span> Give yourself to the DARK Side! It is Your DESTINY!</div>
+      <div class="cn">把自己交给黑暗面！这是你的命运！</div>
+    </td></tr>
+  </table>
+
+  <!-- Summary -->
+  <div class="summary-box">
+    <h3>🌟 📖 第3章 小结</h3>
+    <p>Petey跟Li'l Petey谈心。Petey想教儿子走邪恶之路，但Li'l Petey拒绝做坏事。父子之间的善恶价值观冲突！</p>
+    <div class="key-points">
+      <span>📝 10 个核心单词</span>
+      <span>🔤 5 个常用短语</span>
+      <span>💬 7 个经典例句</span>
+      <span>🎭 0 段经典对白</span>
+    </div>
+  </div>
+
+  <div class="page-nav">
+    <a href="../chapter02/index.html">◀ ② 第2章</a>
+    <a href="../chapter04/index.html">④ 第4章 ▶</a>
+  </div>
+
+</div>
+
+<div class="footer">
+  <p>📚 Dog Man: Dog Man and Cat Kid · 英文教学课件 | 使用 PaddleOCR 提取</p>
+</div>
+
+</body>
+</html>

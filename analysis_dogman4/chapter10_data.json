@@ -1,0 +1,115 @@
+{
+  "chapter10": {
+    "title": "Chapter 10: Beast of Eden",
+    "pages": "183-220",
+    "vocabulary": [
+      {
+        "word": "primary",
+        "meaning": "adj. 首要的，主要的",
+        "example": "\"80-HD Primary Directive: Obey Li'l Petey\""
+      },
+      {
+        "word": "directive",
+        "meaning": "n. 指令",
+        "example": "\"80-HD Primary Directive: Obey Li'l Petey\""
+      },
+      {
+        "word": "obedience",
+        "meaning": "n. 服从，顺从",
+        "example": "\"Obedience and Friendship are NOT the Same Thing!\""
+      },
+      {
+        "word": "defeat",
+        "meaning": "v./n. 击败，打败",
+        "example": "\"Get ready to be defeated by my good friend 80-HD!\""
+      },
+      {
+        "word": "capture",
+        "meaning": "v. 捕获，俘虏",
+        "example": "\"I captured all of your friends while you were gone!\""
+      },
+      {
+        "word": "charge",
+        "meaning": "v. 充电；收费；冲锋",
+        "example": "\"80-HD couldn't charge up!\""
+      },
+      {
+        "word": "power",
+        "meaning": "n. 力量；电力；权力",
+        "example": "\"Power Level: 0.0%\""
+      },
+      {
+        "word": "solar",
+        "meaning": "adj. 太阳的",
+        "example": "\"Cat Kid replaced all of 80-HD's Atomic batteries with Solar Panels!\""
+      },
+      {
+        "word": "panel",
+        "meaning": "n. 面板；嵌板",
+        "example": "\"Solar Panels!\""
+      },
+      {
+        "word": "cloudy",
+        "meaning": "adj. 多云的，阴天的",
+        "example": "\"It's been cloudy ALL DAY LONG\""
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "hang on",
+        "meaning": "坚持住；抓紧",
+        "example": "\"I'll get help!!! Hang on, Lady!\""
+      },
+      {
+        "phrase": "make it out of",
+        "meaning": "从……出来",
+        "example": "\"Finally!!! I made it out of this hole!!\""
+      },
+      {
+        "phrase": "save the world",
+        "meaning": "拯救世界",
+        "example": "\"Let's Go Save the World!!!\""
+      },
+      {
+        "phrase": "the same thing",
+        "meaning": "同一回事",
+        "example": "\"Obedience and Friendship are NOT the Same Thing!\""
+      },
+      {
+        "phrase": "power level",
+        "meaning": "电量水平；能量等级",
+        "example": "\"Power Level: 0.0%\""
+      }
+    ],
+    "sentences": [
+      {
+        "english": "Obedience and Friendship are NOT the Same Thing!",
+        "chinese": "服从和友情不是一回事！"
+      },
+      {
+        "english": "These are important words, 80-HD. They mean you don't have to obey... and there is no primary directive.",
+        "chinese": "这些是重要的话，80-HD。它们意味着你不必服从……而且没有首要指令。"
+      },
+      {
+        "english": "80-HD, Thou mayest.",
+        "chinese": "80-HD，你可以选择。"
+      },
+      {
+        "english": "You don't have to be my friend anymore. You don't have to.",
+        "chinese": "你不必再做我的朋友了。你不必。"
+      },
+      {
+        "english": "Let's Go Save the World!!!",
+        "chinese": "让我们去拯救世界！！！"
+      },
+      {
+        "english": "I captured all of your friends while you were gone!",
+        "chinese": "你不在的时候我抓住了你所有的朋友！"
+      },
+      {
+        "english": "Cat Kid replaced all of 80-HD's Atomic batteries with Solar Panels!",
+        "chinese": "Cat Kid把80-HD的所有原子电池换成了太阳能板！"
+      }
+    ]
+  }
+}

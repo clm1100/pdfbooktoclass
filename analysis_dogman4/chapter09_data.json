@@ -1,0 +1,30 @@
+{
+  "chapter09": {
+    "title": "Chapter 9: Cannery Grow",
+    "pages": "171-182",
+    "vocabulary": [
+      { "word": "growth", "meaning": "n. 生长，成长", "example": "\"I need a Super Growth Formula!\"" },
+      { "word": "formula", "meaning": "n. 配方，公式", "example": "\"A Super Growth Formula!\"" },
+      { "word": "convenient", "meaning": "adj. 方便的", "example": "\"Something Convenient!\"" },
+      { "word": "aerosol", "meaning": "n. 喷雾，气溶胶", "example": "\"Preferably a non-aerosol Spray!!!\"" },
+      { "word": "spray", "meaning": "n./v. 喷，喷雾", "example": "\"A non-aerosol Spray!!!\"" },
+      { "word": "count", "meaning": "v. 数数，计数", "example": "\"You just made me Lose count!\"" },
+      { "word": "nicely", "meaning": "adv. 有礼貌地，和蔼地", "example": "\"ALL YA HAD TO DO WAS ASK NICELY!!!\"" },
+      { "word": "feelings", "meaning": "n. 感情，感受", "example": "\"I HAVE FEELINGS YA KNOW!!!\"" }
+    ],
+    "phrases": [
+      { "phrase": "give up", "meaning": "放弃", "example": "\"But I'm NOT Giving up!\"" },
+      { "phrase": "lose count", "meaning": "数不清，数乱", "example": "\"You just made me Lose count!\"" },
+      { "phrase": "start all over", "meaning": "重新开始", "example": "\"Now I have to start all over!!!\"" },
+      { "phrase": "frequent buyer's card", "meaning": "会员卡", "example": "\"Do you have a Cannery Grow Frequent Buyer's Card?\"" }
+    ],
+    "sentences": [
+      { "english": "I've got one Final Plan! If only I could make him bigger!", "chinese": "我有一个最终计划！要是我能把他变大就好了！" },
+      { "english": "ALL YA HAD TO DO WAS ASK NICELY!!! I HAVE FEELINGS YA KNOW!!!", "chinese": "你只需要有礼貌地请求！！！我也有感情你知道吗！！！" },
+      { "english": "I'm sorry. You're right! I'LL ask nicely, ok?", "chinese": "对不起。你说得对！我会好好问的，好吗？" },
+      { "english": "May I Please buy a can of Cannery Grow?", "chinese": "请问我可以买一罐罐头生长喷雾吗？" },
+      { "english": "I'm TAKING This!!! Oh yeah? Well I'm Callin' 9-1-1!", "chinese": "我要拿走这个！！！哦是吗？那我打911！" },
+      { "english": "Let's see now... uh...", "chinese": "让我想想……呃……" }
+    ]
+  }
+}

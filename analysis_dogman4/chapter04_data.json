@@ -1,0 +1,32 @@
+{
+  "chapter04": {
+    "title": "Chapter 4: An Aching Kind of Growing",
+    "pages": "55-74",
+    "vocabulary": [
+      { "word": "reporter", "meaning": "n. 记者", "example": "\"I'm Sarah Hatoff, the world's greatest reporter.\"" },
+      { "word": "nanny", "meaning": "n. 保姆", "example": "\"You must be the nanny!\"" },
+      { "word": "action hero", "meaning": "n. 动作英雄", "example": "\"International action hero Ding-Dong Magoo!\"" },
+      { "word": "miniature", "meaning": "adj. 微型的", "example": "\"These miniature buildings are so realistic!\"" },
+      { "word": "remote", "meaning": "n. 遥控器", "example": "\"That could be dangerous if the remote fell into the wrong hands!\"" },
+      { "word": "disguise", "meaning": "n. 伪装", "example": "\"Dump this old Lady disguise.\"" },
+      { "word": "filthy", "meaning": "adj. 肮脏的", "example": "\"A filthy rotten low-down good-for-nothin'!\"" },
+      { "word": "contemptible", "meaning": "adj. 可鄙的", "example": "\"Contemptible despicable loathsome detestable!\"" },
+      { "word": "despicable", "meaning": "adj. 卑鄙的", "example": "\"Despicable loathsome detestable!\"" },
+      { "word": "retractable", "meaning": "adj. 可伸缩的", "example": "\"Retractable steel claws!\"" }
+    ],
+    "phrases": [
+      { "phrase": "the world's greatest", "meaning": "世界上最伟大的", "example": "\"The world's greatest reporter.\"" },
+      { "phrase": "piece de resistance", "meaning": "压轴之作", "example": "\"Check out our Pièce de résistance!\"" },
+      { "phrase": "kick off", "meaning": "踢掉", "example": "\"I can kick off these high heels.\"" },
+      { "phrase": "dress like my true self", "meaning": "打扮成真实的自己", "example": "\"Start dressin' like my True Self!\"" }
+    ],
+    "sentences": [
+      { "english": "I'm Sarah Hatoff, the world's greatest reporter.", "chinese": "我是莎拉·哈托夫，世界上最伟大的记者。" },
+      { "english": "Wow! It's international action hero Ding-Dong Magoo!", "chinese": "哇！这是国际动作明星叮咚马古！" },
+      { "english": "These miniature buildings are so realistic!", "chinese": "这些微型建筑太逼真了！" },
+      { "english": "Gee, that seems like it could be dangerous if the remote fell into the wrong hands!", "chinese": "哎呀，如果遥控器落到坏人手里，那似乎会很危险！" },
+      { "english": "Aw, that would never happen! I guarantee it!", "chinese": "噢，那绝不会发生！我保证！" },
+      { "english": "Do it for FUN!", "chinese": "为了好玩才做！" }
+    ]
+  }
+}

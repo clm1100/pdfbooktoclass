@@ -1,0 +1,34 @@
+{
+  "chapter03": {
+    "title": "Chapter 3: The Talk",
+    "pages": "45-54",
+    "vocabulary": [
+      { "word": "suffer", "meaning": "v. 遭受，受苦", "example": "\"You don't understand how I suffer!\"" },
+      { "word": "promise", "meaning": "v./n. 承诺，保证", "example": "\"Do you promise?\"" },
+      { "word": "clone", "meaning": "n. 克隆", "example": "\"You're my clone!\"" },
+      { "word": "choice", "meaning": "n. 选择", "example": "\"You don't have any choice in the matter!\"" },
+      { "word": "law", "meaning": "n. 法律", "example": "\"That's against the law!\"" },
+      { "word": "felony", "meaning": "n. 重罪", "example": "\"Yep! It's a FELONY!\"" },
+      { "word": "litter", "meaning": "v. 乱扔垃圾", "example": "\"You dripped Ice Cream All over it!!! That's Littering!\"" },
+      { "word": "jaywalk", "meaning": "v. 乱穿马路", "example": "\"And now You're JAYWALKING!\"" },
+      { "word": "destiny", "meaning": "n. 命运", "example": "\"It is Your DESTINY!\"" },
+      { "word": "training", "meaning": "n. 训练，培训", "example": "\"We can continue your evil Training!\"" }
+    ],
+    "phrases": [
+      { "phrase": "throw away the key", "meaning": "把钥匙扔掉(永不释放)", "example": "\"They're gonna put me back in jail and throw away the key!\"" },
+      { "phrase": "move in with", "meaning": "搬来和……一起住", "example": "\"I'm gonna move in with you guys.\"" },
+      { "phrase": "break the law", "meaning": "违法", "example": "\"He Never breaks ANY Laws!\"" },
+      { "phrase": "against the law", "meaning": "违法的", "example": "\"That's against the law!\"" },
+      { "phrase": "take lessons from", "meaning": "向……学习", "example": "\"Maybe I should be taking lessons from You!\"" }
+    ],
+    "sentences": [
+      { "english": "You don't understand how I suffer!", "chinese": "你不明白我有多痛苦！" },
+      { "english": "I'm gonna move in with you guys... and we can continue your evil Training!", "chinese": "我要搬来和你们一起住……我们可以继续你的邪恶训练！" },
+      { "english": "You don't have any choice in the matter!", "chinese": "在这件事上你没有选择！" },
+      { "english": "He never breaks ANY laws! He never has ANY fun!", "chinese": "他从不违法！他从来没有任何乐趣！" },
+      { "english": "That's against the law! Yep! It's a FELONY!", "chinese": "那是违法的！没错！这是重罪！" },
+      { "english": "And now You're JAYWALKING! Boy, you really ARE EViL!", "chinese": "而且你现在乱穿马路！天哪，你真是太坏了！" },
+      { "english": "Give yourself to the DARK Side! It is Your DESTINY!", "chinese": "把自己交给黑暗面！这是你的命运！" }
+    ]
+  }
+}

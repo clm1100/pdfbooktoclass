@@ -1,0 +1,278 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>📖 第2章 - Hollywood Hero - Dog Man 4 英文教学课件</title>
+  <link rel="stylesheet" href="../style.css">
+  <style>
+    .dialogue-icon { color: var(--accent); }
+    .audio-btn {
+      cursor: pointer; display: inline-block;
+      font-size: 1.1rem; margin-right: 4px;
+      transition: transform 0.2s; user-select: none;
+      vertical-align: middle;
+    }
+    .audio-btn:hover { transform: scale(1.3); }
+    .audio-btn-sm { font-size: 0.85rem; }
+    .vocab-card .word .audio-btn { font-size: 1.3rem; }
+    .phrase-item .phrase .audio-btn { font-size: 1.2rem; }
+  </style>
+  <script>
+    function speak(el) {
+      if (window._utterance) { window.speechSynthesis.cancel(); }
+      let text = el.getAttribute('data-text') || el.textContent;
+      text = text.replace(/^["'"]|["'"]$/g, '');
+      window._utterance = new SpeechSynthesisUtterance(text);
+      window._utterance.lang = 'en-US';
+      window._utterance.rate = 0.85;
+      window.speechSynthesis.speak(window._utterance);
+    }
+  </script>
+</head>
+<body>
+
+<div class="top-bar">
+  <div class="logo"><span>🐱</span> Dog Man 4 英文课件</div>
+  <nav>
+    <a href="../../index.html" class="back-home">🏠 返回首页</a>
+    <a href="../chapter01/index.html">① 第1章</a>
+    <a href="../chapter03/index.html">③ 第3章</a>
+  </nav>
+</div>
+
+<div class="container">
+
+  <div class="hero">
+    <div class="chapter-badge">📖 第2章</div>
+    <h1>Hollywood Hero</h1>
+    <p class="subtitle">第2章 · 第29-44页</p>
+  </div>
+
+  <!-- Vocabulary -->
+  <div class="section-title">
+    <span class="icon">📝</span>
+    <h2>Vocabulary · 核心词汇</h2>
+  </div>
+  <div class="vocab-grid">
+    <div class="vocab-card">
+      <div class="word">
+        <span class="audio-btn" data-text="maverick" onclick="speak(this)">🔊</span>
+        maverick
+      </div>
+      <div class="meaning">n. 特立独行的人</div>
+      <div class="example">
+        <span class="audio-btn audio-btn-sm" data-text="He's a maverick." onclick="speak(this)">🔊</span>
+        "He's a maverick."
+      </div>
+    </div>
+    <div class="vocab-card">
+      <div class="word">
+        <span class="audio-btn" data-text="director" onclick="speak(this)">🔊</span>
+        director
+      </div>
+      <div class="meaning">n. 导演</div>
+      <div class="example">
+        <span class="audio-btn audio-btn-sm" data-text="Sam Hamilton, a big-time Hollywood Director." onclick="speak(this)">🔊</span>
+        "Sam Hamilton, a big-time Hollywood Director."
+      </div>
+    </div>
+    <div class="vocab-card">
+      <div class="word">
+        <span class="audio-btn" data-text="stuntwoman" onclick="speak(this)">🔊</span>
+        stuntwoman
+      </div>
+      <div class="meaning">n. 女特技演员</div>
+      <div class="example">
+        <span class="audio-btn audio-btn-sm" data-text="Yolay Caprese, the world's greatest stuntwoman." onclick="speak(this)">🔊</span>
+        "Yolay Caprese, the world's greatest stuntwoman."
+      </div>
+    </div>
+    <div class="vocab-card">
+      <div class="word">
+        <span class="audio-btn" data-text="guard" onclick="speak(this)">🔊</span>
+        guard
+      </div>
+      <div class="meaning">v. 保卫，守卫</div>
+      <div class="example">
+        <span class="audio-btn audio-btn-sm" data-text="You shall be my bodyguard!" onclick="speak(this)">🔊</span>
+        "You shall be my bodyguard!"
+      </div>
+    </div>
+    <div class="vocab-card">
+      <div class="word">
+        <span class="audio-btn" data-text="bodyguard" onclick="speak(this)">🔊</span>
+        bodyguard
+      </div>
+      <div class="meaning">n. 保镖</div>
+      <div class="example">
+        <span class="audio-btn audio-btn-sm" data-text="You shall be my bodyguard!" onclick="speak(this)">🔊</span>
+        "You shall be my bodyguard!"
+      </div>
+    </div>
+    <div class="vocab-card">
+      <div class="word">
+        <span class="audio-btn" data-text="reward" onclick="speak(this)">🔊</span>
+        reward
+      </div>
+      <div class="meaning">v./n. 奖励，奖赏</div>
+      <div class="example">
+        <span class="audio-btn audio-btn-sm" data-text="And I shall reward you with Tummy Rubs!" onclick="speak(this)">🔊</span>
+        "And I shall reward you with Tummy Rubs!"
+      </div>
+    </div>
+    <div class="vocab-card">
+      <div class="word">
+        <span class="audio-btn" data-text="intelligence" onclick="speak(this)">🔊</span>
+        intelligence
+      </div>
+      <div class="meaning">n. 智力；情报</div>
+      <div class="example">
+        <span class="audio-btn audio-btn-sm" data-text="It's got depth, intelligence, and passion." onclick="speak(this)">🔊</span>
+        "It's got depth, intelligence, and passion."
+      </div>
+    </div>
+    <div class="vocab-card">
+      <div class="word">
+        <span class="audio-btn" data-text="passion" onclick="speak(this)">🔊</span>
+        passion
+      </div>
+      <div class="meaning">n. 激情，热情</div>
+      <div class="example">
+        <span class="audio-btn audio-btn-sm" data-text="It's got depth, intelligence, and passion." onclick="speak(this)">🔊</span>
+        "It's got depth, intelligence, and passion."
+      </div>
+    </div>
+    <div class="vocab-card">
+      <div class="word">
+        <span class="audio-btn" data-text="idiot" onclick="speak(this)">🔊</span>
+        idiot
+      </div>
+      <div class="meaning">n. 白痴，笨蛋</div>
+      <div class="example">
+        <span class="audio-btn audio-btn-sm" data-text="He is an IDIOT!!!" onclick="speak(this)">🔊</span>
+        "He is an IDIOT!!!"
+      </div>
+    </div>
+    <div class="vocab-card">
+      <div class="word">
+        <span class="audio-btn" data-text="poster" onclick="speak(this)">🔊</span>
+        poster
+      </div>
+      <div class="meaning">n. 海报</div>
+      <div class="example">
+        <span class="audio-btn audio-btn-sm" data-text="Gimme that Poster!" onclick="speak(this)">🔊</span>
+        "Gimme that Poster!"
+      </div>
+    </div>
+  </div>
+
+  <!-- Phrases -->
+  <div class="section-title">
+    <span class="icon">🔤</span>
+    <h2>Phrases · 常用短语</h2>
+  </div>
+  <div class="phrases-list">
+    <div class="phrase-item">
+      <div class="phrase">
+        <span class="audio-btn" data-text="big-time" onclick="speak(this)">🔊</span>
+        big-time
+      </div>
+      <div class="meaning">一流的，顶级的</div>
+      <div class="example">
+        <span class="audio-btn audio-btn-sm" data-text="He's a big-time Hollywood Director." onclick="speak(this)">🔊</span>
+        "He's a big-time Hollywood Director."
+      </div>
+    </div>
+    <div class="phrase-item">
+      <div class="phrase">
+        <span class="audio-btn" data-text="give one more chance" onclick="speak(this)">🔊</span>
+        give one more chance
+      </div>
+      <div class="meaning">再给一次机会</div>
+      <div class="example">
+        <span class="audio-btn audio-btn-sm" data-text="OK! I'll give him one more chance!" onclick="speak(this)">🔊</span>
+        "OK! I'll give him one more chance!"
+      </div>
+    </div>
+    <div class="phrase-item">
+      <div class="phrase">
+        <span class="audio-btn" data-text="tummy rubs" onclick="speak(this)">🔊</span>
+        tummy rubs
+      </div>
+      <div class="meaning">揉肚子</div>
+      <div class="example">
+        <span class="audio-btn audio-btn-sm" data-text="I shall reward you with Tummy Rubs!" onclick="speak(this)">🔊</span>
+        "I shall reward you with Tummy Rubs!"
+      </div>
+    </div>
+    <div class="phrase-item">
+      <div class="phrase">
+        <span class="audio-btn" data-text="one more chance" onclick="speak(this)">🔊</span>
+        one more chance
+      </div>
+      <div class="meaning">再一次机会</div>
+      <div class="example">
+        <span class="audio-btn audio-btn-sm" data-text="I'll give him one more chance!" onclick="speak(this)">🔊</span>
+        "I'll give him one more chance!"
+      </div>
+    </div>
+  </div>
+
+  <!-- Sentences -->
+  <div class="section-title">
+    <span class="icon">💬</span>
+    <h2>Sentences · 经典例句</h2>
+  </div>
+  <table class="sentences-table">
+    <tr><td><div class="num">1</div></td><td>
+      <div class="eng"><span class="audio-btn" data-text="Dog Man should be here any minute." onclick="speak(this)">🔊</span> Dog Man should be here any minute.</div>
+      <div class="cn">Dog Man随时都会到。</div>
+    </td></tr>
+    <tr><td><div class="num">2</div></td><td>
+      <div class="eng"><span class="audio-btn" data-text="He's a maverick. He's the thinking man's Rin Tin Tin!" onclick="speak(this)">🔊</span> He's a maverick. He's the thinking man's Rin Tin Tin!</div>
+      <div class="cn">他是个特立独行的家伙。他是思想家的Rin Tin Tin！</div>
+    </td></tr>
+    <tr><td><div class="num">3</div></td><td>
+      <div class="eng"><span class="audio-btn" data-text="You shall be my bodyguard! And I shall reward you with Tummy Rubs!" onclick="speak(this)">🔊</span> You shall be my bodyguard! And I shall reward you with Tummy Rubs!</div>
+      <div class="cn">你来做我的保镖！我会奖励你揉肚子！</div>
+    </td></tr>
+    <tr><td><div class="num">4</div></td><td>
+      <div class="eng"><span class="audio-btn" data-text="OK! I'll give him one more chance!" onclick="speak(this)">🔊</span> OK! I'll give him one more chance!</div>
+      <div class="cn">好吧！我再给他一次机会！</div>
+    </td></tr>
+    <tr><td><div class="num">5</div></td><td>
+      <div class="eng"><span class="audio-btn" data-text="Don't Do it... Don't Do it! Good Doggy!!!" onclick="speak(this)">🔊</span> Don't Do it... Don't Do it! Good Doggy!!!</div>
+      <div class="cn">别做……别做！好狗狗！！！</div>
+    </td></tr>
+    <tr><td><div class="num">6</div></td><td>
+      <div class="eng"><span class="audio-btn" data-text="He is an IDIOT!!! But he's the best cop we've got!" onclick="speak(this)">🔊</span> He is an IDIOT!!! But he's the best cop we've got!</div>
+      <div class="cn">他是个白痴！！！但他是我们最好的警察！</div>
+    </td></tr>
+  </table>
+
+  <!-- Summary -->
+  <div class="summary-box">
+    <h3>🌟 📖 第2章 小结</h3>
+    <p>好莱坞导演Sam Hamilton来拍Dog Man电影！Yolay Caprese作为世界顶级特技演员加入。Dog Man成了Yolay的保镖，但总是搞砸事情。</p>
+    <div class="key-points">
+      <span>📝 10 个核心单词</span>
+      <span>🔤 4 个常用短语</span>
+      <span>💬 6 个经典例句</span>
+      <span>🎭 0 段经典对白</span>
+    </div>
+  </div>
+
+  <div class="page-nav">
+    <a href="../chapter01/index.html">◀ ① 第1章</a>
+    <a href="../chapter03/index.html">③ 第3章 ▶</a>
+  </div>
+
+</div>
+
+<div class="footer">
+  <p>📚 Dog Man: Dog Man and Cat Kid · 英文教学课件 | 使用 PaddleOCR 提取</p>
+</div>
+
+</body>
+</html>

@@ -1,0 +1,31 @@
+{
+  "chapter08": {
+    "title": "Chapter 8: Destroy All Weenies",
+    "pages": "147-170",
+    "vocabulary": [
+      { "word": "disaster", "meaning": "n. 灾难", "example": "\"I have HAD it with these Dog-Gone Disasters!\"" },
+      { "word": "ruined", "meaning": "adj. 毁灭的，破产的", "example": "\"I'm Ruined!\"" },
+      { "word": "organize", "meaning": "v. 组织", "example": "\"Soon, the Mecha-Weenies began to Organize!\"" },
+      { "word": "destroy", "meaning": "v. 摧毁，破坏", "example": "\"Destroy This City!\"" },
+      { "word": "correction", "meaning": "n. 纠正，更正", "example": "\"Correction: Thirty to Six!!!\"" },
+      { "word": "outnumbered", "meaning": "adj. 数量上占劣势的", "example": "\"You guys are outnumbered!\"" },
+      { "word": "superhero", "meaning": "n. 超级英雄", "example": "\"Make up a Superhero name!\"" },
+      { "word": "scary", "meaning": "adj. 吓人的", "example": "\"What's so scary about a purse???\"" },
+      { "word": "purse", "meaning": "n. 钱包，手提包", "example": "\"Bearer of the Purse!\"" }
+    ],
+    "phrases": [
+      { "phrase": "had it with", "meaning": "受够了", "example": "\"I have HAD it with these Dog-Gone Disasters!\"" },
+      { "phrase": "cutie pie", "meaning": "可爱的人", "example": "\"Oh, Look at the little cutie pies!\"" },
+      { "phrase": "make up a name", "meaning": "编一个名字", "example": "\"Make up a Superhero name!\"" },
+      { "phrase": "totally ripped", "meaning": "肌肉发达的", "example": "\"We're ToTally Ripped!\"" }
+    ],
+    "sentences": [
+      { "english": "I have HAD it with these Dog-Gone Disasters in this Dog-Gone Studio!!!", "chinese": "我受够了这个该死的工作室里的该死的灾难！！！" },
+      { "english": "How Could Things get Any Worse?", "chinese": "事情怎么能变得更糟呢？" },
+      { "english": "Listen up, bubs! Destroy This City!", "chinese": "听好了，小子们！摧毁这座城市！" },
+      { "english": "I think we're gonna have to fight these guys! But you can't eat 'em, Dog Man! They're Robots!", "chinese": "我想我们得跟这些家伙打一架！但你不能吃他们，狗警探！他们是机器人！" },
+      { "english": "Does anybody ELSE think I'm a dumb Superhero?", "chinese": "还有别人觉得我是个愚蠢的超级英雄吗？" },
+      { "english": "Correction: Thirty to Six!!!", "chinese": "更正：三十对六！！！" }
+    ]
+  }
+}

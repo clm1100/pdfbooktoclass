@@ -1,0 +1,110 @@
+{
+  "foreword": {
+    "title": "Fore-Foreword + Foreword: George and Harold's Recap",
+    "pages": "5-12",
+    "vocabulary": [
+      {
+        "word": "profundity",
+        "meaning": "n. 深奥，深刻",
+        "example": "\"Behind the Profundity\""
+      },
+      {
+        "word": "recap",
+        "meaning": "n./v. 回顾，概述",
+        "example": "\"a recap of our story thus far\""
+      },
+      {
+        "word": "mature",
+        "meaning": "adj. 成熟的",
+        "example": "\"We're 5th graders now, so we're totally mature.\""
+      },
+      {
+        "word": "merriment",
+        "meaning": "n. 欢乐，快乐",
+        "example": "\"Do you ever miss those childhood days of laughter and merriment?\""
+      },
+      {
+        "word": "callow",
+        "meaning": "adj. 年轻无经验的，稚嫩的",
+        "example": "\"We look back fondly upon our callow youths.\""
+      },
+      {
+        "word": "enlightenment",
+        "meaning": "n. 启迪，觉悟",
+        "example": "\"Enlightenment is not merely volition... but duty!\""
+      },
+      {
+        "word": "volition",
+        "meaning": "n. 意志力，自愿选择",
+        "example": "\"Enlightenment is not merely volition.\""
+      },
+      {
+        "word": "inspire",
+        "meaning": "v. 激励，启发",
+        "example": "\"It inspired us to write a new Dog Man novel!\""
+      },
+      {
+        "word": "sensation",
+        "meaning": "n. 轰动，感觉",
+        "example": "\"A new crime-fighting sensation was unleashed.\""
+      },
+      {
+        "word": "unleash",
+        "meaning": "v. 释放，发动",
+        "example": "\"A new crime-fighting sensation was unleashed.\""
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "look back fondly upon",
+        "meaning": "深情回顾",
+        "example": "\"We look back fondly upon our callow youths.\""
+      },
+      {
+        "phrase": "thus far",
+        "meaning": "到目前为止",
+        "example": "\"A recap of our story thus far.\""
+      },
+      {
+        "phrase": "once said",
+        "meaning": "曾经说过",
+        "example": "\"As a very wise man once said.\""
+      },
+      {
+        "phrase": "get ready for",
+        "meaning": "准备好",
+        "example": "\"Get ready for another epic tale!\""
+      }
+    ],
+    "sentences": [
+      {
+        "english": "People often ask us, 'Sirs, do you ever miss those childhood days of laughter and merriment?'",
+        "chinese": "人们经常问我们：'先生们，你们会怀念那些充满欢笑和快乐的童年时光吗？'"
+      },
+      {
+        "english": "Alas, while we look back fondly upon our callow youths... we know we can never return.",
+        "chinese": "唉，虽然我们深情回首我们稚嫩的青春……但我们知道我们再也回不去了。"
+      },
+      {
+        "english": "For we are too deep. And too mature.",
+        "chinese": "因为我们太深奥了。太成熟了。"
+      },
+      {
+        "english": "Enlightenment is not merely volition... but duty!",
+        "chinese": "启迪不仅仅是意志……更是责任！"
+      },
+      {
+        "english": "Anyhoo, we've been reading this really awesome book lately... and it inspired us to write a new Dog Man novel!",
+        "chinese": "总之，我们最近在读一本非常棒的书……它激励我们写了一本新的《Dog Man》小说！"
+      },
+      {
+        "english": "Get ready for another epic tale of glorious ginormity!",
+        "chinese": "准备好迎接另一个辉煌宏大的史诗故事吧！"
+      },
+      {
+        "english": "And soon, a new crime-fighting sensation was unleashed.",
+        "chinese": "很快，一个新的打击犯罪的轰动人物诞生了。"
+      }
+    ]
+  }
+}

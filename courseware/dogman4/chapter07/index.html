@@ -1,0 +1,278 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>📖 第7章 - A Buncha Stuff That Happened Next - Dog Man 4 英文教学课件</title>
+  <link rel="stylesheet" href="../style.css">
+  <style>
+    .dialogue-icon { color: var(--accent); }
+    .audio-btn {
+      cursor: pointer; display: inline-block;
+      font-size: 1.1rem; margin-right: 4px;
+      transition: transform 0.2s; user-select: none;
+      vertical-align: middle;
+    }
+    .audio-btn:hover { transform: scale(1.3); }
+    .audio-btn-sm { font-size: 0.85rem; }
+    .vocab-card .word .audio-btn { font-size: 1.3rem; }
+    .phrase-item .phrase .audio-btn { font-size: 1.2rem; }
+  </style>
+  <script>
+    function speak(el) {
+      if (window._utterance) { window.speechSynthesis.cancel(); }
+      let text = el.getAttribute('data-text') || el.textContent;
+      text = text.replace(/^["'"]|["'"]$/g, '');
+      window._utterance = new SpeechSynthesisUtterance(text);
+      window._utterance.lang = 'en-US';
+      window._utterance.rate = 0.85;
+      window.speechSynthesis.speak(window._utterance);
+    }
+  </script>
+</head>
+<body>
+
+<div class="top-bar">
+  <div class="logo"><span>🐱</span> Dog Man 4 英文课件</div>
+  <nav>
+    <a href="../../index.html" class="back-home">🏠 返回首页</a>
+    <a href="../chapter06/index.html">⑥ 第6章</a>
+    <a href="../chapter08/index.html">⑧ 第8章</a>
+  </nav>
+</div>
+
+<div class="container">
+
+  <div class="hero">
+    <div class="chapter-badge">📖 第7章</div>
+    <h1>A Buncha Stuff That Happened Next</h1>
+    <p class="subtitle">第7章 · 第113-146页</p>
+  </div>
+
+  <!-- Vocabulary -->
+  <div class="section-title">
+    <span class="icon">📝</span>
+    <h2>Vocabulary · 核心词汇</h2>
+  </div>
+  <div class="vocab-grid">
+    <div class="vocab-card">
+      <div class="word">
+        <span class="audio-btn" data-text="trap" onclick="speak(this)">🔊</span>
+        trap
+      </div>
+      <div class="meaning">n. 陷阱</div>
+      <div class="example">
+        <span class="audio-btn audio-btn-sm" data-text="I'm setting a trap!" onclick="speak(this)">🔊</span>
+        "I'm setting a trap!"
+      </div>
+    </div>
+    <div class="vocab-card">
+      <div class="word">
+        <span class="audio-btn" data-text="capture" onclick="speak(this)">🔊</span>
+        capture
+      </div>
+      <div class="meaning">v. 捕获</div>
+      <div class="example">
+        <span class="audio-btn audio-btn-sm" data-text="So we can capture Yolay Caprese in this Lasso!" onclick="speak(this)">🔊</span>
+        "So we can capture Yolay Caprese in this Lasso!"
+      </div>
+    </div>
+    <div class="vocab-card">
+      <div class="word">
+        <span class="audio-btn" data-text="kidnap" onclick="speak(this)">🔊</span>
+        kidnap
+      </div>
+      <div class="meaning">v. 绑架</div>
+      <div class="example">
+        <span class="audio-btn audio-btn-sm" data-text="So we can kidnap her!" onclick="speak(this)">🔊</span>
+        "So we can kidnap her!"
+      </div>
+    </div>
+    <div class="vocab-card">
+      <div class="word">
+        <span class="audio-btn" data-text="controller" onclick="speak(this)">🔊</span>
+        controller
+      </div>
+      <div class="meaning">n. 控制器</div>
+      <div class="example">
+        <span class="audio-btn audio-btn-sm" data-text="I lost the controller." onclick="speak(this)">🔊</span>
+        "I lost the controller."
+      </div>
+    </div>
+    <div class="vocab-card">
+      <div class="word">
+        <span class="audio-btn" data-text="survive" onclick="speak(this)">🔊</span>
+        survive
+      </div>
+      <div class="meaning">v. 生存</div>
+      <div class="example">
+        <span class="audio-btn audio-btn-sm" data-text="The only way to survive... is to be even More Rotten!" onclick="speak(this)">🔊</span>
+        "The only way to survive... is to be even More Rotten!"
+      </div>
+    </div>
+    <div class="vocab-card">
+      <div class="word">
+        <span class="audio-btn" data-text="rotten" onclick="speak(this)">🔊</span>
+        rotten
+      </div>
+      <div class="meaning">adj. 腐烂的，糟糕的</div>
+      <div class="example">
+        <span class="audio-btn audio-btn-sm" data-text="Be even more rotten!" onclick="speak(this)">🔊</span>
+        "Be even more rotten!"
+      </div>
+    </div>
+    <div class="vocab-card">
+      <div class="word">
+        <span class="audio-btn" data-text="unfair" onclick="speak(this)">🔊</span>
+        unfair
+      </div>
+      <div class="meaning">adj. 不公平的</div>
+      <div class="example">
+        <span class="audio-btn audio-btn-sm" data-text="More UNFAIR... AND MORE HORRIBLE!" onclick="speak(this)">🔊</span>
+        "More UNFAIR... AND MORE HORRIBLE!"
+      </div>
+    </div>
+    <div class="vocab-card">
+      <div class="word">
+        <span class="audio-btn" data-text="horrible" onclick="speak(this)">🔊</span>
+        horrible
+      </div>
+      <div class="meaning">adj. 可怕的</div>
+      <div class="example">
+        <span class="audio-btn audio-btn-sm" data-text="AND MORE HORRIBLE!" onclick="speak(this)">🔊</span>
+        "AND MORE HORRIBLE!"
+      </div>
+    </div>
+    <div class="vocab-card">
+      <div class="word">
+        <span class="audio-btn" data-text="motto" onclick="speak(this)">🔊</span>
+        motto
+      </div>
+      <div class="meaning">n. 座右铭</div>
+      <div class="example">
+        <span class="audio-btn audio-btn-sm" data-text="Check out our brand-new motto!" onclick="speak(this)">🔊</span>
+        "Check out our brand-new motto!"
+      </div>
+    </div>
+    <div class="vocab-card">
+      <div class="word">
+        <span class="audio-btn" data-text="obey" onclick="speak(this)">🔊</span>
+        obey
+      </div>
+      <div class="meaning">v. 服从</div>
+      <div class="example">
+        <span class="audio-btn audio-btn-sm" data-text="THOU SHALT OBEY!!!" onclick="speak(this)">🔊</span>
+        "THOU SHALT OBEY!!!"
+      </div>
+    </div>
+  </div>
+
+  <!-- Phrases -->
+  <div class="section-title">
+    <span class="icon">🔤</span>
+    <h2>Phrases · 常用短语</h2>
+  </div>
+  <div class="phrases-list">
+    <div class="phrase-item">
+      <div class="phrase">
+        <span class="audio-btn" data-text="figure out a plan" onclick="speak(this)">🔊</span>
+        figure out a plan
+      </div>
+      <div class="meaning">想出计划</div>
+      <div class="example">
+        <span class="audio-btn audio-btn-sm" data-text="I've finally figured out a plan to shut this movie DOWN!" onclick="speak(this)">🔊</span>
+        "I've finally figured out a plan to shut this movie DOWN!"
+      </div>
+    </div>
+    <div class="phrase-item">
+      <div class="phrase">
+        <span class="audio-btn" data-text="the world is not a nice place" onclick="speak(this)">🔊</span>
+        the world is not a nice place
+      </div>
+      <div class="meaning">世界不是一个美好地方</div>
+      <div class="example">
+        <span class="audio-btn audio-btn-sm" data-text="The world is NOT A Very Nice Place!!" onclick="speak(this)">🔊</span>
+        "The world is NOT A Very Nice Place!!"
+      </div>
+    </div>
+    <div class="phrase-item">
+      <div class="phrase">
+        <span class="audio-btn" data-text="brand-new" onclick="speak(this)">🔊</span>
+        brand-new
+      </div>
+      <div class="meaning">全新的</div>
+      <div class="example">
+        <span class="audio-btn audio-btn-sm" data-text="Check out our brand-new motto!" onclick="speak(this)">🔊</span>
+        "Check out our brand-new motto!"
+      </div>
+    </div>
+    <div class="phrase-item">
+      <div class="phrase">
+        <span class="audio-btn" data-text="shut down" onclick="speak(this)">🔊</span>
+        shut down
+      </div>
+      <div class="meaning">关闭，停掉</div>
+      <div class="example">
+        <span class="audio-btn audio-btn-sm" data-text="Shut this movie DOWN!" onclick="speak(this)">🔊</span>
+        "Shut this movie DOWN!"
+      </div>
+    </div>
+  </div>
+
+  <!-- Sentences -->
+  <div class="section-title">
+    <span class="icon">💬</span>
+    <h2>Sentences · 经典例句</h2>
+  </div>
+  <table class="sentences-table">
+    <tr><td><div class="num">1</div></td><td>
+      <div class="eng"><span class="audio-btn" data-text="Don't call me 'kid.' Call me 'Cat Kid.'" onclick="speak(this)">🔊</span> Don't call me 'kid.' Call me 'Cat Kid.'</div>
+      <div class="cn">不要叫我'孩子'。叫我'猫小子'。</div>
+    </td></tr>
+    <tr><td><div class="num">2</div></td><td>
+      <div class="eng"><span class="audio-btn" data-text="I've finally figured out a plan to shut this movie DOWN!!!" onclick="speak(this)">🔊</span> I've finally figured out a plan to shut this movie DOWN!!!</div>
+      <div class="cn">我终于想出了一个让这部电影停拍的方案！！！</div>
+    </td></tr>
+    <tr><td><div class="num">3</div></td><td>
+      <div class="eng"><span class="audio-btn" data-text="The only way to survive... is to be even More Rotten... MORE UNFAIR... AND MORE HORRIBLE!" onclick="speak(this)">🔊</span> The only way to survive... is to be even More Rotten... MORE UNFAIR... AND MORE HORRIBLE!</div>
+      <div class="cn">唯一的生存之道……就是更堕落……更不公平……更可怕！</div>
+    </td></tr>
+    <tr><td><div class="num">4</div></td><td>
+      <div class="eng"><span class="audio-btn" data-text="Thou Shalt Obey! Thou Shalt Follow Thy Destiny!" onclick="speak(this)">🔊</span> Thou Shalt Obey! Thou Shalt Follow Thy Destiny!</div>
+      <div class="cn">汝当服从！汝当遵从你的命运！</div>
+    </td></tr>
+    <tr><td><div class="num">5</div></td><td>
+      <div class="eng"><span class="audio-btn" data-text="How could things get any Worse?" onclick="speak(this)">🔊</span> How could things get any Worse?</div>
+      <div class="cn">事情怎么能变得更糟呢？</div>
+    </td></tr>
+    <tr><td><div class="num">6</div></td><td>
+      <div class="eng"><span class="audio-btn" data-text="Cat Kid--- You Saved US !!!!!!!" onclick="speak(this)">🔊</span> Cat Kid--- You Saved US !!!!!!!</div>
+      <div class="cn">猫小子——你救了我们！！！！！！</div>
+    </td></tr>
+  </table>
+
+  <!-- Summary -->
+  <div class="summary-box">
+    <h3>🌟 📖 第7章 小结</h3>
+    <p>Cat Kid自称"Cat Kid"！他设下圈套绑架了Yolay。机器人热狗控制器丢失，片场一片混乱。Cat Kid内心的善恶斗争开始了！</p>
+    <div class="key-points">
+      <span>📝 10 个核心单词</span>
+      <span>🔤 4 个常用短语</span>
+      <span>💬 6 个经典例句</span>
+      <span>🎭 0 段经典对白</span>
+    </div>
+  </div>
+
+  <div class="page-nav">
+    <a href="../chapter06/index.html">◀ ⑥ 第6章</a>
+    <a href="../chapter08/index.html">⑧ 第8章 ▶</a>
+  </div>
+
+</div>
+
+<div class="footer">
+  <p>📚 Dog Man: Dog Man and Cat Kid · 英文教学课件 | 使用 PaddleOCR 提取</p>
+</div>
+
+</body>
+</html>

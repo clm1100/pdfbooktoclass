@@ -37,3 +37,5 @@ toc_enhanced.png
 
 # Python脚本工具（已执行过的临时脚本可保留目录本身，但缓存忽略）
 # 但注意：核心脚本和配置要保留
+
+# System/agent skill directories.minimax/.claude/.agents/

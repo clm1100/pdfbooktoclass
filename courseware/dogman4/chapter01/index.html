@@ -1,0 +1,337 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>📖 第1章 - The Kitty Sitter - Dog Man 4 英文教学课件</title>
+  <link rel="stylesheet" href="../style.css">
+  <style>
+    .dialogue-icon { color: var(--accent); }
+    .audio-btn {
+      cursor: pointer; display: inline-block;
+      font-size: 1.1rem; margin-right: 4px;
+      transition: transform 0.2s; user-select: none;
+      vertical-align: middle;
+    }
+    .audio-btn:hover { transform: scale(1.3); }
+    .audio-btn-sm { font-size: 0.85rem; }
+    .vocab-card .word .audio-btn { font-size: 1.3rem; }
+    .phrase-item .phrase .audio-btn { font-size: 1.2rem; }
+  </style>
+  <script>
+    function speak(el) {
+      if (window._utterance) { window.speechSynthesis.cancel(); }
+      let text = el.getAttribute('data-text') || el.textContent;
+      text = text.replace(/^["'"]|["'"]$/g, '');
+      window._utterance = new SpeechSynthesisUtterance(text);
+      window._utterance.lang = 'en-US';
+      window._utterance.rate = 0.85;
+      window.speechSynthesis.speak(window._utterance);
+    }
+  </script>
+</head>
+<body>
+
+<div class="top-bar">
+  <div class="logo"><span>🐱</span> Dog Man 4 英文课件</div>
+  <nav>
+    <a href="../../index.html" class="back-home">🏠 返回首页</a>
+    <a href="../foreword/index.html">📖 前言</a>
+    <a href="../chapter02/index.html">② 第2章</a>
+  </nav>
+</div>
+
+<div class="container">
+
+  <div class="hero">
+    <div class="chapter-badge">📖 第1章</div>
+    <h1>The Kitty Sitter</h1>
+    <p class="subtitle">第1章 · 第13-28页</p>
+  </div>
+
+  <!-- Vocabulary -->
+  <div class="section-title">
+    <span class="icon">📝</span>
+    <h2>Vocabulary · 核心词汇</h2>
+  </div>
+  <div class="vocab-grid">
+    <div class="vocab-card">
+      <div class="word">
+        <span class="audio-btn" data-text="sitter" onclick="speak(this)">🔊</span>
+        sitter
+      </div>
+      <div class="meaning">n. 临时照顾者</div>
+      <div class="example">
+        <span class="audio-btn audio-btn-sm" data-text="Chapter 1: The Kitty Sitter" onclick="speak(this)">🔊</span>
+        "Chapter 1: The Kitty Sitter"
+      </div>
+    </div>
+    <div class="vocab-card">
+      <div class="word">
+        <span class="audio-btn" data-text="delivery" onclick="speak(this)">🔊</span>
+        delivery
+      </div>
+      <div class="meaning">n. 递送，交付</div>
+      <div class="example">
+        <span class="audio-btn audio-btn-sm" data-text="Special Delivery for Chief!" onclick="speak(this)">🔊</span>
+        "Special Delivery for Chief!"
+      </div>
+    </div>
+    <div class="vocab-card">
+      <div class="word">
+        <span class="audio-btn" data-text="introduce" onclick="speak(this)">🔊</span>
+        introduce
+      </div>
+      <div class="meaning">v. 介绍</div>
+      <div class="example">
+        <span class="audio-btn audio-btn-sm" data-text="Please allow me to introduce myself." onclick="speak(this)">🔊</span>
+        "Please allow me to introduce myself."
+      </div>
+    </div>
+    <div class="vocab-card">
+      <div class="word">
+        <span class="audio-btn" data-text="specialize" onclick="speak(this)">🔊</span>
+        specialize
+      </div>
+      <div class="meaning">v. 专攻，专门从事</div>
+      <div class="example">
+        <span class="audio-btn audio-btn-sm" data-text="I specialize in cat-sitting..." onclick="speak(this)">🔊</span>
+        "I specialize in cat-sitting..."
+      </div>
+    </div>
+    <div class="vocab-card">
+      <div class="word">
+        <span class="audio-btn" data-text="resume" onclick="speak(this)">🔊</span>
+        resume
+      </div>
+      <div class="meaning">n. 简历</div>
+      <div class="example">
+        <span class="audio-btn audio-btn-sm" data-text="Here's my card... and my impressive list of references." onclick="speak(this)">🔊</span>
+        "Here's my card... and my impressive list of references."
+      </div>
+    </div>
+    <div class="vocab-card">
+      <div class="word">
+        <span class="audio-btn" data-text="reference" onclick="speak(this)">🔊</span>
+        reference
+      </div>
+      <div class="meaning">n. 推荐信；参考</div>
+      <div class="example">
+        <span class="audio-btn audio-btn-sm" data-text="My impressive list of references." onclick="speak(this)">🔊</span>
+        "My impressive list of references."
+      </div>
+    </div>
+    <div class="vocab-card">
+      <div class="word">
+        <span class="audio-btn" data-text="professional" onclick="speak(this)">🔊</span>
+        professional
+      </div>
+      <div class="meaning">adj. 专业的，职业的</div>
+      <div class="example">
+        <span class="audio-btn audio-btn-sm" data-text="I'm a professional governess!" onclick="speak(this)">🔊</span>
+        "I'm a professional governess!"
+      </div>
+    </div>
+    <div class="vocab-card">
+      <div class="word">
+        <span class="audio-btn" data-text="governess" onclick="speak(this)">🔊</span>
+        governess
+      </div>
+      <div class="meaning">n. 家庭女教师</div>
+      <div class="example">
+        <span class="audio-btn audio-btn-sm" data-text="I'm a professional governess!" onclick="speak(this)">🔊</span>
+        "I'm a professional governess!"
+      </div>
+    </div>
+    <div class="vocab-card">
+      <div class="word">
+        <span class="audio-btn" data-text="accent" onclick="speak(this)">🔊</span>
+        accent
+      </div>
+      <div class="meaning">n. 口音</div>
+      <div class="example">
+        <span class="audio-btn audio-btn-sm" data-text="I've got a British accent and everything!" onclick="speak(this)">🔊</span>
+        "I've got a British accent and everything!"
+      </div>
+    </div>
+    <div class="vocab-card">
+      <div class="word">
+        <span class="audio-btn" data-text="vise" onclick="speak(this)">🔊</span>
+        vise
+      </div>
+      <div class="meaning">n. 台钳，老虎钳</div>
+      <div class="example">
+        <span class="audio-btn audio-btn-sm" data-text="Can you hand me the vise grip?" onclick="speak(this)">🔊</span>
+        "Can you hand me the vise grip?"
+      </div>
+    </div>
+    <div class="vocab-card">
+      <div class="word">
+        <span class="audio-btn" data-text="solar" onclick="speak(this)">🔊</span>
+        solar
+      </div>
+      <div class="meaning">adj. 太阳的</div>
+      <div class="example">
+        <span class="audio-btn audio-btn-sm" data-text="Did you add Solar panels?" onclick="speak(this)">🔊</span>
+        "Did you add Solar panels?"
+      </div>
+    </div>
+    <div class="vocab-card">
+      <div class="word">
+        <span class="audio-btn" data-text="panel" onclick="speak(this)">🔊</span>
+        panel
+      </div>
+      <div class="meaning">n. 面板</div>
+      <div class="example">
+        <span class="audio-btn audio-btn-sm" data-text="Solar panels! Wow! You can't even see 'em!" onclick="speak(this)">🔊</span>
+        "Solar panels! Wow! You can't even see 'em!"
+      </div>
+    </div>
+    <div class="vocab-card">
+      <div class="word">
+        <span class="audio-btn" data-text="missile" onclick="speak(this)">🔊</span>
+        missile
+      </div>
+      <div class="meaning">n. 导弹</div>
+      <div class="example">
+        <span class="audio-btn audio-btn-sm" data-text="Where Are All the Missiles?" onclick="speak(this)">🔊</span>
+        "Where Are All the Missiles?"
+      </div>
+    </div>
+    <div class="vocab-card">
+      <div class="word">
+        <span class="audio-btn" data-text="obedience" onclick="speak(this)">🔊</span>
+        obedience
+      </div>
+      <div class="meaning">n. 服从，顺从</div>
+      <div class="example">
+        <span class="audio-btn audio-btn-sm" data-text="Obedience does NOT equal Friendship!!!" onclick="speak(this)">🔊</span>
+        "Obedience does NOT equal Friendship!!!"
+      </div>
+    </div>
+  </div>
+
+  <!-- Phrases -->
+  <div class="section-title">
+    <span class="icon">🔤</span>
+    <h2>Phrases · 常用短语</h2>
+  </div>
+  <div class="phrases-list">
+    <div class="phrase-item">
+      <div class="phrase">
+        <span class="audio-btn" data-text="special delivery" onclick="speak(this)">🔊</span>
+        special delivery
+      </div>
+      <div class="meaning">专递，特别送达</div>
+      <div class="example">
+        <span class="audio-btn audio-btn-sm" data-text="Special Delivery for Chief!" onclick="speak(this)">🔊</span>
+        "Special Delivery for Chief!"
+      </div>
+    </div>
+    <div class="phrase-item">
+      <div class="phrase">
+        <span class="audio-btn" data-text="allow me to" onclick="speak(this)">🔊</span>
+        allow me to
+      </div>
+      <div class="meaning">请允许我……</div>
+      <div class="example">
+        <span class="audio-btn audio-btn-sm" data-text="Please allow me to introduce myself." onclick="speak(this)">🔊</span>
+        "Please allow me to introduce myself."
+      </div>
+    </div>
+    <div class="phrase-item">
+      <div class="phrase">
+        <span class="audio-btn" data-text="specialize in" onclick="speak(this)">🔊</span>
+        specialize in
+      </div>
+      <div class="meaning">专攻于</div>
+      <div class="example">
+        <span class="audio-btn audio-btn-sm" data-text="I specialize in cat-sitting..." onclick="speak(this)">🔊</span>
+        "I specialize in cat-sitting..."
+      </div>
+    </div>
+    <div class="phrase-item">
+      <div class="phrase">
+        <span class="audio-btn" data-text="British accent" onclick="speak(this)">🔊</span>
+        british accent
+      </div>
+      <div class="meaning">英国口音</div>
+      <div class="example">
+        <span class="audio-btn audio-btn-sm" data-text="I've got a British accent and everything!" onclick="speak(this)">🔊</span>
+        "I've got a British accent and everything!"
+      </div>
+    </div>
+    <div class="phrase-item">
+      <div class="phrase">
+        <span class="audio-btn" data-text="solar panel" onclick="speak(this)">🔊</span>
+        solar panel
+      </div>
+      <div class="meaning">太阳能板</div>
+      <div class="example">
+        <span class="audio-btn audio-btn-sm" data-text="Did you add Solar panels?" onclick="speak(this)">🔊</span>
+        "Did you add Solar panels?"
+      </div>
+    </div>
+  </div>
+
+  <!-- Sentences -->
+  <div class="section-title">
+    <span class="icon">💬</span>
+    <h2>Sentences · 经典例句</h2>
+  </div>
+  <table class="sentences-table">
+    <tr><td><div class="num">1</div></td><td>
+      <div class="eng"><span class="audio-btn" data-text="Special Delivery for Chief!!!" onclick="speak(this)">🔊</span> Special Delivery for Chief!!!</div>
+      <div class="cn">局长的专递！！！</div>
+    </td></tr>
+    <tr><td><div class="num">2</div></td><td>
+      <div class="eng"><span class="audio-btn" data-text="Please allow me to introduce myself." onclick="speak(this)">🔊</span> Please allow me to introduce myself.</div>
+      <div class="cn">请允许我做一下自我介绍。</div>
+    </td></tr>
+    <tr><td><div class="num">3</div></td><td>
+      <div class="eng"><span class="audio-btn" data-text="I'm a professional governess! I've got a British accent and everything!" onclick="speak(this)">🔊</span> I'm a professional governess! I've got a British accent and everything!</div>
+      <div class="cn">我是一名专业的家庭教师！我还有英国口音，什么都有！</div>
+    </td></tr>
+    <tr><td><div class="num">4</div></td><td>
+      <div class="eng"><span class="audio-btn" data-text="I specialize in cat-sitting... and I can start today!" onclick="speak(this)">🔊</span> I specialize in cat-sitting... and I can start today!</div>
+      <div class="cn">我专攻猫咪看护……我今天就可以开始！</div>
+    </td></tr>
+    <tr><td><div class="num">5</div></td><td>
+      <div class="eng"><span class="audio-btn" data-text="Obedience does NOT equal Friendship!!!" onclick="speak(this)">🔊</span> Obedience does NOT equal Friendship!!!</div>
+      <div class="cn">服从并不等于友谊！！！</div>
+    </td></tr>
+    <tr><td><div class="num">6</div></td><td>
+      <div class="eng"><span class="audio-btn" data-text="He's still my friend! First you give him SOLAR PANELS!" onclick="speak(this)">🔊</span> He's still my friend! First you give him SOLAR PANELS!</div>
+      <div class="cn">他仍然是我的朋友！首先你给他装太阳能板！</div>
+    </td></tr>
+    <tr><td><div class="num">7</div></td><td>
+      <div class="eng"><span class="audio-btn" data-text="How does he get any power at night? He doesn't. He sleeps at night just like me!" onclick="speak(this)">🔊</span> How does he get any power at night? He doesn't. He sleeps at night just like me!</div>
+      <div class="cn">他晚上怎么充电？他不充。他晚上睡觉，跟我一样！</div>
+    </td></tr>
+  </table>
+
+  <!-- Summary -->
+  <div class="summary-box">
+    <h3>🌟 📖 第1章 小结</h3>
+    <p>局长收到神秘婴儿看护！"SuspicionfLame"女士自称顶级猫咪保姆。Petey努力修理80-HD机器人。Li'l Petey有了新家！</p>
+    <div class="key-points">
+      <span>📝 14 个核心单词</span>
+      <span>🔤 5 个常用短语</span>
+      <span>💬 7 个经典例句</span>
+      <span>🎭 0 段经典对白</span>
+    </div>
+  </div>
+
+  <div class="page-nav">
+    <a href="../foreword/index.html">◀ 📖 前言</a>
+    <a href="../chapter02/index.html">② 第2章 ▶</a>
+  </div>
+
+</div>
+
+<div class="footer">
+  <p>📚 Dog Man: Dog Man and Cat Kid · 英文教学课件 | 使用 PaddleOCR 提取</p>
+</div>
+
+</body>
+</html>

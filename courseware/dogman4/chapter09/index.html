@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>📖 第9章 - Cannery Grow - Dog Man 4 英文教学课件</title>
+  <link rel="stylesheet" href="../style.css">
+  <style>
+    .dialogue-icon { color: var(--accent); }
+    .audio-btn {
+      cursor: pointer; display: inline-block;
+      font-size: 1.1rem; margin-right: 4px;
+      transition: transform 0.2s; user-select: none;
+      vertical-align: middle;
+    }
+    .audio-btn:hover { transform: scale(1.3); }
+    .audio-btn-sm { font-size: 0.85rem; }
+    .vocab-card .word .audio-btn { font-size: 1.3rem; }
+    .phrase-item .phrase .audio-btn { font-size: 1.2rem; }
+  </style>
+  <script>
+    function speak(el) {
+      if (window._utterance) { window.speechSynthesis.cancel(); }
+      let text = el.getAttribute('data-text') || el.textContent;
+      text = text.replace(/^["'"]|["'"]$/g, '');
+      window._utterance = new SpeechSynthesisUtterance(text);
+      window._utterance.lang = 'en-US';
+      window._utterance.rate = 0.85;
+      window.speechSynthesis.speak(window._utterance);
+    }
+  </script>
+</head>
+<body>
+
+<div class="top-bar">
+  <div class="logo"><span>🐱</span> Dog Man 4 英文课件</div>
+  <nav>
+    <a href="../../index.html" class="back-home">🏠 返回首页</a>
+    <a href="../chapter08/index.html">⑧ 第8章</a>
+    <a href="../chapter10/index.html">⑩ 第10章</a>
+  </nav>
+</div>
+
+<div class="container">
+
+  <div class="hero">
+    <div class="chapter-badge">📖 第9章</div>
+    <h1>Cannery Grow</h1>
+    <p class="subtitle">第9章 · 第171-182页</p>
+  </div>
+
+  <!-- Vocabulary -->
+  <div class="section-title">
+    <span class="icon">📝</span>
+    <h2>Vocabulary · 核心词汇</h2>
+  </div>
+  <div class="vocab-grid">
+    <div class="vocab-card">
+      <div class="word">
+        <span class="audio-btn" data-text="growth" onclick="speak(this)">🔊</span>
+        growth
+      </div>
+      <div class="meaning">n. 生长，成长</div>
+      <div class="example">
+        <span class="audio-btn audio-btn-sm" data-text="I need a Super Growth Formula!" onclick="speak(this)">🔊</span>
+        "I need a Super Growth Formula!"
+      </div>
+    </div>
+    <div class="vocab-card">
+      <div class="word">
+        <span class="audio-btn" data-text="formula" onclick="speak(this)">🔊</span>
+        formula
+      </div>
+      <div class="meaning">n. 配方，公式</div>
+      <div class="example">
+        <span class="audio-btn audio-btn-sm" data-text="A Super Growth Formula!" onclick="speak(this)">🔊</span>
+        "A Super Growth Formula!"
+      </div>
+    </div>
+    <div class="vocab-card">
+      <div class="word">
+        <span class="audio-btn" data-text="convenient" onclick="speak(this)">🔊</span>
+        convenient
+      </div>
+      <div class="meaning">adj. 方便的</div>
+      <div class="example">
+        <span class="audio-btn audio-btn-sm" data-text="Something Convenient!" onclick="speak(this)">🔊</span>
+        "Something Convenient!"
+      </div>
+    </div>
+    <div class="vocab-card">
+      <div class="word">
+        <span class="audio-btn" data-text="aerosol" onclick="speak(this)">🔊</span>
+        aerosol
+      </div>
+      <div class="meaning">n. 喷雾，气溶胶</div>
+      <div class="example">
+        <span class="audio-btn audio-btn-sm" data-text="Preferably a non-aerosol Spray!!!" onclick="speak(this)">🔊</span>
+        "Preferably a non-aerosol Spray!!!"
+      </div>
+    </div>
+    <div class="vocab-card">
+      <div class="word">
+        <span class="audio-btn" data-text="spray" onclick="speak(this)">🔊</span>
+        spray
+      </div>
+      <div class="meaning">n./v. 喷，喷雾</div>
+      <div class="example">
+        <span class="audio-btn audio-btn-sm" data-text="A non-aerosol Spray!!!" onclick="speak(this)">🔊</span>
+        "A non-aerosol Spray!!!"
+      </div>
+    </div>
+    <div class="vocab-card">
+      <div class="word">
+        <span class="audio-btn" data-text="count" onclick="speak(this)">🔊</span>
+        count
+      </div>
+      <div class="meaning">v. 数数，计数</div>
+      <div class="example">
+        <span class="audio-btn audio-btn-sm" data-text="You just made me Lose count!" onclick="speak(this)">🔊</span>
+        "You just made me Lose count!"
+      </div>
+    </div>
+    <div class="vocab-card">
+      <div class="word">
+        <span class="audio-btn" data-text="nicely" onclick="speak(this)">🔊</span>
+        nicely
+      </div>
+      <div class="meaning">adv. 有礼貌地，和蔼地</div>
+      <div class="example">
+        <span class="audio-btn audio-btn-sm" data-text="ALL YA HAD TO DO WAS ASK NICELY!!!" onclick="speak(this)">🔊</span>
+        "ALL YA HAD TO DO WAS ASK NICELY!!!"
+      </div>
+    </div>
+    <div class="vocab-card">
+      <div class="word">
+        <span class="audio-btn" data-text="feelings" onclick="speak(this)">🔊</span>
+        feelings
+      </div>
+      <div class="meaning">n. 感情，感受</div>
+      <div class="example">
+        <span class="audio-btn audio-btn-sm" data-text="I HAVE FEELINGS YA KNOW!!!" onclick="speak(this)">🔊</span>
+        "I HAVE FEELINGS YA KNOW!!!"
+      </div>
+    </div>
+  </div>
+
+  <!-- Phrases -->
+  <div class="section-title">
+    <span class="icon">🔤</span>
+    <h2>Phrases · 常用短语</h2>
+  </div>
+  <div class="phrases-list">
+    <div class="phrase-item">
+      <div class="phrase">
+        <span class="audio-btn" data-text="give up" onclick="speak(this)">🔊</span>
+        give up
+      </div>
+      <div class="meaning">放弃</div>
+      <div class="example">
+        <span class="audio-btn audio-btn-sm" data-text="But I'm NOT Giving up!" onclick="speak(this)">🔊</span>
+        "But I'm NOT Giving up!"
+      </div>
+    </div>
+    <div class="phrase-item">
+      <div class="phrase">
+        <span class="audio-btn" data-text="lose count" onclick="speak(this)">🔊</span>
+        lose count
+      </div>
+      <div class="meaning">数不清，数乱</div>
+      <div class="example">
+        <span class="audio-btn audio-btn-sm" data-text="You just made me Lose count!" onclick="speak(this)">🔊</span>
+        "You just made me Lose count!"
+      </div>
+    </div>
+    <div class="phrase-item">
+      <div class="phrase">
+        <span class="audio-btn" data-text="start all over" onclick="speak(this)">🔊</span>
+        start all over
+      </div>
+      <div class="meaning">重新开始</div>
+      <div class="example">
+        <span class="audio-btn audio-btn-sm" data-text="Now I have to start all over!!!" onclick="speak(this)">🔊</span>
+        "Now I have to start all over!!!"
+      </div>
+    </div>
+    <div class="phrase-item">
+      <div class="phrase">
+        <span class="audio-btn" data-text="frequent buyer's card" onclick="speak(this)">🔊</span>
+        frequent buyer's card
+      </div>
+      <div class="meaning">会员卡</div>
+      <div class="example">
+        <span class="audio-btn audio-btn-sm" data-text="Do you have a Cannery Grow Frequent Buyer's Card?" onclick="speak(this)">🔊</span>
+        "Do you have a Cannery Grow Frequent Buyer's Card?"
+      </div>
+    </div>
+  </div>
+
+  <!-- Sentences -->
+  <div class="section-title">
+    <span class="icon">💬</span>
+    <h2>Sentences · 经典例句</h2>
+  </div>
+  <table class="sentences-table">
+    <tr><td><div class="num">1</div></td><td>
+      <div class="eng"><span class="audio-btn" data-text="I've got one Final Plan! If only I could make him bigger!" onclick="speak(this)">🔊</span> I've got one Final Plan! If only I could make him bigger!</div>
+      <div class="cn">我有一个最终计划！要是我能把他变大就好了！</div>
+    </td></tr>
+    <tr><td><div class="num">2</div></td><td>
+      <div class="eng"><span class="audio-btn" data-text="ALL YA HAD TO DO WAS ASK NICELY!!! I HAVE FEELINGS YA KNOW!!!" onclick="speak(this)">🔊</span> ALL YA HAD TO DO WAS ASK NICELY!!! I HAVE FEELINGS YA KNOW!!!</div>
+      <div class="cn">你只需要有礼貌地请求！！！我也有感情你知道吗！！！</div>
+    </td></tr>
+    <tr><td><div class="num">3</div></td><td>
+      <div class="eng"><span class="audio-btn" data-text="I'm sorry. You're right! I'LL ask nicely, ok?" onclick="speak(this)">🔊</span> I'm sorry. You're right! I'LL ask nicely, ok?</div>
+      <div class="cn">对不起。你说得对！我会好好问的，好吗？</div>
+    </td></tr>
+    <tr><td><div class="num">4</div></td><td>
+      <div class="eng"><span class="audio-btn" data-text="May I Please buy a can of Cannery Grow?" onclick="speak(this)">🔊</span> May I Please buy a can of Cannery Grow?</div>
+      <div class="cn">请问我可以买一罐罐头生长喷雾吗？</div>
+    </td></tr>
+    <tr><td><div class="num">5</div></td><td>
+      <div class="eng"><span class="audio-btn" data-text="I'm TAKING This!!! Oh yeah? Well I'm Callin' 9-1-1!" onclick="speak(this)">🔊</span> I'm TAKING This!!! Oh yeah? Well I'm Callin' 9-1-1!</div>
+      <div class="cn">我要拿走这个！！！哦是吗？那我打911！</div>
+    </td></tr>
+    <tr><td><div class="num">6</div></td><td>
+      <div class="eng"><span class="audio-btn" data-text="Let's see now... uh..." onclick="speak(this)">🔊</span> Let's see now... uh...</div>
+      <div class="cn">让我想想……呃……</div>
+    </td></tr>
+  </table>
+
+  <!-- Summary -->
+  <div class="summary-box">
+    <h3>🌟 📖 第9章 小结</h3>
+    <p>Petey想要超级生长喷雾让怪物变大。他去Cannery Grow商店购买，却被店员的各种会员卡问题折磨得抓狂！</p>
+    <div class="key-points">
+      <span>📝 8 个核心单词</span>
+      <span>🔤 4 个常用短语</span>
+      <span>💬 6 个经典例句</span>
+      <span>🎭 0 段经典对白</span>
+    </div>
+  </div>
+
+  <div class="page-nav">
+    <a href="../chapter08/index.html">◀ ⑧ 第8章</a>
+    <a href="../chapter10/index.html">⑩ 第10章 ▶</a>
+  </div>
+
+</div>
+
+<div class="footer">
+  <p>📚 Dog Man: Dog Man and Cat Kid · 英文教学课件 | 使用 PaddleOCR 提取</p>
+</div>
+
+</body>
+</html>

@@ -1,0 +1,38 @@
+{
+  "chapter01": {
+    "title": "Chapter 1: The Kitty Sitter",
+    "pages": "13-28",
+    "vocabulary": [
+      { "word": "sitter", "meaning": "n. 临时照顾者", "example": "\"Chapter 1: The Kitty Sitter\"" },
+      { "word": "delivery", "meaning": "n. 递送，交付", "example": "\"Special Delivery for Chief!\"" },
+      { "word": "introduce", "meaning": "v. 介绍", "example": "\"Please allow me to introduce myself.\"" },
+      { "word": "specialize", "meaning": "v. 专攻，专门从事", "example": "\"I specialize in cat-sitting...\"" },
+      { "word": "resume", "meaning": "n. 简历", "example": "\"Here's my card... and my impressive list of references.\"" },
+      { "word": "reference", "meaning": "n. 推荐信；参考", "example": "\"My impressive list of references.\"" },
+      { "word": "professional", "meaning": "adj. 专业的，职业的", "example": "\"I'm a professional governess!\"" },
+      { "word": "governess", "meaning": "n. 家庭女教师", "example": "\"I'm a professional governess!\"" },
+      { "word": "accent", "meaning": "n. 口音", "example": "\"I've got a British accent and everything!\"" },
+      { "word": "vise", "meaning": "n. 台钳，老虎钳", "example": "\"Can you hand me the vise grip?\"" },
+      { "word": "solar", "meaning": "adj. 太阳的", "example": "\"Did you add Solar panels?\"" },
+      { "word": "panel", "meaning": "n. 面板", "example": "\"Solar panels! Wow! You can't even see 'em!\"" },
+      { "word": "missile", "meaning": "n. 导弹", "example": "\"Where Are All the Missiles?\"" },
+      { "word": "obedience", "meaning": "n. 服从，顺从", "example": "\"Obedience does NOT equal Friendship!!!\"" }
+    ],
+    "phrases": [
+      { "phrase": "special delivery", "meaning": "专递，特别送达", "example": "\"Special Delivery for Chief!\"" },
+      { "phrase": "allow me to", "meaning": "请允许我……", "example": "\"Please allow me to introduce myself.\"" },
+      { "phrase": "specialize in", "meaning": "专攻于", "example": "\"I specialize in cat-sitting...\"" },
+      { "phrase": "British accent", "meaning": "英国口音", "example": "\"I've got a British accent and everything!\"" },
+      { "phrase": "solar panel", "meaning": "太阳能板", "example": "\"Did you add Solar panels?\"" }
+    ],
+    "sentences": [
+      { "english": "Special Delivery for Chief!!!", "chinese": "局长的专递！！！" },
+      { "english": "Please allow me to introduce myself.", "chinese": "请允许我做一下自我介绍。" },
+      { "english": "I'm a professional governess! I've got a British accent and everything!", "chinese": "我是一名专业的家庭教师！我还有英国口音，什么都有！" },
+      { "english": "I specialize in cat-sitting... and I can start today!", "chinese": "我专攻猫咪看护……我今天就可以开始！" },
+      { "english": "Obedience does NOT equal Friendship!!!", "chinese": "服从并不等于友谊！！！" },
+      { "english": "He's still my friend! First you give him SOLAR PANELS!", "chinese": "他仍然是我的朋友！首先你给他装太阳能板！" },
+      { "english": "How does he get any power at night? He doesn't. He sleeps at night just like me!", "chinese": "他晚上怎么充电？他不充。他晚上睡觉，跟我一样！" }
+    ]
+  }
+}
