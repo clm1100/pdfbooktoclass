@@ -3,108 +3,40 @@
     "title": "Chapter 4: The Big Robbery",
     "pages": "53-64",
     "vocabulary": [
-      {
-        "word": "robbery",
-        "meaning": "n. 抢劫，盗窃",
-        "example": "\"There's been a pet store robbery!\""
-      },
-      {
-        "word": "horrible",
-        "meaning": "adj. 可怕的",
-        "example": "\"Oh, Dog Man, it was horrible!!!\""
-      },
-      {
-        "word": "mysterious",
-        "meaning": "adj. 神秘的",
-        "example": "\"a mysterious stranger barged in and tied us up!\""
-      },
-      {
-        "word": "stranger",
-        "meaning": "n. 陌生人",
-        "example": "\"a mysterious stranger barged in\""
-      },
-      {
-        "word": "fortunately",
-        "meaning": "adv. 幸运的是",
-        "example": "\"Fortunately, Zuzu chewed through one of my ropes.\""
-      },
-      {
-        "word": "snap",
-        "meaning": "v. 拍(照)，突然折断",
-        "example": "\"I snapped a picture of him on my phone!\""
-      },
-      {
-        "word": "barge in",
-        "meaning": "v. 闯入，冲进来",
-        "example": "\"a mysterious stranger barged in\""
-      }
+      {"word": "robbery", "meaning": "n. 抢劫，盗窃", "example": "\"There's been a pet store robbery!\""},
+      {"word": "horrible", "meaning": "adj. 可怕的，糟糕的", "example": "\"Oh, Dog Man, it was horrible!!!\""},
+      {"word": "mysterious", "meaning": "adj. 神秘的", "example": "\"a mysterious stranger barged in and tied us up!\""},
+      {"word": "stranger", "meaning": "n. 陌生人", "example": "\"a mysterious stranger barged in\""},
+      {"word": "fortunately", "meaning": "adv. 幸运的是", "example": "\"Fortunately, Zuzu chewed through one of my ropes.\""},
+      {"word": "snap", "meaning": "v. 拍(照)，突然折断", "example": "\"I snapped a picture of him on my phone!\""},
+      {"word": "barge in", "meaning": "v. 闯入，冲进来", "example": "\"a mysterious stranger barged in and tied us up!\""},
+      {"word": "solve", "meaning": "v. 解决，破解", "example": "\"Does Dog Man wanna solve the crime???\""},
+      {"word": "chew", "meaning": "v. 咀嚼，咬", "example": "\"Zuzu chewed through one of my ropes.\""},
+      {"word": "rope", "meaning": "n. 绳子", "example": "\"Zuzu chewed through one of my ropes.\""}
     ],
     "phrases": [
-      {
-        "phrase": "pet store",
-        "meaning": "宠物店",
-        "example": "\"There's been a pet store robbery!\""
-      },
-      {
-        "phrase": "put my best man on it",
-        "meaning": "派我最好的人去处理",
-        "example": "\"I'll put my best man on it!!!\""
-      },
-      {
-        "phrase": "solve the crime",
-        "meaning": "破案",
-        "example": "\"Does Dog Man wanna solve the crime???\""
-      },
-      {
-        "phrase": "catch the bad guys",
-        "meaning": "抓住坏人",
-        "example": "\"Who's gonna catch the bad guys?\""
-      },
-      {
-        "phrase": "chew through",
-        "meaning": "咬穿",
-        "example": "\"Zuzu chewed through one of my ropes.\""
-      }
+      {"phrase": "pet store", "meaning": "宠物店", "example": "\"There's been a pet store robbery!\""},
+      {"phrase": "put my best man on it", "meaning": "派我最好的人去处理", "example": "\"I'll put my best man on it!!!\""},
+      {"phrase": "solve the crime", "meaning": "破案", "example": "\"Does Dog Man wanna solve the crime???\""},
+      {"phrase": "catch the bad guys", "meaning": "抓住坏人", "example": "\"Who's gonna catch the bad guys?\""},
+      {"phrase": "chew through", "meaning": "咬穿，咬断", "example": "\"Zuzu chewed through one of my ropes.\""},
+      {"phrase": "snap a picture", "meaning": "拍张照片", "example": "\"I snapped a picture of him on my phone!\""}
     ],
     "sentences": [
-      {
-        "english": "There's been a pet store robbery!",
-        "chinese": "宠物店发生了抢劫！"
-      },
-      {
-        "english": "A mysterious stranger barged in and tied us up! Then he robbed the store!",
-        "chinese": "一个神秘陌生人闯进来把我们绑起来！然后抢了商店！"
-      },
-      {
-        "english": "Fortunately, Zuzu chewed through one of my ropes and I was able to get my hand free.",
-        "chinese": "幸运的是，Zuzu咬断了我的一根绳子，我能把手挣出来了。"
-      },
-      {
-        "english": "When he wasn't looking, I snapped a picture of him on my phone!",
-        "chinese": "趁他不注意，我用手机拍了他的照片！"
-      },
-      {
-        "english": "Dog Man! You're our hero!!!!",
-        "chinese": "Dog Man！你是我们的英雄！！！！"
-      }
+      {"english": "There's been a pet store robbery!", "chinese": "宠物店发生了抢劫！"},
+      {"english": "A mysterious stranger barged in and tied us up! Then he robbed the store!", "chinese": "一个神秘陌生人闯进来把我们绑起来！然后抢了商店！"},
+      {"english": "Fortunately, Zuzu chewed through one of my ropes and I was able to get my hand free.", "chinese": "幸运的是，Zuzu咬断了我的一根绳子，我能把手挣脱出来了。"},
+      {"english": "When he wasn't looking, I snapped a picture of him on my phone!", "chinese": "趁他不注意，我用手机拍了他的照片！"},
+      {"english": "Dog Man! You're our hero!!!!", "chinese": "Dog Man！你是我们的英雄！！！！"},
+      {"english": "FLIPPY'S brain grew... eleven sizes that day.", "chinese": "Flippy的大脑那天……变大了十一倍。"}
     ],
     "dialogues": [
-      {
-        "english": "Hello? — Where? — Chief! — There's been a pet store robbery!",
-        "chinese": "喂？— 哪里？— 局长！— 宠物店发生了抢劫！"
-      },
-      {
-        "english": "I'll put my best man on it!!! — Oh, DOG Man. — No—WAIT! STOP IT!! NOOOOO!! — BAD DOGGY!",
-        "chinese": "我派最好的人去处理！！！— 哦，Dog Man。— 不——等等！停下！！不！！！— 坏狗狗！"
-      },
-      {
-        "english": "Who wants to go to the pet store? Does Dog Man wanna go? Does Dog Man wanna solve the crime???",
-        "chinese": "谁想去宠物店？Dog Man想去吗？Dog Man想破案吗？？？"
-      },
-      {
-        "english": "Oh, Dog Man, it was horrible!!! A mysterious stranger barged in and tied us up! Then he robbed the store!!!!!!",
-        "chinese": "哦Dog Man，太可怕了！！！一个神秘陌生人闯进来绑了我们！然后抢了商店！！！"
-      }
+      {"english": "Ring Ring Ring! — Hello? — Where? — Chief! — There's been a pet store robbery! — I'll put my best man on it!!! — Oh, DOG Man. — No---WAIT! STOP IT!! NOOOOO!! — BAD DOGGY!", "chinese": "铃铃铃！— 喂？— 哪里？— 局长！— 宠物店发生了抢劫！— 我派最好的人去处理！！！— 哦，Dog Man。— 不——等等！停下！！不！！！— 坏狗狗！"},
+      {"english": "Dog Man---the pet store was robbed! Who wants to go to the pet store? Does Dog Man wanna go? Does Dog Man wanna solve the crime??? Who's gonna catch the bad guys?", "chinese": "Dog Man——宠物店被抢了！谁想去宠物店？Dog Man想去吗？Dog Man想破案吗？？？谁来抓坏人？"},
+      {"english": "Dog Man! You're our hero!!!! — ...wait, what?", "chinese": "Dog Man！你是我们的英雄！！！！— ……等等，什么？"},
+      {"english": "Oh, Dog Man, it was horrible!!! I came back to buy pet food... and a mysterious stranger barged in and tied us up! Then he robbed the store!!!!!!", "chinese": "哦Dog Man，太可怕了！！！我回来买宠物食品……一个神秘陌生人闯进来绑了我们！然后抢了商店！！！"},
+      {"english": "Fortunately, Zuzu chewed through one of my ropes and I was able to get my hand free. When he wasn't looking, I snapped a picture of him on my phone! What do you think, Dog Man? ...Dog Man???", "chinese": "幸运的是，Zuzu咬断了我一根绳子，我得以把手挣脱出来。趁他不注意，我用手机拍了他的照片！你觉得呢Dog Man？……Dog Man？？？"},
+      {"english": "Hmmm... Gimme that ball. — Wait a minute...", "chinese": "嗯……把那个球给我。— 等一下……"}
     ]
   }
 }
