@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>📎 附赠 - Bonus Comic + How to Draw - Dog Man 2 英文教学课件</title>
+  <link href="https://fonts.googleapis.com/css2?family=Bangers&family=Fredoka:wght@400;500;600;700&family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../../style.css">
+  <style>
+    .dialogue-icon { color: var(--accent); }
+    .audio-btn {
+      cursor: pointer; display: inline-block;
+      font-size: 1.1rem; margin-right: 4px;
+      transition: transform 0.2s; user-select: none;
+      vertical-align: middle;
+    }
+    .audio-btn:hover { transform: scale(1.3); }
+    .audio-btn-sm { font-size: 0.85rem; }
+    .vocab-card .word .audio-btn { font-size: 1.3rem; }
+    .phrase-item .phrase .audio-btn { font-size: 1.2rem; }
+  </style>
+  <script>
+    function speak(el) {
+      if (window._utterance) { window.speechSynthesis.cancel(); }
+      let text = el.getAttribute('data-text') || el.textContent;
+      text = text.replace(/^["'"]|["'"]$/g, '');
+      window._utterance = new SpeechSynthesisUtterance(text);
+      window._utterance.lang = 'en-US';
+      window._utterance.rate = 0.85;
+      window.speechSynthesis.speak(window._utterance);
+    }
+  </script>
+</head>
+<body>
+
+<div class="top-bar">
+  <div class="logo"><span>🐶</span> Dog Man 2 英文课件</div>
+  <nav>
+    <a href="../index.html" class="back-home">🏠 返回目录</a>
+    <a href="../epilogue/index.html">尾声</a>
+  </nav>
+</div>
+
+<div class="container">
+
+  <div class="hero">
+    <div class="chapter-badge">附赠</div>
+    <h1>Bonus Comic + How to Draw</h1>
+    <p class="subtitle">附赠 · 第198-229页</p>
+  </div>
+
+  <!-- Vocabulary -->
+  <div class="section-title">
+    <span class="icon">📝</span>
+    <h2>Vocabulary · 核心词汇</h2>
+  </div>
+  <div class="vocab-grid">
+    <div class="vocab-card">
+      <div class="word">
+        <span class="audio-btn" data-text="bonus" onclick="speak(this)">🔊</span>
+        bonus
+      </div>
+      <div class="meaning">n. 额外内容，奖励</div>
+      <div class="example">
+        <span class="audio-btn audio-btn-sm" data-text="BONUS COMIX" onclick="speak(this)">🔊</span>
+        "BONUS COMIX"
+      </div>
+    </div>
+    <div class="vocab-card">
+      <div class="word">
+        <span class="audio-btn" data-text="kindergarten" onclick="speak(this)">🔊</span>
+        kindergarten
+      </div>
+      <div class="meaning">n. 幼儿园</div>
+      <div class="example">
+        <span class="audio-btn audio-btn-sm" data-text="back when we were in Kindergarten" onclick="speak(this)">🔊</span>
+        "back when we were in Kindergarten"
+      </div>
+    </div>
+    <div class="vocab-card">
+      <div class="word">
+        <span class="audio-btn" data-text="wrath" onclick="speak(this)">🔊</span>
+        wrath
+      </div>
+      <div class="meaning">n. 愤怒，暴怒</div>
+      <div class="example">
+        <span class="audio-btn audio-btn-sm" data-text="The Wrath of Petey" onclick="speak(this)">🔊</span>
+        "The Wrath of Petey"
+      </div>
+    </div>
+    <div class="vocab-card">
+      <div class="word">
+        <span class="audio-btn" data-text="carefree" onclick="speak(this)">🔊</span>
+        carefree
+      </div>
+      <div class="meaning">adj. 无忧无虑的</div>
+      <div class="example">
+        <span class="audio-btn audio-btn-sm" data-text="the carefree days of our youths" onclick="speak(this)">🔊</span>
+        "the carefree days of our youths"
+      </div>
+    </div>
+    <div class="vocab-card">
+      <div class="word">
+        <span class="audio-btn" data-text="youth" onclick="speak(this)">🔊</span>
+        youth
+      </div>
+      <div class="meaning">n. 青春</div>
+      <div class="example">
+        <span class="audio-btn audio-btn-sm" data-text="the carefree days of our youths" onclick="speak(this)">🔊</span>
+        "the carefree days of our youths"
+      </div>
+    </div>
+    <div class="vocab-card">
+      <div class="word">
+        <span class="audio-btn" data-text="juice box" onclick="speak(this)">🔊</span>
+        juice box
+      </div>
+      <div class="meaning">n. 果汁盒</div>
+      <div class="example">
+        <span class="audio-btn audio-btn-sm" data-text="Juice boxes.. nap time.." onclick="speak(this)">🔊</span>
+        "Juice boxes.. nap time.."
+      </div>
+    </div>
+    <div class="vocab-card">
+      <div class="word">
+        <span class="audio-btn" data-text="nap" onclick="speak(this)">🔊</span>
+        nap
+      </div>
+      <div class="meaning">n. 小睡，午觉</div>
+      <div class="example">
+        <span class="audio-btn audio-btn-sm" data-text="nap time" onclick="speak(this)">🔊</span>
+        "nap time"
+      </div>
+    </div>
+    <div class="vocab-card">
+      <div class="word">
+        <span class="audio-btn" data-text="draw" onclick="speak(this)">🔊</span>
+        draw
+      </div>
+      <div class="meaning">v. 画画</div>
+      <div class="example">
+        <span class="audio-btn audio-btn-sm" data-text="How to Draw" onclick="speak(this)">🔊</span>
+        "How to Draw"
+      </div>
+    </div>
+  </div>
+
+  <!-- Phrases -->
+  <div class="section-title">
+    <span class="icon">🔤</span>
+    <h2>Phrases · 常用短语</h2>
+  </div>
+  <div class="phrases-list">
+    <div class="phrase-item">
+      <div class="phrase">
+        <span class="audio-btn" data-text="bonus comic" onclick="speak(this)">🔊</span>
+        bonus comic
+      </div>
+      <div class="meaning">附赠漫画</div>
+      <div class="example">
+        <span class="audio-btn audio-btn-sm" data-text="BONUS COMIX" onclick="speak(this)">🔊</span>
+        "BONUS COMIX"
+      </div>
+    </div>
+    <div class="phrase-item">
+      <div class="phrase">
+        <span class="audio-btn" data-text="how to draw" onclick="speak(this)">🔊</span>
+        how to draw
+      </div>
+      <div class="meaning">如何画...</div>
+      <div class="example">
+        <span class="audio-btn audio-btn-sm" data-text="How to Draw" onclick="speak(this)">🔊</span>
+        "How to Draw"
+      </div>
+    </div>
+    <div class="phrase-item">
+      <div class="phrase">
+        <span class="audio-btn" data-text="chapter books" onclick="speak(this)">🔊</span>
+        chapter books
+      </div>
+      <div class="meaning">章节书</div>
+      <div class="example">
+        <span class="audio-btn audio-btn-sm" data-text="A fun introduction to chapter books." onclick="speak(this)">🔊</span>
+        "A fun introduction to chapter books."
+      </div>
+    </div>
+    <div class="phrase-item">
+      <div class="phrase">
+        <span class="audio-btn" data-text="nap time" onclick="speak(this)">🔊</span>
+        nap time
+      </div>
+      <div class="meaning">午睡时间</div>
+      <div class="example">
+        <span class="audio-btn audio-btn-sm" data-text="Juice boxes.. nap time.." onclick="speak(this)">🔊</span>
+        "Juice boxes.. nap time.."
+      </div>
+    </div>
+  </div>
+
+  <!-- Sentences -->
+  <div class="section-title">
+    <span class="icon">💬</span>
+    <h2>Sentences · 经典例句</h2>
+  </div>
+  <table class="sentences-table">
+    <tr><td><div class="num">1</div></td><td>
+      <div class="eng"><span class="audio-btn" data-text="This next comic was something we made back when we were in Kindergarten... back in the carefree days of our youths." onclick="speak(this)">🔊</span> This next comic was something we made back when we were in Kindergarten... back in the carefree days of our youths.</div>
+      <div class="cn">下一个漫画是我们在幼儿园时画的……在那无忧无虑的青春岁月。</div>
+    </td></tr>
+    <tr><td><div class="num">2</div></td><td>
+      <div class="eng"><span class="audio-btn" data-text="Ahhh, I remember them well. Juice boxes.. nap time.." onclick="speak(this)">🔊</span> Ahhh, I remember them well. Juice boxes.. nap time..</div>
+      <div class="cn">啊，我记得很清楚。果汁盒……午睡时间……</div>
+    </td></tr>
+    <tr><td><div class="num">3</div></td><td>
+      <div class="eng"><span class="audio-btn" data-text="A fun introduction to chapter books." onclick="speak(this)">🔊</span> A fun introduction to chapter books.</div>
+      <div class="cn">章节书的趣味入门。</div>
+    </td></tr>
+  </table>
+
+      <div class="section-title">
+        <span class="icon">🎭</span>
+        <h2>Dialogues · 经典对白</h2>
+      </div>
+      <table class="sentences-table">
+        <tr><td><div class="num">1</div></td><td>
+      <div class="eng"><span class="audio-btn" data-text="Ahhh, I remember them well. Juice boxes.. nap time.." onclick="speak(this)">🔊</span> Ahhh, I remember them well. Juice boxes.. nap time..</div>
+      <div class="cn">啊，我记得很清楚。果汁盒……午睡时间……</div>
+    </td></tr>
+      </table>
+  <!-- Summary -->
+  <div class="summary-box">
+    <h3>🌟 📎 附赠 小结</h3>
+    <p>幼儿园时代的附赠漫画《Dog Man and the Wrath of Petey》以及绘画教程。回顾无忧无虑的童年时光！</p>
+    <div class="key-points">
+      <span>📝 8 个核心单词</span>
+      <span>🔤 4 个常用短语</span>
+      <span>💬 3 个经典例句</span>
+      <span>🎭 1 段经典对白</span>
+    </div>
+  </div>
+
+  <div class="page-nav">
+    <a href="../epilogue/index.html">◀ 尾声</a>
+    <a class="disabled">末尾 ▶</a>
+  </div>
+
+</div>
+
+<div class="footer">
+  <p>📚 Dog Man: Unleashed · 英文教学课件 | 使用 PaddleOCR 提取</p>
+</div>
+
+</body>
+</html>

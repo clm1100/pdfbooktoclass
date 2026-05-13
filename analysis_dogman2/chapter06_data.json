@@ -1,0 +1,94 @@
+{
+  "chapter06": {
+    "title": "Chapter 6: A Buncha Stuff That Happened Next",
+    "pages": "85-100",
+    "vocabulary": [
+      {
+        "word": "obedient",
+        "meaning": "adj. 服从的，顺从的",
+        "example": "\"I am your obedient servant, Flat Petey!!!\""
+      },
+      {
+        "word": "servant",
+        "meaning": "n. 仆人",
+        "example": "\"I am your obedient servant\""
+      },
+      {
+        "word": "clue",
+        "meaning": "n. 线索",
+        "example": "\"I just found out a clue!\""
+      },
+      {
+        "word": "crook",
+        "meaning": "n. 骗子，罪犯",
+        "example": "\"The pet store crook didn't steal money!!!\""
+      },
+      {
+        "word": "patented",
+        "meaning": "adj. 专利的",
+        "example": "\"With my patented Love Ray...\""
+      },
+      {
+        "word": "smooch",
+        "meaning": "v. 亲吻，拥抱",
+        "example": "\"Let's smooch it up, brah!\""
+      },
+      {
+        "word": "loot",
+        "meaning": "n. 战利品，掠夺物",
+        "example": "\"Here's all our loot, handsome!\""
+      },
+      {
+        "word": "meanwhile",
+        "meaning": "adv. 与此同时",
+        "example": "\"Meanwhile...\""
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "find out",
+        "meaning": "发现，查明",
+        "example": "\"I just found out a clue\""
+      },
+      {
+        "phrase": "made out of",
+        "meaning": "由...制成",
+        "example": "\"guess what they were made out of?\""
+      },
+      {
+        "phrase": "fall in love with",
+        "meaning": "爱上",
+        "example": "\"I can make anybody fall in love with me!\""
+      },
+      {
+        "phrase": "love ray",
+        "meaning": "爱情光线",
+        "example": "\"With my patented Love Ray\""
+      }
+    ],
+    "sentences": [
+      {
+        "english": "The pet store crook didn't steal money! He only stole little treasure chests!",
+        "chinese": "宠物店罪犯没偷钱！他只偷了小宝箱！"
+      },
+      {
+        "english": "With my patented Love Ray, I can make anybody fall in love with me!",
+        "chinese": "用我专利的爱情光线，我可以让任何人爱上我！"
+      }
+    ],
+    "dialogues": [
+      {
+        "english": "Hi, Dog Man. It's me, Sarah! I just found out a clue: The pet store crook didn't steal money! He only stole little treasure chests!",
+        "chinese": "嗨Dog Man，是我Sarah！我刚发现线索：宠物店罪犯没偷钱！他只偷了小宝箱！"
+      },
+      {
+        "english": "Ooh, Look! There's Petey! I think I'm in Love!!! - Hey, Petey! Let's get married and stuff!!!",
+        "chinese": "哦看！那是Petey！我想我恋爱了！！！- 嘿Petey！我们结婚吧！！！"
+      },
+      {
+        "english": "Just gimme all your money if ya love me so much! - Here's all our loot, handsome!",
+        "chinese": "既然那么爱我，就把钱都给我！- 我们的钱都给你，帅哥！"
+      }
+    ]
+  }
+}

@@ -1,0 +1,61 @@
+{
+  "chapter10": {
+    "title": "Chapter 10: An Ice Ending",
+    "pages": "163-182",
+    "vocabulary": [
+      {
+        "word": "freeze",
+        "meaning": "v. 冻结，结冰",
+        "example": "\"An Ice Ending\""
+      },
+      {
+        "word": "defeat",
+        "meaning": "v. 打败",
+        "example": "\"defeat the bad guy\""
+      },
+      {
+        "word": "battle",
+        "meaning": "n. 战斗",
+        "example": "\"final battle\""
+      },
+      {
+        "word": "rescue",
+        "meaning": "v. 营救",
+        "example": "\"rescue the chief\""
+      },
+      {
+        "word": "hero",
+        "meaning": "n. 英雄",
+        "example": "\"our hero\""
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "save the day",
+        "meaning": "拯救世界/化险为夷",
+        "example": "\"save the day\""
+      },
+      {
+        "phrase": "get away with",
+        "meaning": "逃脱(惩罚)",
+        "example": "\"You'll never get away with this!\""
+      }
+    ],
+    "sentences": [
+      {
+        "english": "Dog Man saved the day once again!",
+        "chinese": "Dog Man又一次拯救了世界！"
+      },
+      {
+        "english": "The mysterious stranger was finally defeated!",
+        "chinese": "神秘陌生人终于被打败了！"
+      }
+    ],
+    "dialogues": [
+      {
+        "english": "You'll never get away with this! - Oh yeah? Watch me!",
+        "chinese": "你逃不掉的！- 哦是吗？看着吧！"
+      }
+    ]
+  }
+}

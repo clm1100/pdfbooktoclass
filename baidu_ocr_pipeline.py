@@ -38,7 +38,7 @@ def ocr_submit(pdf_path: str) -> str:
         "useChartRecognition": False,
     }
 
-    print(f"📤 上传文件: {pdf_path}")
+    print(f"[upload] 上传文件: {pdf_path}")
 
     data = {
         "model": MODEL,
@@ -55,7 +55,7 @@ def ocr_submit(pdf_path: str) -> str:
         sys.exit(1)
 
     job_id = resp.json()["data"]["jobId"]
-    print(f"✅ 提交成功! jobId: {job_id}")
+    print(f"[OK] 提交成功! jobId: {job_id}")
     return job_id
 
 
@@ -67,7 +67,7 @@ def ocr_poll(job_id: str, pdf_name: str):
     json_path = BAIDU_DIR / f"{pdf_name}_by_PaddleOCR-VL-1.5.json"
     md_path = BAIDU_DIR / f"{pdf_name}_by_PaddleOCR-VL-1.5.md"
 
-    print(f"⏳ 开始轮询 jobId: {job_id}")
+    print(f"[poll] 开始轮询 jobId: {job_id}")
 
     while True:
         resp = requests.get(f"{API_URL}/{job_id}", headers=headers)
@@ -84,7 +84,7 @@ def ocr_poll(job_id: str, pdf_name: str):
             print(f"   状态: running (进行中) — {done}/{total} 页")
         elif state == "done":
             prog = data.get("extractProgress", {})
-            print(f"✅ 任务完成! 共提取 {prog.get('extractedPages')} 页")
+            print(f"[OK] 任务完成! 共提取 {prog.get('extractedPages')} 页")
             print(f"   开始时间: {prog.get('startTime')}")
             print(f"   结束时间: {prog.get('endTime')}")
             result_urls = data.get("resultUrl", {})
@@ -92,14 +92,14 @@ def ocr_poll(job_id: str, pdf_name: str):
             md_url = result_urls.get("markdownUrl")
             break
         elif state == "failed":
-            print(f"❌ 任务失败: {data.get('errorMsg', '未知错误')}")
+            print(f"[ERROR] 任务失败: {data.get('errorMsg', '未知错误')}")
             sys.exit(1)
 
         time.sleep(5)
 
     # 下载 JSONL 结果
     if jsonl_url:
-        print(f"\n📥 下载 JSONL 结果...")
+        print(f"\n[download] 下载 JSONL 结果...")
         resp = requests.get(jsonl_url)
         resp.raise_for_status()
         lines = resp.text.strip().split("\n")
@@ -115,17 +115,17 @@ def ocr_poll(job_id: str, pdf_name: str):
         BAIDU_DIR.mkdir(parents=True, exist_ok=True)
         with open(json_path, "w", encoding="utf-8") as f:
             json.dump(all_results, f, ensure_ascii=False, indent=2)
-        print(f"✅ JSON 已保存: {json_path} ({len(all_results)} 页)")
+        print(f"[OK] JSON 已保存: {json_path} ({len(all_results)} 页)")
 
     # 下载 Markdown 结果
     if md_url:
-        print(f"📥 下载 Markdown 结果...")
+        print(f"[download] 下载 Markdown 结果...")
         resp = requests.get(md_url)
         resp.raise_for_status()
         BAIDU_DIR.mkdir(parents=True, exist_ok=True)
         with open(md_path, "w", encoding="utf-8") as f:
             f.write(resp.text)
-        print(f"✅ Markdown 已保存: {md_path}")
+        print(f"[OK] Markdown 已保存: {md_path}")
 
     return json_path, md_path
 
@@ -138,7 +138,7 @@ def main():
 
     pdf_path = BASE_DIR / args.pdf
     if not pdf_path.exists():
-        print(f"❌ 找不到文件: {pdf_path}")
+        print(f"[ERROR] 找不到文件: {pdf_path}")
         sys.exit(1)
 
     # 提取文件名(不含扩展名)用于输出命名
@@ -147,23 +147,23 @@ def main():
 
     # 检查是否已有结果
     if md_path.exists() and not args.force:
-        print(f"ℹ️  已有结果: {md_path}")
+        print(f"[INFO]  已有结果: {md_path}")
         print(f"   跳过OCR (使用 --force 强制重新提交)")
         return
 
     BAIDU_DIR.mkdir(parents=True, exist_ok=True)
 
     print(f"{'='*60}")
-    print(f"  📄 {pdf_name}.pdf → PaddleOCR-VL-1.5")
+    print(f"  [FILE] {pdf_name}.pdf → PaddleOCR-VL-1.5")
     print(f"{'='*60}\n")
 
     job_id = ocr_submit(str(pdf_path))
     json_path, md_path = ocr_poll(job_id, pdf_name)
 
     print(f"\n{'='*60}")
-    print(f"  ✅ 全部完成!")
-    print(f"  📊 JSON: {json_path}")
-    print(f"  📝 MD:   {md_path}")
+    print(f"  [OK] 全部完成!")
+    print(f"  [JSON] JSON: {json_path}")
+    print(f"  [MD] MD:   {md_path}")
     print(f"{'='*60}")
 
 

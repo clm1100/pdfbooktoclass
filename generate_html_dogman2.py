@@ -1,0 +1,77 @@
+"""
+Dog Man 2 课件生成器 - 纯配置，调用统一引擎
+用法: python generate_html_dogman2.py
+"""
+from courseware_engine import BookConfig, render_book
+
+BOOK = BookConfig(
+    folder='dogman2',
+    number=2,
+    title='Dog Man 2',
+    subtitle='Dog Man Unleashed',
+    emoji='🐕',
+    logo_emoji='🐶',
+    gradient='linear-gradient(135deg, #2E7D32 0%, #66BB6A 50%, #1B5E20 100%)',
+    accent_color='#2E7D32',
+    footer_text='Dog Man: Unleashed',
+    analysis_dir='analysis_dogman2',
+    ocr_dir='ocr_split_baidu2',
+)
+
+CHAPTERS = [
+    dict(folder='foreword', badge='📖 前言', title="Foreword: Dog Man: Our Story Thus Far",
+         pages='第5-14页', badge_text='📖 前言',
+         summary='George和Harold回顾Dog Man的起源——警察Greg和警犬的意外结合，一个英雄就这样诞生了！但同时Dog Man也有狗的坏习惯。',
+         prev=None, next=('chapter01', '第1章')),
+    dict(folder='chapter01', badge='📖 第1章', title='The Secret Meeting',
+         pages='第15-26页', badge_text='📖 第1章',
+         summary='局长生日快到了！警察们秘密策划派对——做贺卡、烤蛋糕。Dog Man被派去买鱼作为礼物，但要记住：别买死的！',
+         prev=('foreword', '前言'), next=('chapter02', '第2章')),
+    dict(folder='chapter02', badge='📖 第2章', title="Penelope's Pets",
+         pages='第27-44页', badge_text='📖 第2章',
+         summary='Dog Man去宠物店买鱼，但他是宠物店的噩梦——尝狗粮、舔骨头、玩球。店员给了他一条邪恶的蝴蝶鱼Flippy！',
+         prev=('chapter01', '第1章'), next=('chapter03', '第3章')),
+    dict(folder='chapter03', badge='📖 第3章', title='Happy Birthday, Chief',
+         pages='第45-52页', badge_text='📖 第3章',
+         summary='局长收到礼物——聪明豆和一条鱼！他给鱼取名叫Flippy。Sarah Hatoff首次登场，自称Dog Man的头号粉丝！',
+         prev=('chapter02', '第2章'), next=('chapter04', '第4章')),
+    dict(folder='chapter04', badge='📖 第4章', title='The Big Robbery',
+         pages='第53-64页', badge_text='📖 第4章',
+         summary='宠物店遭遇抢劫！神秘陌生人闯入绑人。Sarah用手机偷拍了劫匪的照片。Dog Man被派去破案！',
+         prev=('chapter03', '第3章'), next=('chapter05', '第5章')),
+    dict(folder='chapter05', badge='📖 第5章', title="Petey's Big Escape",
+         pages='第65-84页', badge_text='📖 第5章',
+         summary='照片显示劫匪是Petey！但Petey说他在监狱里——有人在冒充他。Petey用公告板诡计越狱追查冒牌货！',
+         prev=('chapter04', '第4章'), next=('chapter06', '第6章')),
+    dict(folder='chapter06', badge='📖 第6章', title='A Buncha Stuff That Happened Next',
+         pages='第85-100页', badge_text='📖 第6章',
+         summary='Sarah发现劫匪只偷了小宝箱！Flat Petey用爱情光线让人们爱上他并交出钱财。',
+         prev=('chapter05', '第5章'), next=('chapter07', '第7章')),
+    dict(folder='chapter07', badge='📖 第7章', title='Big Fight',
+         pages='第101-121页', badge_text='📖 第7章',
+         summary='Dog Man不肯放下球。Sarah、Zuzu和局长都无法让他听道理。紧张气氛高涨，但有人有个计划！',
+         prev=('chapter06', '第6章'), next=('chapter08', '第8章')),
+    dict(folder='chapter08', badge='📖 第8章', title='Flat Cat Fever',
+         pages='第122-145页', badge_text='📖 第8章',
+         summary='Boog E. Feeva博士登场！在自然历史博物馆里，一场对抗Flat Petey的科学实验即将展开！',
+         prev=('chapter07', '第7章'), next=('chapter09', '第9章')),
+    dict(folder='chapter09', badge='📖 第9章', title='The Mysterious Stranger Returns',
+         pages='第146-162页', badge_text='📖 第9章',
+         summary='神秘陌生人用意念力举起电话亭和报纸！他的身份仍然成谜，但展示出了惊人的超能力！',
+         prev=('chapter08', '第8章'), next=('chapter10', '第10章')),
+    dict(folder='chapter10', badge='📖 第10章', title='An Ice Ending',
+         pages='第163-182页', badge_text='📖 第10章',
+         summary='最终决战！Dog Man战胜了神秘陌生人，拯救了这一天。冰冻的结局让人意想不到！',
+         prev=('chapter09', '第9章'), next=('epilogue', '尾声')),
+    dict(folder='epilogue', badge='📖 尾声', title='Epilogue + Epi-Epilogue',
+         pages='第183-197页', badge_text='尾声',
+         summary='局长度过了有史以来最棒的生日！Happy ending——虽然不完美但充满欢乐。原谅和接纳的主题贯穿始终。',
+         prev=('chapter10', '第10章'), next=('bonus', '附赠')),
+    dict(folder='bonus', badge='📎 附赠', title='Bonus Comic + How to Draw',
+         pages='第198-229页', badge_text='附赠',
+         summary='幼儿园时代的附赠漫画《Dog Man and the Wrath of Petey》以及绘画教程。回顾无忧无虑的童年时光！',
+         prev=('epilogue', '尾声'), next=None),
+]
+
+if __name__ == '__main__':
+    render_book(BOOK, CHAPTERS)

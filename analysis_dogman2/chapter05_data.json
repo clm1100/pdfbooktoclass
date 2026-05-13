@@ -1,0 +1,96 @@
+{
+  "chapter05": {
+    "title": "Chapter 5: Petey's Big Escape",
+    "pages": "65-84",
+    "vocabulary": [
+      {
+        "word": "recognize",
+        "meaning": "v. 认出",
+        "example": "\"Hey, I recognize that guy! That's Petey!!!\""
+      },
+      {
+        "word": "escape",
+        "meaning": "v./n. 逃跑，逃脱",
+        "example": "\"I have to escape!\""
+      },
+      {
+        "word": "impostor",
+        "meaning": "n. 冒充者",
+        "example": "\"somebody is impostoring me!\""
+      },
+      {
+        "word": "cell",
+        "meaning": "n. 牢房",
+        "example": "\"put you right back in that cell where you belong\""
+      },
+      {
+        "word": "bulletin board",
+        "meaning": "n. 公告板",
+        "example": "\"my bulletin board fell on me!!!\""
+      },
+      {
+        "word": "dangerous",
+        "meaning": "adj. 危险的",
+        "example": "\"that's dangerous!!!\""
+      },
+      {
+        "word": "belong",
+        "meaning": "v. 属于，应在(某处)",
+        "example": "\"where you belong\""
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "get to the bottom of",
+        "meaning": "追查到底",
+        "example": "\"I'm going to get to the bottom of this\""
+      },
+      {
+        "phrase": "put someone in jail",
+        "meaning": "把某人关进监狱",
+        "example": "\"Petey, I'm gonna put you in Jail!\""
+      },
+      {
+        "phrase": "too bad",
+        "meaning": "太糟糕了/可惜了",
+        "example": "\"Well, too bad!\""
+      }
+    ],
+    "sentences": [
+      {
+        "english": "I'm going to get to the bottom of this... but first, I have to escape!",
+        "chinese": "我要追查到底……但首先，我得逃出去！"
+      },
+      {
+        "english": "Somebody is impostoring me!",
+        "chinese": "有人在冒充我！"
+      },
+      {
+        "english": "Petey, I'm gonna put you in Jail! — I already AM in jail!!!!",
+        "chinese": "Petey，我要把你关进监狱！— 我已经在监狱里了！！！"
+      },
+      {
+        "english": "When I catch you, I'm gonna put you right back in that cell where you belong!",
+        "chinese": "等我抓到你，我会把你关回你该待的牢房！"
+      }
+    ],
+    "dialogues": [
+      {
+        "english": "Hey, I recognize that guy! That's Petey!!! — Petey, I'm gonna put you in Jail! — I already AM in jail!!!!",
+        "chinese": "嘿，我认出那个人了！那是Petey！！！— Petey，我要把你关进监狱！— 我已经在监狱里了！！！"
+      },
+      {
+        "english": "But you robbed a store today! — I haven't even escaped from jail yet today!",
+        "chinese": "但你今天抢了一家店！— 我今天还没越狱呢！"
+      },
+      {
+        "english": "Somebody is impostoring me! I'm going to get to the bottom of this...",
+        "chinese": "有人在冒充我！我要追查到底……"
+      },
+      {
+        "english": "OH, GUARD! My bulletin board fell on me!!! — That's dangerous!!! — Petey, NO!",
+        "chinese": "哦，看守！我的公告板砸到我了！！！— 这很危险！！！— Petey，不！"
+      }
+    ]
+  }
+}

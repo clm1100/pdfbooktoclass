@@ -1,0 +1,43 @@
+{
+  "chapter01": {
+    "title": "Chapter 1: The Secret Meeting",
+    "pages": "15-26",
+    "vocabulary": [
+      {"word": "obnoxious", "meaning": "adj. 讨厌的，烦人的", "example": "\"Dog Man was being very obnoxious.\""},
+      {"word": "canine", "meaning": "adj. 犬的，犬科的", "example": "\"WILL our hero be able to overcome his canine nature and be a better man?\""},
+      {"word": "suspense", "meaning": "n. 悬念，紧张感", "example": "\"If you like action... suspense...\""},
+      {"word": "lonely", "meaning": "adj. 孤独的", "example": "\"Chief is very lonely.\""},
+      {"word": "filthy", "meaning": "adj. 肮脏的", "example": "\"they aren't filthy and obnoxious like dogs\""},
+      {"word": "hurry", "meaning": "v. 赶快，匆忙", "example": "\"Hey, we gotta hurry! Chief will be back in two minutes!\""},
+      {"word": "overcome", "meaning": "v. 克服", "example": "\"WILL our hero be able to overcome his canine nature?\""},
+      {"word": "habit", "meaning": "n. 习惯", "example": "\"Or WILL his bad habits get the best of him?\""},
+      {"word": "decoration", "meaning": "n. 装饰，装饰品", "example": "\"We'll do the decorations!!!\""},
+      {"word": "settled", "meaning": "adj. 决定的，确定的", "example": "\"OK, it's settled!\""}
+    ],
+    "phrases": [
+      {"phrase": "get the best of", "meaning": "战胜，占上风", "example": "\"Or WILL his bad habits get the best of him?\""},
+      {"phrase": "cut it out", "meaning": "住手，停下来", "example": "\"cut it out!!!\""},
+      {"phrase": "let's have a party", "meaning": "我们开派对吧", "example": "\"Chief's birthday is Today!!! Let's have a Party!\""},
+      {"phrase": "keep someone company", "meaning": "陪伴某人", "example": "\"Let's get him a pet to keep him company.\""},
+      {"phrase": "in charge of", "meaning": "负责", "example": "\"I'm putting you in charge of buying a fish!\""},
+      {"phrase": "roll around in", "meaning": "在……里打滚", "example": "\"he liked to roll around in dead fish\""}
+    ],
+    "sentences": [
+      {"english": "Dog Man, you are an awesome cop. But you're a bad doggy!", "chinese": "Dog Man，你是个很棒的警察。但你是只坏狗狗！"},
+      {"english": "Chief's birthday is today! Let's have a party!", "chinese": "今天是局长的生日！我们开派对吧！"},
+      {"english": "Chief is always forgetting stuff. Let's get him these 'Brain Dots' to make him smarter.", "chinese": "局长总是忘事。我们给他买这些'聪明豆'让他变聪明吧。"},
+      {"english": "Chief is very lonely. Let's get him a pet to keep him company.", "chinese": "局长很孤独。我们给他买个宠物陪伴他吧。"},
+      {"english": "Fish are awesome pets. They aren't filthy and obnoxious like dogs.", "chinese": "鱼是很棒的宠物。它们不像狗那样又脏又烦人。"},
+      {"english": "Dog Man, I'm putting you in charge of buying a fish! But remember—don't buy a dead one!", "chinese": "Dog Man，我派你负责买鱼！但记住——别买死的！"},
+      {"english": "Who wants to go to the pet store? Who wants to buy a fish? Who's a good fish buyer???", "chinese": "谁想去宠物店？谁想买鱼？谁是好鱼买家？？？"}
+    ],
+    "dialogues": [
+      {"english": "Cut it out!!! Stop it, Dog Man! Let Go!!!", "chinese": "住手！！！停下来，Dog Man！松手！！！"},
+      {"english": "Chief's birthday is Today!!! Let's have a Party! — We can all help plan it!!!", "chinese": "今天是局长的生日！！！我们开派对吧！— 我们都可以帮忙筹备！！！"},
+      {"english": "I'll make a card! — I'll bake a cake! — We'll do the decorations!!!", "chinese": "我做贺卡！— 我烤蛋糕！— 我们做装饰！！！"},
+      {"english": "What should we get him? — Chief is always forgetting stuff. I know! Let's get him these 'Brain Dots' to make him smarter. — Good thinking!!!", "chinese": "我们该给他买什么？— 局长总是忘事。我知道！给他买这些'聪明豆'让他变聪明。— 好主意！！！"},
+      {"english": "Chief is very lonely. Let's get him a pet to keep him company. — What kind of pet? — How about a fish?", "chinese": "局长很孤独。我们给他买个宠物陪伴他吧。— 什么宠物？— 鱼怎么样？"},
+      {"english": "Dog Man, I'm putting you in charge of buying a fish! But remember—don't buy a dead one! Chief does NOT like to roll around in dead fish.", "chinese": "Dog Man，我派你负责买鱼！但记住——别买死的！局长可不喜欢在死鱼里打滚。"}
+    ]
+  }
+}

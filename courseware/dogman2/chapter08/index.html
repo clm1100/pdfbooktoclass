@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>📖 第8章 - Flat Cat Fever - Dog Man 2 英文教学课件</title>
+  <link href="https://fonts.googleapis.com/css2?family=Bangers&family=Fredoka:wght@400;500;600;700&family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../../style.css">
+  <style>
+    .dialogue-icon { color: var(--accent); }
+    .audio-btn {
+      cursor: pointer; display: inline-block;
+      font-size: 1.1rem; margin-right: 4px;
+      transition: transform 0.2s; user-select: none;
+      vertical-align: middle;
+    }
+    .audio-btn:hover { transform: scale(1.3); }
+    .audio-btn-sm { font-size: 0.85rem; }
+    .vocab-card .word .audio-btn { font-size: 1.3rem; }
+    .phrase-item .phrase .audio-btn { font-size: 1.2rem; }
+  </style>
+  <script>
+    function speak(el) {
+      if (window._utterance) { window.speechSynthesis.cancel(); }
+      let text = el.getAttribute('data-text') || el.textContent;
+      text = text.replace(/^["'"]|["'"]$/g, '');
+      window._utterance = new SpeechSynthesisUtterance(text);
+      window._utterance.lang = 'en-US';
+      window._utterance.rate = 0.85;
+      window.speechSynthesis.speak(window._utterance);
+    }
+  </script>
+</head>
+<body>
+
+<div class="top-bar">
+  <div class="logo"><span>🐶</span> Dog Man 2 英文课件</div>
+  <nav>
+    <a href="../index.html" class="back-home">🏠 返回目录</a>
+    <a href="../chapter07/index.html">第7章</a>
+    <a href="../chapter09/index.html">第9章</a>
+  </nav>
+</div>
+
+<div class="container">
+
+  <div class="hero">
+    <div class="chapter-badge">📖 第8章</div>
+    <h1>Flat Cat Fever</h1>
+    <p class="subtitle">第8章 · 第122-145页</p>
+  </div>
+
+  <!-- Vocabulary -->
+  <div class="section-title">
+    <span class="icon">📝</span>
+    <h2>Vocabulary · 核心词汇</h2>
+  </div>
+  <div class="vocab-grid">
+    <div class="vocab-card">
+      <div class="word">
+        <span class="audio-btn" data-text="museum" onclick="speak(this)">🔊</span>
+        museum
+      </div>
+      <div class="meaning">n. 博物馆</div>
+      <div class="example">
+        <span class="audio-btn audio-btn-sm" data-text="Museum of Natural History and Stuff" onclick="speak(this)">🔊</span>
+        "Museum of Natural History and Stuff"
+      </div>
+    </div>
+    <div class="vocab-card">
+      <div class="word">
+        <span class="audio-btn" data-text="history" onclick="speak(this)">🔊</span>
+        history
+      </div>
+      <div class="meaning">n. 历史</div>
+      <div class="example">
+        <span class="audio-btn audio-btn-sm" data-text="Museum of Natural History" onclick="speak(this)">🔊</span>
+        "Museum of Natural History"
+      </div>
+    </div>
+    <div class="vocab-card">
+      <div class="word">
+        <span class="audio-btn" data-text="experiment" onclick="speak(this)">🔊</span>
+        experiment
+      </div>
+      <div class="meaning">n. 实验</div>
+      <div class="example">
+        <span class="audio-btn audio-btn-sm" data-text="scientific experiment" onclick="speak(this)">🔊</span>
+        "scientific experiment"
+      </div>
+    </div>
+    <div class="vocab-card">
+      <div class="word">
+        <span class="audio-btn" data-text="scientific" onclick="speak(this)">🔊</span>
+        scientific
+      </div>
+      <div class="meaning">adj. 科学的</div>
+      <div class="example">
+        <span class="audio-btn audio-btn-sm" data-text="scientific experiment" onclick="speak(this)">🔊</span>
+        "scientific experiment"
+      </div>
+    </div>
+    <div class="vocab-card">
+      <div class="word">
+        <span class="audio-btn" data-text="giant" onclick="speak(this)">🔊</span>
+        giant
+      </div>
+      <div class="meaning">adj. 巨大的</div>
+      <div class="example">
+        <span class="audio-btn audio-btn-sm" data-text="giant fan" onclick="speak(this)">🔊</span>
+        "giant fan"
+      </div>
+    </div>
+    <div class="vocab-card">
+      <div class="word">
+        <span class="audio-btn" data-text="convince" onclick="speak(this)">🔊</span>
+        convince
+      </div>
+      <div class="meaning">v. 说服</div>
+      <div class="example">
+        <span class="audio-btn audio-btn-sm" data-text="Sarah tried to convince him" onclick="speak(this)">🔊</span>
+        "Sarah tried to convince him"
+      </div>
+    </div>
+  </div>
+
+  <!-- Phrases -->
+  <div class="section-title">
+    <span class="icon">🔤</span>
+    <h2>Phrases · 常用短语</h2>
+  </div>
+  <div class="phrases-list">
+    <div class="phrase-item">
+      <div class="phrase">
+        <span class="audio-btn" data-text="natural history" onclick="speak(this)">🔊</span>
+        natural history
+      </div>
+      <div class="meaning">自然历史</div>
+      <div class="example">
+        <span class="audio-btn audio-btn-sm" data-text="Museum of Natural History" onclick="speak(this)">🔊</span>
+        "Museum of Natural History"
+      </div>
+    </div>
+    <div class="phrase-item">
+      <div class="phrase">
+        <span class="audio-btn" data-text="c'mon" onclick="speak(this)">🔊</span>
+        c'mon
+      </div>
+      <div class="meaning">来吧，快点</div>
+      <div class="example">
+        <span class="audio-btn audio-btn-sm" data-text="C'mon, Dr. Boog E. Feeva." onclick="speak(this)">🔊</span>
+        "C'mon, Dr. Boog E. Feeva."
+      </div>
+    </div>
+  </div>
+
+  <!-- Sentences -->
+  <div class="section-title">
+    <span class="icon">💬</span>
+    <h2>Sentences · 经典例句</h2>
+  </div>
+  <table class="sentences-table">
+    <tr><td><div class="num">1</div></td><td>
+      <div class="eng"><span class="audio-btn" data-text="Tensions were still high..." onclick="speak(this)">🔊</span> Tensions were still high...</div>
+      <div class="cn">紧张气氛仍然很浓……</div>
+    </td></tr>
+    <tr><td><div class="num">2</div></td><td>
+      <div class="eng"><span class="audio-btn" data-text="Sarah tried to convince him... Zuzu tried, too!" onclick="speak(this)">🔊</span> Sarah tried to convince him... Zuzu tried, too!</div>
+      <div class="cn">Sarah试着说服他……Zuzu也试了！</div>
+    </td></tr>
+    <tr><td><div class="num">3</div></td><td>
+      <div class="eng"><span class="audio-btn" data-text="Drop the Ball, Dog Man!!!" onclick="speak(this)">🔊</span> Drop the Ball, Dog Man!!!</div>
+      <div class="cn">放下球，Dog Man！！！</div>
+    </td></tr>
+  </table>
+
+      <div class="section-title">
+        <span class="icon">🎭</span>
+        <h2>Dialogues · 经典对白</h2>
+      </div>
+      <table class="sentences-table">
+        <tr><td><div class="num">1</div></td><td>
+      <div class="eng"><span class="audio-btn" data-text="C'mon, Dr. Boog E. Feeva. - What are we doing here? - You'll see..." onclick="speak(this)">🔊</span> C'mon, Dr. Boog E. Feeva. - What are we doing here? - You'll see...</div>
+      <div class="cn">来吧，Boog E. Feeva博士。- 我们来这里干嘛？- 你等会就知道了……</div>
+    </td></tr>
+      </table>
+  <!-- Summary -->
+  <div class="summary-box">
+    <h3>🌟 📖 第8章 小结</h3>
+    <p>Boog E. Feeva博士登场！在自然历史博物馆里，一场对抗Flat Petey的科学实验即将展开！</p>
+    <div class="key-points">
+      <span>📝 6 个核心单词</span>
+      <span>🔤 2 个常用短语</span>
+      <span>💬 3 个经典例句</span>
+      <span>🎭 1 段经典对白</span>
+    </div>
+  </div>
+
+  <div class="page-nav">
+    <a href="../chapter07/index.html">◀ 第7章</a>
+    <a href="../chapter09/index.html">第9章 ▶</a>
+  </div>
+
+</div>
+
+<div class="footer">
+  <p>📚 Dog Man: Unleashed · 英文教学课件 | 使用 PaddleOCR 提取</p>
+</div>
+
+</body>
+</html>

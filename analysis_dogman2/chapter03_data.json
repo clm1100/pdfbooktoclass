@@ -1,0 +1,100 @@
+{
+  "chapter03": {
+    "title": "Chapter 3: Happy Birthday, Chief",
+    "pages": "45-52",
+    "vocabulary": [
+      {
+        "word": "rescue",
+        "meaning": "n./v. 救助，救援",
+        "example": "\"She's a rescue dog from the shelter next door.\""
+      },
+      {
+        "word": "shelter",
+        "meaning": "n. 收容所，庇护所",
+        "example": "\"the shelter next door\""
+      },
+      {
+        "word": "forgetful",
+        "meaning": "adj. 健忘的",
+        "example": "\"You are very forgetful!!!!!!\""
+      },
+      {
+        "word": "rude",
+        "meaning": "adj. 粗鲁的",
+        "example": "\"That's so rude!! I'm not forgetful at all!!!\""
+      },
+      {
+        "word": "presents",
+        "meaning": "n. 礼物",
+        "example": "\"Here's your presents, Chief!\""
+      },
+      {
+        "word": "reporter",
+        "meaning": "n. 记者",
+        "example": "\"Sarah Hatoff World's Greatest Reporter\""
+      },
+      {
+        "word": "fan",
+        "meaning": "n. 粉丝，迷",
+        "example": "\"I'm your biggest fan!\""
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "biggest fan",
+        "meaning": "头号粉丝",
+        "example": "\"I'm your biggest fan!\""
+      },
+      {
+        "phrase": "brain dots",
+        "meaning": "聪明豆",
+        "example": "\"Wow! Supa Brain Dots!!!!!\""
+      },
+      {
+        "phrase": "best friends forever",
+        "meaning": "永远的好朋友",
+        "example": "\"We're gonna be best friends forever!!!!!!\""
+      }
+    ],
+    "sentences": [
+      {
+        "english": "We're gonna be best friends forever!",
+        "chinese": "我们要做永远的好朋友！"
+      },
+      {
+        "english": "I'm your biggest fan!",
+        "chinese": "我是你的头号粉丝！"
+      },
+      {
+        "english": "Here's your presents, Chief! Oh boy, this is gonna be great!",
+        "chinese": "局长，给你的礼物！哦，这一定会很棒！"
+      },
+      {
+        "english": "I'm gonna name you FLIPPY!!!",
+        "chinese": "我要叫你Flippy！！！"
+      },
+      {
+        "english": "A fish! I always wanted a fish!!!",
+        "chinese": "一条鱼！我一直想要一条鱼！！！"
+      }
+    ],
+    "dialogues": [
+      {
+        "english": "Hey! You're Dog Man! I'm your biggest fan!",
+        "chinese": "嘿！你是Dog Man！我是你的头号粉丝！"
+      },
+      {
+        "english": "Wow! Supa Brain Dots!!!!! Who got me this??? — We did, because you are very forgetful!!!!!!",
+        "chinese": "哇！超级聪明豆！！谁给我买的？？— 我们买的，因为你太健忘了！！！"
+      },
+      {
+        "english": "No I'm Not!!! That's so rude!! I'm not forgetful at all!!! — We're sorry, chief. — That's better!",
+        "chinese": "我才不是！！！太粗鲁了！！我一点也不健忘！！！— 对不起，局长。— 这还差不多！"
+      },
+      {
+        "english": "Look what Dog Man got you! Oh, boy! A fish! I always wanted a fish!!! I'm gonna name you FLIPPY!!!",
+        "chinese": "看看Dog Man给你买了什么！哦天啊！一条鱼！我一直想要一条鱼！！！我要叫你Flippy！！！"
+      }
+    ]
+  }
+}

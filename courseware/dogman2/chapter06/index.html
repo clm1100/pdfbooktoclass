@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>📖 第6章 - A Buncha Stuff That Happened Next - Dog Man 2 英文教学课件</title>
+  <link href="https://fonts.googleapis.com/css2?family=Bangers&family=Fredoka:wght@400;500;600;700&family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../../style.css">
+  <style>
+    .dialogue-icon { color: var(--accent); }
+    .audio-btn {
+      cursor: pointer; display: inline-block;
+      font-size: 1.1rem; margin-right: 4px;
+      transition: transform 0.2s; user-select: none;
+      vertical-align: middle;
+    }
+    .audio-btn:hover { transform: scale(1.3); }
+    .audio-btn-sm { font-size: 0.85rem; }
+    .vocab-card .word .audio-btn { font-size: 1.3rem; }
+    .phrase-item .phrase .audio-btn { font-size: 1.2rem; }
+  </style>
+  <script>
+    function speak(el) {
+      if (window._utterance) { window.speechSynthesis.cancel(); }
+      let text = el.getAttribute('data-text') || el.textContent;
+      text = text.replace(/^["'"]|["'"]$/g, '');
+      window._utterance = new SpeechSynthesisUtterance(text);
+      window._utterance.lang = 'en-US';
+      window._utterance.rate = 0.85;
+      window.speechSynthesis.speak(window._utterance);
+    }
+  </script>
+</head>
+<body>
+
+<div class="top-bar">
+  <div class="logo"><span>🐶</span> Dog Man 2 英文课件</div>
+  <nav>
+    <a href="../index.html" class="back-home">🏠 返回目录</a>
+    <a href="../chapter05/index.html">第5章</a>
+    <a href="../chapter07/index.html">第7章</a>
+  </nav>
+</div>
+
+<div class="container">
+
+  <div class="hero">
+    <div class="chapter-badge">📖 第6章</div>
+    <h1>A Buncha Stuff That Happened Next</h1>
+    <p class="subtitle">第6章 · 第85-100页</p>
+  </div>
+
+  <!-- Vocabulary -->
+  <div class="section-title">
+    <span class="icon">📝</span>
+    <h2>Vocabulary · 核心词汇</h2>
+  </div>
+  <div class="vocab-grid">
+    <div class="vocab-card">
+      <div class="word">
+        <span class="audio-btn" data-text="obedient" onclick="speak(this)">🔊</span>
+        obedient
+      </div>
+      <div class="meaning">adj. 服从的，顺从的</div>
+      <div class="example">
+        <span class="audio-btn audio-btn-sm" data-text="I am your obedient servant, Flat Petey!!!" onclick="speak(this)">🔊</span>
+        "I am your obedient servant, Flat Petey!!!"
+      </div>
+    </div>
+    <div class="vocab-card">
+      <div class="word">
+        <span class="audio-btn" data-text="servant" onclick="speak(this)">🔊</span>
+        servant
+      </div>
+      <div class="meaning">n. 仆人</div>
+      <div class="example">
+        <span class="audio-btn audio-btn-sm" data-text="I am your obedient servant" onclick="speak(this)">🔊</span>
+        "I am your obedient servant"
+      </div>
+    </div>
+    <div class="vocab-card">
+      <div class="word">
+        <span class="audio-btn" data-text="clue" onclick="speak(this)">🔊</span>
+        clue
+      </div>
+      <div class="meaning">n. 线索</div>
+      <div class="example">
+        <span class="audio-btn audio-btn-sm" data-text="I just found out a clue!" onclick="speak(this)">🔊</span>
+        "I just found out a clue!"
+      </div>
+    </div>
+    <div class="vocab-card">
+      <div class="word">
+        <span class="audio-btn" data-text="crook" onclick="speak(this)">🔊</span>
+        crook
+      </div>
+      <div class="meaning">n. 骗子，罪犯</div>
+      <div class="example">
+        <span class="audio-btn audio-btn-sm" data-text="The pet store crook didn't steal money!!!" onclick="speak(this)">🔊</span>
+        "The pet store crook didn't steal money!!!"
+      </div>
+    </div>
+    <div class="vocab-card">
+      <div class="word">
+        <span class="audio-btn" data-text="patented" onclick="speak(this)">🔊</span>
+        patented
+      </div>
+      <div class="meaning">adj. 专利的</div>
+      <div class="example">
+        <span class="audio-btn audio-btn-sm" data-text="With my patented Love Ray..." onclick="speak(this)">🔊</span>
+        "With my patented Love Ray..."
+      </div>
+    </div>
+    <div class="vocab-card">
+      <div class="word">
+        <span class="audio-btn" data-text="smooch" onclick="speak(this)">🔊</span>
+        smooch
+      </div>
+      <div class="meaning">v. 亲吻，拥抱</div>
+      <div class="example">
+        <span class="audio-btn audio-btn-sm" data-text="Let's smooch it up, brah!" onclick="speak(this)">🔊</span>
+        "Let's smooch it up, brah!"
+      </div>
+    </div>
+    <div class="vocab-card">
+      <div class="word">
+        <span class="audio-btn" data-text="loot" onclick="speak(this)">🔊</span>
+        loot
+      </div>
+      <div class="meaning">n. 战利品，掠夺物</div>
+      <div class="example">
+        <span class="audio-btn audio-btn-sm" data-text="Here's all our loot, handsome!" onclick="speak(this)">🔊</span>
+        "Here's all our loot, handsome!"
+      </div>
+    </div>
+    <div class="vocab-card">
+      <div class="word">
+        <span class="audio-btn" data-text="meanwhile" onclick="speak(this)">🔊</span>
+        meanwhile
+      </div>
+      <div class="meaning">adv. 与此同时</div>
+      <div class="example">
+        <span class="audio-btn audio-btn-sm" data-text="Meanwhile..." onclick="speak(this)">🔊</span>
+        "Meanwhile..."
+      </div>
+    </div>
+  </div>
+
+  <!-- Phrases -->
+  <div class="section-title">
+    <span class="icon">🔤</span>
+    <h2>Phrases · 常用短语</h2>
+  </div>
+  <div class="phrases-list">
+    <div class="phrase-item">
+      <div class="phrase">
+        <span class="audio-btn" data-text="find out" onclick="speak(this)">🔊</span>
+        find out
+      </div>
+      <div class="meaning">发现，查明</div>
+      <div class="example">
+        <span class="audio-btn audio-btn-sm" data-text="I just found out a clue" onclick="speak(this)">🔊</span>
+        "I just found out a clue"
+      </div>
+    </div>
+    <div class="phrase-item">
+      <div class="phrase">
+        <span class="audio-btn" data-text="made out of" onclick="speak(this)">🔊</span>
+        made out of
+      </div>
+      <div class="meaning">由...制成</div>
+      <div class="example">
+        <span class="audio-btn audio-btn-sm" data-text="guess what they were made out of?" onclick="speak(this)">🔊</span>
+        "guess what they were made out of?"
+      </div>
+    </div>
+    <div class="phrase-item">
+      <div class="phrase">
+        <span class="audio-btn" data-text="fall in love with" onclick="speak(this)">🔊</span>
+        fall in love with
+      </div>
+      <div class="meaning">爱上</div>
+      <div class="example">
+        <span class="audio-btn audio-btn-sm" data-text="I can make anybody fall in love with me!" onclick="speak(this)">🔊</span>
+        "I can make anybody fall in love with me!"
+      </div>
+    </div>
+    <div class="phrase-item">
+      <div class="phrase">
+        <span class="audio-btn" data-text="love ray" onclick="speak(this)">🔊</span>
+        love ray
+      </div>
+      <div class="meaning">爱情光线</div>
+      <div class="example">
+        <span class="audio-btn audio-btn-sm" data-text="With my patented Love Ray" onclick="speak(this)">🔊</span>
+        "With my patented Love Ray"
+      </div>
+    </div>
+  </div>
+
+  <!-- Sentences -->
+  <div class="section-title">
+    <span class="icon">💬</span>
+    <h2>Sentences · 经典例句</h2>
+  </div>
+  <table class="sentences-table">
+    <tr><td><div class="num">1</div></td><td>
+      <div class="eng"><span class="audio-btn" data-text="The pet store crook didn't steal money! He only stole little treasure chests!" onclick="speak(this)">🔊</span> The pet store crook didn't steal money! He only stole little treasure chests!</div>
+      <div class="cn">宠物店罪犯没偷钱！他只偷了小宝箱！</div>
+    </td></tr>
+    <tr><td><div class="num">2</div></td><td>
+      <div class="eng"><span class="audio-btn" data-text="With my patented Love Ray, I can make anybody fall in love with me!" onclick="speak(this)">🔊</span> With my patented Love Ray, I can make anybody fall in love with me!</div>
+      <div class="cn">用我专利的爱情光线，我可以让任何人爱上我！</div>
+    </td></tr>
+  </table>
+
+      <div class="section-title">
+        <span class="icon">🎭</span>
+        <h2>Dialogues · 经典对白</h2>
+      </div>
+      <table class="sentences-table">
+        <tr><td><div class="num">1</div></td><td>
+      <div class="eng"><span class="audio-btn" data-text="Hi, Dog Man. It's me, Sarah! I just found out a clue: The pet store crook didn't steal money! He only stole little treasure chests!" onclick="speak(this)">🔊</span> Hi, Dog Man. It's me, Sarah! I just found out a clue: The pet store crook didn't steal money! He only stole little treasure chests!</div>
+      <div class="cn">嗨Dog Man，是我Sarah！我刚发现线索：宠物店罪犯没偷钱！他只偷了小宝箱！</div>
+    </td></tr>
+    <tr><td><div class="num">2</div></td><td>
+      <div class="eng"><span class="audio-btn" data-text="Ooh, Look! There's Petey! I think I'm in Love!!! - Hey, Petey! Let's get married and stuff!!!" onclick="speak(this)">🔊</span> Ooh, Look! There's Petey! I think I'm in Love!!! - Hey, Petey! Let's get married and stuff!!!</div>
+      <div class="cn">哦看！那是Petey！我想我恋爱了！！！- 嘿Petey！我们结婚吧！！！</div>
+    </td></tr>
+    <tr><td><div class="num">3</div></td><td>
+      <div class="eng"><span class="audio-btn" data-text="Just gimme all your money if ya love me so much! - Here's all our loot, handsome!" onclick="speak(this)">🔊</span> Just gimme all your money if ya love me so much! - Here's all our loot, handsome!</div>
+      <div class="cn">既然那么爱我，就把钱都给我！- 我们的钱都给你，帅哥！</div>
+    </td></tr>
+      </table>
+  <!-- Summary -->
+  <div class="summary-box">
+    <h3>🌟 📖 第6章 小结</h3>
+    <p>Sarah发现劫匪只偷了小宝箱！Flat Petey用爱情光线让人们爱上他并交出钱财。</p>
+    <div class="key-points">
+      <span>📝 8 个核心单词</span>
+      <span>🔤 4 个常用短语</span>
+      <span>💬 2 个经典例句</span>
+      <span>🎭 3 段经典对白</span>
+    </div>
+  </div>
+
+  <div class="page-nav">
+    <a href="../chapter05/index.html">◀ 第5章</a>
+    <a href="../chapter07/index.html">第7章 ▶</a>
+  </div>
+
+</div>
+
+<div class="footer">
+  <p>📚 Dog Man: Unleashed · 英文教学课件 | 使用 PaddleOCR 提取</p>
+</div>
+
+</body>
+</html>

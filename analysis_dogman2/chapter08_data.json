@@ -1,0 +1,70 @@
+{
+  "chapter08": {
+    "title": "Chapter 8: Flat Cat Fever",
+    "pages": "122-145",
+    "vocabulary": [
+      {
+        "word": "museum",
+        "meaning": "n. 博物馆",
+        "example": "\"Museum of Natural History and Stuff\""
+      },
+      {
+        "word": "history",
+        "meaning": "n. 历史",
+        "example": "\"Museum of Natural History\""
+      },
+      {
+        "word": "experiment",
+        "meaning": "n. 实验",
+        "example": "\"scientific experiment\""
+      },
+      {
+        "word": "scientific",
+        "meaning": "adj. 科学的",
+        "example": "\"scientific experiment\""
+      },
+      {
+        "word": "giant",
+        "meaning": "adj. 巨大的",
+        "example": "\"giant fan\""
+      },
+      {
+        "word": "convince",
+        "meaning": "v. 说服",
+        "example": "\"Sarah tried to convince him\""
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "natural history",
+        "meaning": "自然历史",
+        "example": "\"Museum of Natural History\""
+      },
+      {
+        "phrase": "c'mon",
+        "meaning": "来吧，快点",
+        "example": "\"C'mon, Dr. Boog E. Feeva.\""
+      }
+    ],
+    "sentences": [
+      {
+        "english": "Tensions were still high...",
+        "chinese": "紧张气氛仍然很浓……"
+      },
+      {
+        "english": "Sarah tried to convince him... Zuzu tried, too!",
+        "chinese": "Sarah试着说服他……Zuzu也试了！"
+      },
+      {
+        "english": "Drop the Ball, Dog Man!!!",
+        "chinese": "放下球，Dog Man！！！"
+      }
+    ],
+    "dialogues": [
+      {
+        "english": "C'mon, Dr. Boog E. Feeva. - What are we doing here? - You'll see...",
+        "chinese": "来吧，Boog E. Feeva博士。- 我们来这里干嘛？- 你等会就知道了……"
+      }
+    ]
+  }
+}

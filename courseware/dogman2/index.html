@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dog Man 2 英文教学课件</title>
+  <link href="https://fonts.googleapis.com/css2?family=Bangers&family=Fredoka:wght@400;500;600;700&family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../style.css">
+  <style>
+    .book-header {
+      text-align: center;
+      padding: 60px 20px 40px;
+      background: linear-gradient(135deg, #2E7D32 0%, #66BB6A 50%, #1B5E20 100%);
+      color: white;
+      border-bottom: var(--border-comic);
+      margin: -32px -20px 0;
+      position: relative;
+    }
+    .book-header::after {
+      content: '';
+      position: absolute;
+      bottom: 0; left: 0; right: 0; height: 30px;
+      background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1200 30'%3E%3Cpath d='M0,15 C150,25 300,5 450,15 C600,25 750,5 900,15 C1050,25 1200,5 1200,10 L1200,30 L0,30 Z' fill='%23FFF8E1'/%3E%3C/svg%3E") no-repeat bottom/cover;
+    }
+    .book-header h1 {
+      font-family: 'Bangers', cursive;
+      font-size: clamp(2.5rem, 6vw, 4rem);
+      margin-bottom: 4px;
+      text-shadow: 4px 4px 0 rgba(0,0,0,0.3), 6px 6px 0 rgba(0,0,0,0.15);
+      letter-spacing: 0.03em;
+    }
+    .book-header .book-sub {
+      font-family: 'Fredoka', sans-serif;
+      font-size: 1.2rem;
+      opacity: 0.9;
+    }
+    .book-header .book-icon {
+      font-size: 4rem;
+      margin-bottom: 8px;
+      display: block;
+      filter: drop-shadow(3px 3px 0 rgba(0,0,0,0.2));
+    }
+    .book-header .book-author {
+      font-family: 'Nunito', sans-serif;
+      font-size: 0.95rem;
+      opacity: 0.75;
+      margin-top: 6px;
+    }
+    .toc-grid {
+      display: grid;
+      gap: 12px;
+      margin-top: 32px;
+    }
+    .toc-item {
+      display: flex;
+      align-items: center;
+      background: #fff;
+      border: var(--border-comic);
+      border-radius: var(--radius-comic);
+      box-shadow: var(--shadow-comic);
+      padding: 16px 24px;
+      text-decoration: none;
+      color: var(--dark);
+      transition: transform 0.2s;
+    }
+    .toc-item:hover {
+      transform: translateX(8px) rotate(-0.5deg);
+      box-shadow: var(--shadow-pop);
+      background: var(--yellow);
+    }
+    .toc-item .ch-number {
+      font-family: 'Bangers', cursive;
+      font-size: 1.4rem;
+      color: #2E7D32;
+      min-width: 80px;
+      letter-spacing: 0.05em;
+    }
+    .toc-item .ch-info { flex: 1; }
+    .toc-item .ch-info .ch-title { font-family: 'Fredoka', sans-serif; font-size: 1.1rem; font-weight: 600; }
+    .toc-item .ch-info .ch-pages { font-family: 'Nunito', sans-serif; font-size: 0.85rem; color: #888; }
+    .toc-item .ch-arrow { font-family: 'Bangers', cursive; font-size: 1.5rem; color: #2E7D32; opacity: 0.5; }
+    .toc-stats {
+      text-align: center;
+      margin-top: 28px;
+      display: flex;
+      justify-content: center;
+      gap: 12px;
+      flex-wrap: wrap;
+    }
+    .toc-stats span {
+      font-family: 'Fredoka', sans-serif;
+      font-weight: 600;
+      background: #fff;
+      border: 2px solid var(--dark);
+      border-radius: 99px;
+      padding: 8px 18px;
+      box-shadow: 3px 3px 0 rgba(0,0,0,0.6);
+      font-size: 0.85rem;
+    }
+  </style>
+</head>
+<body>
+
+<div class="top-bar">
+  <div class="logo"><span>🐶</span> Dog Man 2 英文课件</div>
+  <nav>
+    <a href="../../index.html" class="back-home">🏠 返回首页</a>
+  </nav>
+</div>
+
+<div class="container">
+  <div class="book-header">
+    <span class="book-icon">🐕</span>
+    <h1>Dog Man 2</h1>
+    <div class="book-sub">Dog Man Unleashed</div>
+    <div class="book-author">by Dav Pilkey</div>
+  </div>
+
+  <div class="toc-grid">
+    <a href="foreword/index.html" class="toc-item completed">
+      <div class="ch-number">📖 前言</div>
+      <div class="ch-info">
+        <div class="ch-title">Foreword: Dog Man: Our Story Thus Far</div>
+        <div class="ch-pages">第5-14页</div>
+      </div>
+      <div class="ch-arrow">→</div>
+    </a>
+    <a href="chapter01/index.html" class="toc-item completed">
+      <div class="ch-number">📖 第1章</div>
+      <div class="ch-info">
+        <div class="ch-title">The Secret Meeting</div>
+        <div class="ch-pages">第15-26页</div>
+      </div>
+      <div class="ch-arrow">→</div>
+    </a>
+    <a href="chapter02/index.html" class="toc-item completed">
+      <div class="ch-number">📖 第2章</div>
+      <div class="ch-info">
+        <div class="ch-title">Penelope's Pets</div>
+        <div class="ch-pages">第27-44页</div>
+      </div>
+      <div class="ch-arrow">→</div>
+    </a>
+    <a href="chapter03/index.html" class="toc-item completed">
+      <div class="ch-number">📖 第3章</div>
+      <div class="ch-info">
+        <div class="ch-title">Happy Birthday, Chief</div>
+        <div class="ch-pages">第45-52页</div>
+      </div>
+      <div class="ch-arrow">→</div>
+    </a>
+    <a href="chapter04/index.html" class="toc-item completed">
+      <div class="ch-number">📖 第4章</div>
+      <div class="ch-info">
+        <div class="ch-title">The Big Robbery</div>
+        <div class="ch-pages">第53-64页</div>
+      </div>
+      <div class="ch-arrow">→</div>
+    </a>
+    <a href="chapter05/index.html" class="toc-item completed">
+      <div class="ch-number">📖 第5章</div>
+      <div class="ch-info">
+        <div class="ch-title">Petey's Big Escape</div>
+        <div class="ch-pages">第65-84页</div>
+      </div>
+      <div class="ch-arrow">→</div>
+    </a>
+    <a href="chapter06/index.html" class="toc-item completed">
+      <div class="ch-number">📖 第6章</div>
+      <div class="ch-info">
+        <div class="ch-title">A Buncha Stuff That Happened Next</div>
+        <div class="ch-pages">第85-100页</div>
+      </div>
+      <div class="ch-arrow">→</div>
+    </a>
+    <a href="chapter07/index.html" class="toc-item completed">
+      <div class="ch-number">📖 第7章</div>
+      <div class="ch-info">
+        <div class="ch-title">Big Fight</div>
+        <div class="ch-pages">第101-121页</div>
+      </div>
+      <div class="ch-arrow">→</div>
+    </a>
+    <a href="chapter08/index.html" class="toc-item completed">
+      <div class="ch-number">📖 第8章</div>
+      <div class="ch-info">
+        <div class="ch-title">Flat Cat Fever</div>
+        <div class="ch-pages">第122-145页</div>
+      </div>
+      <div class="ch-arrow">→</div>
+    </a>
+    <a href="chapter09/index.html" class="toc-item completed">
+      <div class="ch-number">📖 第9章</div>
+      <div class="ch-info">
+        <div class="ch-title">The Mysterious Stranger Returns</div>
+        <div class="ch-pages">第146-162页</div>
+      </div>
+      <div class="ch-arrow">→</div>
+    </a>
+    <a href="chapter10/index.html" class="toc-item completed">
+      <div class="ch-number">📖 第10章</div>
+      <div class="ch-info">
+        <div class="ch-title">An Ice Ending</div>
+        <div class="ch-pages">第163-182页</div>
+      </div>
+      <div class="ch-arrow">→</div>
+    </a>
+    <a href="epilogue/index.html" class="toc-item completed">
+      <div class="ch-number">尾声</div>
+      <div class="ch-info">
+        <div class="ch-title">Epilogue + Epi-Epilogue</div>
+        <div class="ch-pages">第183-197页</div>
+      </div>
+      <div class="ch-arrow">→</div>
+    </a>
+    <a href="bonus/index.html" class="toc-item completed">
+      <div class="ch-number">附赠</div>
+      <div class="ch-info">
+        <div class="ch-title">Bonus Comic + How to Draw</div>
+        <div class="ch-pages">第198-229页</div>
+      </div>
+      <div class="ch-arrow">→</div>
+    </a>
+  </div>
+
+  <div class="toc-stats">
+    <span>📝 核心词汇</span>
+    <span>🔤 常用短语</span>
+    <span>💬 经典例句</span>
+    <span>🎭 经典对白</span>
+  </div>
+</div>
+
+<div class="footer">
+  <p>📚 Dog Man: Unleashed · 英文教学课件 | 使用 PaddleOCR 提取</p>
+</div>
+
+</body>
+</html>

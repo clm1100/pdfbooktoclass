@@ -1,0 +1,60 @@
+{
+  "epilogue": {
+    "title": "Epilogue + Epi-Epilogue",
+    "pages": "183-197",
+    "vocabulary": [
+      {
+        "word": "epilogue",
+        "meaning": "n. 尾声，后记",
+        "example": "\"Epilogue\""
+      },
+      {
+        "word": "celebrate",
+        "meaning": "v. 庆祝",
+        "example": "\"celebrate the victory\""
+      },
+      {
+        "word": "birthday",
+        "meaning": "n. 生日",
+        "example": "\"The BEST Birthday EVER!\""
+      },
+      {
+        "word": "forgive",
+        "meaning": "v. 原谅",
+        "example": "\"forgive and forget\""
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "best ever",
+        "meaning": "有史以来最好",
+        "example": "\"The BEST Birthday EVER!\""
+      },
+      {
+        "phrase": "happy ending",
+        "meaning": "美满结局",
+        "example": "\"a happy ending\""
+      }
+    ],
+    "sentences": [
+      {
+        "english": "The BEST Birthday EVER!",
+        "chinese": "有史以来最棒的生日！"
+      },
+      {
+        "english": "And they all lived happily ever after... sort of.",
+        "chinese": "从此他们过上了幸福的生活……差不多吧。"
+      }
+    ],
+    "dialogues": [
+      {
+        "english": "Happy Birthday, Chief!",
+        "chinese": "生日快乐，局长！"
+      },
+      {
+        "english": "This is the BEST birthday EVER!!!",
+        "chinese": "这是有史以来最棒的生日！！！"
+      }
+    ]
+  }
+}

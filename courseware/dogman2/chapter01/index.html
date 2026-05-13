@@ -1,0 +1,335 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>📖 第1章 - The Secret Meeting - Dog Man 2 英文教学课件</title>
+  <link href="https://fonts.googleapis.com/css2?family=Bangers&family=Fredoka:wght@400;500;600;700&family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../../style.css">
+  <style>
+    .dialogue-icon { color: var(--accent); }
+    .audio-btn {
+      cursor: pointer; display: inline-block;
+      font-size: 1.1rem; margin-right: 4px;
+      transition: transform 0.2s; user-select: none;
+      vertical-align: middle;
+    }
+    .audio-btn:hover { transform: scale(1.3); }
+    .audio-btn-sm { font-size: 0.85rem; }
+    .vocab-card .word .audio-btn { font-size: 1.3rem; }
+    .phrase-item .phrase .audio-btn { font-size: 1.2rem; }
+  </style>
+  <script>
+    function speak(el) {
+      if (window._utterance) { window.speechSynthesis.cancel(); }
+      let text = el.getAttribute('data-text') || el.textContent;
+      text = text.replace(/^["'"]|["'"]$/g, '');
+      window._utterance = new SpeechSynthesisUtterance(text);
+      window._utterance.lang = 'en-US';
+      window._utterance.rate = 0.85;
+      window.speechSynthesis.speak(window._utterance);
+    }
+  </script>
+</head>
+<body>
+
+<div class="top-bar">
+  <div class="logo"><span>🐶</span> Dog Man 2 英文课件</div>
+  <nav>
+    <a href="../index.html" class="back-home">🏠 返回目录</a>
+    <a href="../foreword/index.html">前言</a>
+    <a href="../chapter02/index.html">第2章</a>
+  </nav>
+</div>
+
+<div class="container">
+
+  <div class="hero">
+    <div class="chapter-badge">📖 第1章</div>
+    <h1>The Secret Meeting</h1>
+    <p class="subtitle">第1章 · 第15-26页</p>
+  </div>
+
+  <!-- Vocabulary -->
+  <div class="section-title">
+    <span class="icon">📝</span>
+    <h2>Vocabulary · 核心词汇</h2>
+  </div>
+  <div class="vocab-grid">
+    <div class="vocab-card">
+      <div class="word">
+        <span class="audio-btn" data-text="obnoxious" onclick="speak(this)">🔊</span>
+        obnoxious
+      </div>
+      <div class="meaning">adj. 讨厌的，烦人的</div>
+      <div class="example">
+        <span class="audio-btn audio-btn-sm" data-text="Dog Man was being very obnoxious." onclick="speak(this)">🔊</span>
+        "Dog Man was being very obnoxious."
+      </div>
+    </div>
+    <div class="vocab-card">
+      <div class="word">
+        <span class="audio-btn" data-text="canine" onclick="speak(this)">🔊</span>
+        canine
+      </div>
+      <div class="meaning">adj. 犬的，犬科的</div>
+      <div class="example">
+        <span class="audio-btn audio-btn-sm" data-text="WILL our hero be able to overcome his canine nature and be a better man?" onclick="speak(this)">🔊</span>
+        "WILL our hero be able to overcome his canine nature and be a better man?"
+      </div>
+    </div>
+    <div class="vocab-card">
+      <div class="word">
+        <span class="audio-btn" data-text="suspense" onclick="speak(this)">🔊</span>
+        suspense
+      </div>
+      <div class="meaning">n. 悬念，紧张感</div>
+      <div class="example">
+        <span class="audio-btn audio-btn-sm" data-text="If you like action... suspense..." onclick="speak(this)">🔊</span>
+        "If you like action... suspense..."
+      </div>
+    </div>
+    <div class="vocab-card">
+      <div class="word">
+        <span class="audio-btn" data-text="lonely" onclick="speak(this)">🔊</span>
+        lonely
+      </div>
+      <div class="meaning">adj. 孤独的</div>
+      <div class="example">
+        <span class="audio-btn audio-btn-sm" data-text="Chief is very lonely." onclick="speak(this)">🔊</span>
+        "Chief is very lonely."
+      </div>
+    </div>
+    <div class="vocab-card">
+      <div class="word">
+        <span class="audio-btn" data-text="filthy" onclick="speak(this)">🔊</span>
+        filthy
+      </div>
+      <div class="meaning">adj. 肮脏的</div>
+      <div class="example">
+        <span class="audio-btn audio-btn-sm" data-text="they aren't filthy and obnoxious like dogs" onclick="speak(this)">🔊</span>
+        "they aren't filthy and obnoxious like dogs"
+      </div>
+    </div>
+    <div class="vocab-card">
+      <div class="word">
+        <span class="audio-btn" data-text="hurry" onclick="speak(this)">🔊</span>
+        hurry
+      </div>
+      <div class="meaning">v. 赶快，匆忙</div>
+      <div class="example">
+        <span class="audio-btn audio-btn-sm" data-text="Hey, we gotta hurry! Chief will be back in two minutes!" onclick="speak(this)">🔊</span>
+        "Hey, we gotta hurry! Chief will be back in two minutes!"
+      </div>
+    </div>
+    <div class="vocab-card">
+      <div class="word">
+        <span class="audio-btn" data-text="overcome" onclick="speak(this)">🔊</span>
+        overcome
+      </div>
+      <div class="meaning">v. 克服</div>
+      <div class="example">
+        <span class="audio-btn audio-btn-sm" data-text="WILL our hero be able to overcome his canine nature?" onclick="speak(this)">🔊</span>
+        "WILL our hero be able to overcome his canine nature?"
+      </div>
+    </div>
+    <div class="vocab-card">
+      <div class="word">
+        <span class="audio-btn" data-text="habit" onclick="speak(this)">🔊</span>
+        habit
+      </div>
+      <div class="meaning">n. 习惯</div>
+      <div class="example">
+        <span class="audio-btn audio-btn-sm" data-text="Or WILL his bad habits get the best of him?" onclick="speak(this)">🔊</span>
+        "Or WILL his bad habits get the best of him?"
+      </div>
+    </div>
+    <div class="vocab-card">
+      <div class="word">
+        <span class="audio-btn" data-text="decoration" onclick="speak(this)">🔊</span>
+        decoration
+      </div>
+      <div class="meaning">n. 装饰，装饰品</div>
+      <div class="example">
+        <span class="audio-btn audio-btn-sm" data-text="We'll do the decorations!!!" onclick="speak(this)">🔊</span>
+        "We'll do the decorations!!!"
+      </div>
+    </div>
+    <div class="vocab-card">
+      <div class="word">
+        <span class="audio-btn" data-text="settled" onclick="speak(this)">🔊</span>
+        settled
+      </div>
+      <div class="meaning">adj. 决定的，确定的</div>
+      <div class="example">
+        <span class="audio-btn audio-btn-sm" data-text="OK, it's settled!" onclick="speak(this)">🔊</span>
+        "OK, it's settled!"
+      </div>
+    </div>
+  </div>
+
+  <!-- Phrases -->
+  <div class="section-title">
+    <span class="icon">🔤</span>
+    <h2>Phrases · 常用短语</h2>
+  </div>
+  <div class="phrases-list">
+    <div class="phrase-item">
+      <div class="phrase">
+        <span class="audio-btn" data-text="get the best of" onclick="speak(this)">🔊</span>
+        get the best of
+      </div>
+      <div class="meaning">战胜，占上风</div>
+      <div class="example">
+        <span class="audio-btn audio-btn-sm" data-text="Or WILL his bad habits get the best of him?" onclick="speak(this)">🔊</span>
+        "Or WILL his bad habits get the best of him?"
+      </div>
+    </div>
+    <div class="phrase-item">
+      <div class="phrase">
+        <span class="audio-btn" data-text="cut it out" onclick="speak(this)">🔊</span>
+        cut it out
+      </div>
+      <div class="meaning">住手，停下来</div>
+      <div class="example">
+        <span class="audio-btn audio-btn-sm" data-text="cut it out!!!" onclick="speak(this)">🔊</span>
+        "cut it out!!!"
+      </div>
+    </div>
+    <div class="phrase-item">
+      <div class="phrase">
+        <span class="audio-btn" data-text="let's have a party" onclick="speak(this)">🔊</span>
+        let's have a party
+      </div>
+      <div class="meaning">我们开派对吧</div>
+      <div class="example">
+        <span class="audio-btn audio-btn-sm" data-text="Chief's birthday is Today!!! Let's have a Party!" onclick="speak(this)">🔊</span>
+        "Chief's birthday is Today!!! Let's have a Party!"
+      </div>
+    </div>
+    <div class="phrase-item">
+      <div class="phrase">
+        <span class="audio-btn" data-text="keep someone company" onclick="speak(this)">🔊</span>
+        keep someone company
+      </div>
+      <div class="meaning">陪伴某人</div>
+      <div class="example">
+        <span class="audio-btn audio-btn-sm" data-text="Let's get him a pet to keep him company." onclick="speak(this)">🔊</span>
+        "Let's get him a pet to keep him company."
+      </div>
+    </div>
+    <div class="phrase-item">
+      <div class="phrase">
+        <span class="audio-btn" data-text="in charge of" onclick="speak(this)">🔊</span>
+        in charge of
+      </div>
+      <div class="meaning">负责</div>
+      <div class="example">
+        <span class="audio-btn audio-btn-sm" data-text="I'm putting you in charge of buying a fish!" onclick="speak(this)">🔊</span>
+        "I'm putting you in charge of buying a fish!"
+      </div>
+    </div>
+    <div class="phrase-item">
+      <div class="phrase">
+        <span class="audio-btn" data-text="roll around in" onclick="speak(this)">🔊</span>
+        roll around in
+      </div>
+      <div class="meaning">在……里打滚</div>
+      <div class="example">
+        <span class="audio-btn audio-btn-sm" data-text="he liked to roll around in dead fish" onclick="speak(this)">🔊</span>
+        "he liked to roll around in dead fish"
+      </div>
+    </div>
+  </div>
+
+  <!-- Sentences -->
+  <div class="section-title">
+    <span class="icon">💬</span>
+    <h2>Sentences · 经典例句</h2>
+  </div>
+  <table class="sentences-table">
+    <tr><td><div class="num">1</div></td><td>
+      <div class="eng"><span class="audio-btn" data-text="Dog Man, you are an awesome cop. But you're a bad doggy!" onclick="speak(this)">🔊</span> Dog Man, you are an awesome cop. But you're a bad doggy!</div>
+      <div class="cn">Dog Man，你是个很棒的警察。但你是只坏狗狗！</div>
+    </td></tr>
+    <tr><td><div class="num">2</div></td><td>
+      <div class="eng"><span class="audio-btn" data-text="Chief's birthday is today! Let's have a party!" onclick="speak(this)">🔊</span> Chief's birthday is today! Let's have a party!</div>
+      <div class="cn">今天是局长的生日！我们开派对吧！</div>
+    </td></tr>
+    <tr><td><div class="num">3</div></td><td>
+      <div class="eng"><span class="audio-btn" data-text="Chief is always forgetting stuff. Let's get him these 'Brain Dots' to make him smarter." onclick="speak(this)">🔊</span> Chief is always forgetting stuff. Let's get him these 'Brain Dots' to make him smarter.</div>
+      <div class="cn">局长总是忘事。我们给他买这些'聪明豆'让他变聪明吧。</div>
+    </td></tr>
+    <tr><td><div class="num">4</div></td><td>
+      <div class="eng"><span class="audio-btn" data-text="Chief is very lonely. Let's get him a pet to keep him company." onclick="speak(this)">🔊</span> Chief is very lonely. Let's get him a pet to keep him company.</div>
+      <div class="cn">局长很孤独。我们给他买个宠物陪伴他吧。</div>
+    </td></tr>
+    <tr><td><div class="num">5</div></td><td>
+      <div class="eng"><span class="audio-btn" data-text="Fish are awesome pets. They aren't filthy and obnoxious like dogs." onclick="speak(this)">🔊</span> Fish are awesome pets. They aren't filthy and obnoxious like dogs.</div>
+      <div class="cn">鱼是很棒的宠物。它们不像狗那样又脏又烦人。</div>
+    </td></tr>
+    <tr><td><div class="num">6</div></td><td>
+      <div class="eng"><span class="audio-btn" data-text="Dog Man, I'm putting you in charge of buying a fish! But remember—don't buy a dead one!" onclick="speak(this)">🔊</span> Dog Man, I'm putting you in charge of buying a fish! But remember—don't buy a dead one!</div>
+      <div class="cn">Dog Man，我派你负责买鱼！但记住——别买死的！</div>
+    </td></tr>
+    <tr><td><div class="num">7</div></td><td>
+      <div class="eng"><span class="audio-btn" data-text="Who wants to go to the pet store? Who wants to buy a fish? Who's a good fish buyer???" onclick="speak(this)">🔊</span> Who wants to go to the pet store? Who wants to buy a fish? Who's a good fish buyer???</div>
+      <div class="cn">谁想去宠物店？谁想买鱼？谁是好鱼买家？？？</div>
+    </td></tr>
+  </table>
+
+      <div class="section-title">
+        <span class="icon">🎭</span>
+        <h2>Dialogues · 经典对白</h2>
+      </div>
+      <table class="sentences-table">
+        <tr><td><div class="num">1</div></td><td>
+      <div class="eng"><span class="audio-btn" data-text="Cut it out!!! Stop it, Dog Man! Let Go!!!" onclick="speak(this)">🔊</span> Cut it out!!! Stop it, Dog Man! Let Go!!!</div>
+      <div class="cn">住手！！！停下来，Dog Man！松手！！！</div>
+    </td></tr>
+    <tr><td><div class="num">2</div></td><td>
+      <div class="eng"><span class="audio-btn" data-text="Chief's birthday is Today!!! Let's have a Party! — We can all help plan it!!!" onclick="speak(this)">🔊</span> Chief's birthday is Today!!! Let's have a Party! — We can all help plan it!!!</div>
+      <div class="cn">今天是局长的生日！！！我们开派对吧！— 我们都可以帮忙筹备！！！</div>
+    </td></tr>
+    <tr><td><div class="num">3</div></td><td>
+      <div class="eng"><span class="audio-btn" data-text="I'll make a card! — I'll bake a cake! — We'll do the decorations!!!" onclick="speak(this)">🔊</span> I'll make a card! — I'll bake a cake! — We'll do the decorations!!!</div>
+      <div class="cn">我做贺卡！— 我烤蛋糕！— 我们做装饰！！！</div>
+    </td></tr>
+    <tr><td><div class="num">4</div></td><td>
+      <div class="eng"><span class="audio-btn" data-text="What should we get him? — Chief is always forgetting stuff. I know! Let's get him these 'Brain Dots' to make him smarter. — Good thinking!!!" onclick="speak(this)">🔊</span> What should we get him? — Chief is always forgetting stuff. I know! Let's get him these 'Brain Dots' to make him smarter. — Good thinking!!!</div>
+      <div class="cn">我们该给他买什么？— 局长总是忘事。我知道！给他买这些'聪明豆'让他变聪明。— 好主意！！！</div>
+    </td></tr>
+    <tr><td><div class="num">5</div></td><td>
+      <div class="eng"><span class="audio-btn" data-text="Chief is very lonely. Let's get him a pet to keep him company. — What kind of pet? — How about a fish?" onclick="speak(this)">🔊</span> Chief is very lonely. Let's get him a pet to keep him company. — What kind of pet? — How about a fish?</div>
+      <div class="cn">局长很孤独。我们给他买个宠物陪伴他吧。— 什么宠物？— 鱼怎么样？</div>
+    </td></tr>
+    <tr><td><div class="num">6</div></td><td>
+      <div class="eng"><span class="audio-btn" data-text="Dog Man, I'm putting you in charge of buying a fish! But remember—don't buy a dead one! Chief does NOT like to roll around in dead fish." onclick="speak(this)">🔊</span> Dog Man, I'm putting you in charge of buying a fish! But remember—don't buy a dead one! Chief does NOT like to roll around in dead fish.</div>
+      <div class="cn">Dog Man，我派你负责买鱼！但记住——别买死的！局长可不喜欢在死鱼里打滚。</div>
+    </td></tr>
+      </table>
+  <!-- Summary -->
+  <div class="summary-box">
+    <h3>🌟 📖 第1章 小结</h3>
+    <p>局长生日快到了！警察们秘密策划派对——做贺卡、烤蛋糕。Dog Man被派去买鱼作为礼物，但要记住：别买死的！</p>
+    <div class="key-points">
+      <span>📝 10 个核心单词</span>
+      <span>🔤 6 个常用短语</span>
+      <span>💬 7 个经典例句</span>
+      <span>🎭 6 段经典对白</span>
+    </div>
+  </div>
+
+  <div class="page-nav">
+    <a href="../foreword/index.html">◀ 前言</a>
+    <a href="../chapter02/index.html">第2章 ▶</a>
+  </div>
+
+</div>
+
+<div class="footer">
+  <p>📚 Dog Man: Unleashed · 英文教学课件 | 使用 PaddleOCR 提取</p>
+</div>
+
+</body>
+</html>

@@ -1,0 +1,90 @@
+{
+  "bonus": {
+    "title": "Bonus Comic: Dog Man and the Wrath of Petey + How to Draw",
+    "pages": "198-229",
+    "vocabulary": [
+      {
+        "word": "bonus",
+        "meaning": "n. 额外内容，奖励",
+        "example": "\"BONUS COMIX\""
+      },
+      {
+        "word": "kindergarten",
+        "meaning": "n. 幼儿园",
+        "example": "\"back when we were in Kindergarten\""
+      },
+      {
+        "word": "wrath",
+        "meaning": "n. 愤怒，暴怒",
+        "example": "\"The Wrath of Petey\""
+      },
+      {
+        "word": "carefree",
+        "meaning": "adj. 无忧无虑的",
+        "example": "\"the carefree days of our youths\""
+      },
+      {
+        "word": "youth",
+        "meaning": "n. 青春",
+        "example": "\"the carefree days of our youths\""
+      },
+      {
+        "word": "juice box",
+        "meaning": "n. 果汁盒",
+        "example": "\"Juice boxes.. nap time..\""
+      },
+      {
+        "word": "nap",
+        "meaning": "n. 小睡，午觉",
+        "example": "\"nap time\""
+      },
+      {
+        "word": "draw",
+        "meaning": "v. 画画",
+        "example": "\"How to Draw\""
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "bonus comic",
+        "meaning": "附赠漫画",
+        "example": "\"BONUS COMIX\""
+      },
+      {
+        "phrase": "how to draw",
+        "meaning": "如何画...",
+        "example": "\"How to Draw\""
+      },
+      {
+        "phrase": "chapter books",
+        "meaning": "章节书",
+        "example": "\"A fun introduction to chapter books.\""
+      },
+      {
+        "phrase": "nap time",
+        "meaning": "午睡时间",
+        "example": "\"Juice boxes.. nap time..\""
+      }
+    ],
+    "sentences": [
+      {
+        "english": "This next comic was something we made back when we were in Kindergarten... back in the carefree days of our youths.",
+        "chinese": "下一个漫画是我们在幼儿园时画的……在那无忧无虑的青春岁月。"
+      },
+      {
+        "english": "Ahhh, I remember them well. Juice boxes.. nap time..",
+        "chinese": "啊，我记得很清楚。果汁盒……午睡时间……"
+      },
+      {
+        "english": "A fun introduction to chapter books.",
+        "chinese": "章节书的趣味入门。"
+      }
+    ],
+    "dialogues": [
+      {
+        "english": "Ahhh, I remember them well. Juice boxes.. nap time..",
+        "chinese": "啊，我记得很清楚。果汁盒……午睡时间……"
+      }
+    ]
+  }
+}

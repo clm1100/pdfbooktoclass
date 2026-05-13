@@ -1,0 +1,79 @@
+{
+  "chapter07": {
+    "title": "Chapter 7: Big Fight",
+    "pages": "101-121",
+    "vocabulary": [
+      {
+        "word": "convince",
+        "meaning": "v. 说服，使信服",
+        "example": "\"Sarah tried to convince him...\""
+      },
+      {
+        "word": "reason",
+        "meaning": "n. 理性，道理",
+        "example": "\"Even Chief couldn't make Dog Man listen to reason.\""
+      },
+      {
+        "word": "tension",
+        "meaning": "n. 紧张局势",
+        "example": "\"Tensions were still high...\""
+      },
+      {
+        "word": "fever",
+        "meaning": "n. 狂热，发烧",
+        "example": "\"Flat Cat Fever\""
+      },
+      {
+        "word": "natural",
+        "meaning": "adj. 自然的",
+        "example": "\"Museum of Natural History\""
+      },
+      {
+        "word": "flat",
+        "meaning": "adj. 扁平的",
+        "example": "\"Flat Cat Fever\""
+      },
+      {
+        "word": "patented",
+        "meaning": "adj. 专利的",
+        "example": "\"my patented Love Ray\""
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "listen to reason",
+        "meaning": "听道理，听从劝告",
+        "example": "\"Even Chief couldn't make Dog Man listen to reason.\""
+      },
+      {
+        "phrase": "let go of",
+        "meaning": "放手，松开",
+        "example": "\"Dog Man would not let go of the ball.\""
+      }
+    ],
+    "sentences": [
+      {
+        "english": "Dog Man would not let go of the ball.",
+        "chinese": "Dog Man就是不肯松开那个球。"
+      },
+      {
+        "english": "Even Chief couldn't make Dog Man listen to reason.",
+        "chinese": "连局长都无法让Dog Man听道理。"
+      },
+      {
+        "english": "That crazy dog-headed cop is never gonna let go!",
+        "chinese": "那个疯狗头警察永远不会松手！"
+      }
+    ],
+    "dialogues": [
+      {
+        "english": "Drop the Ball, Dog Man!!!",
+        "chinese": "放下球，Dog Man！！！"
+      },
+      {
+        "english": "That crazy dog-headed cop is never gonna let go! - Fortunately, I have a plan!",
+        "chinese": "那个疯狗头警察永远不会松手的！- 幸好，我有个计划！"
+      }
+    ]
+  }
+}

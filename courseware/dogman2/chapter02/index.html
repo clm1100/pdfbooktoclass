@@ -1,0 +1,320 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>📖 第2章 - Penelope's Pets - Dog Man 2 英文教学课件</title>
+  <link href="https://fonts.googleapis.com/css2?family=Bangers&family=Fredoka:wght@400;500;600;700&family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../../style.css">
+  <style>
+    .dialogue-icon { color: var(--accent); }
+    .audio-btn {
+      cursor: pointer; display: inline-block;
+      font-size: 1.1rem; margin-right: 4px;
+      transition: transform 0.2s; user-select: none;
+      vertical-align: middle;
+    }
+    .audio-btn:hover { transform: scale(1.3); }
+    .audio-btn-sm { font-size: 0.85rem; }
+    .vocab-card .word .audio-btn { font-size: 1.3rem; }
+    .phrase-item .phrase .audio-btn { font-size: 1.2rem; }
+  </style>
+  <script>
+    function speak(el) {
+      if (window._utterance) { window.speechSynthesis.cancel(); }
+      let text = el.getAttribute('data-text') || el.textContent;
+      text = text.replace(/^["'"]|["'"]$/g, '');
+      window._utterance = new SpeechSynthesisUtterance(text);
+      window._utterance.lang = 'en-US';
+      window._utterance.rate = 0.85;
+      window.speechSynthesis.speak(window._utterance);
+    }
+  </script>
+</head>
+<body>
+
+<div class="top-bar">
+  <div class="logo"><span>🐶</span> Dog Man 2 英文课件</div>
+  <nav>
+    <a href="../index.html" class="back-home">🏠 返回目录</a>
+    <a href="../chapter01/index.html">第1章</a>
+    <a href="../chapter03/index.html">第3章</a>
+  </nav>
+</div>
+
+<div class="container">
+
+  <div class="hero">
+    <div class="chapter-badge">📖 第2章</div>
+    <h1>Penelope's Pets</h1>
+    <p class="subtitle">第2章 · 第27-44页</p>
+  </div>
+
+  <!-- Vocabulary -->
+  <div class="section-title">
+    <span class="icon">📝</span>
+    <h2>Vocabulary · 核心词汇</h2>
+  </div>
+  <div class="vocab-grid">
+    <div class="vocab-card">
+      <div class="word">
+        <span class="audio-btn" data-text="kibble" onclick="speak(this)">🔊</span>
+        kibble
+      </div>
+      <div class="meaning">n. (宠物)干粮</div>
+      <div class="example">
+        <span class="audio-btn audio-btn-sm" data-text="He sampled all of the kibbles...." onclick="speak(this)">🔊</span>
+        "He sampled all of the kibbles...."
+      </div>
+    </div>
+    <div class="vocab-card">
+      <div class="word">
+        <span class="audio-btn" data-text="sample" onclick="speak(this)">🔊</span>
+        sample
+      </div>
+      <div class="meaning">v. 品尝，试用</div>
+      <div class="example">
+        <span class="audio-btn audio-btn-sm" data-text="He sampled all of the kibbles...." onclick="speak(this)">🔊</span>
+        "He sampled all of the kibbles...."
+      </div>
+    </div>
+    <div class="vocab-card">
+      <div class="word">
+        <span class="audio-btn" data-text="fluffy" onclick="speak(this)">🔊</span>
+        fluffy
+      </div>
+      <div class="meaning">adj. 毛茸茸的</div>
+      <div class="example">
+        <span class="audio-btn audio-btn-sm" data-text="She was fluffy." onclick="speak(this)">🔊</span>
+        "She was fluffy."
+      </div>
+    </div>
+    <div class="vocab-card">
+      <div class="word">
+        <span class="audio-btn" data-text="wicked" onclick="speak(this)">🔊</span>
+        wicked
+      </div>
+      <div class="meaning">adj. 邪恶的，坏的</div>
+      <div class="example">
+        <span class="audio-btn audio-btn-sm" data-text="with a wicked heart and a soul as dark as a thousand midnights" onclick="speak(this)">🔊</span>
+        "with a wicked heart and a soul as dark as a thousand midnights"
+      </div>
+    </div>
+    <div class="vocab-card">
+      <div class="word">
+        <span class="audio-btn" data-text="bullied" onclick="speak(this)">🔊</span>
+        bullied
+      </div>
+      <div class="meaning">v. 欺负，霸凌 (bully的过去式)</div>
+      <div class="example">
+        <span class="audio-btn audio-btn-sm" data-text="bullied each fish who dared to cross his wretched path" onclick="speak(this)">🔊</span>
+        "bullied each fish who dared to cross his wretched path"
+      </div>
+    </div>
+    <div class="vocab-card">
+      <div class="word">
+        <span class="audio-btn" data-text="wretched" onclick="speak(this)">🔊</span>
+        wretched
+      </div>
+      <div class="meaning">adj. 可怜的，恶劣的</div>
+      <div class="example">
+        <span class="audio-btn audio-btn-sm" data-text="cross his wretched path" onclick="speak(this)">🔊</span>
+        "cross his wretched path"
+      </div>
+    </div>
+    <div class="vocab-card">
+      <div class="word">
+        <span class="audio-btn" data-text="suspect" onclick="speak(this)">🔊</span>
+        suspect
+      </div>
+      <div class="meaning">v. 怀疑，猜想</div>
+      <div class="example">
+        <span class="audio-btn audio-btn-sm" data-text="A-HA! Just as I suspected!!!" onclick="speak(this)">🔊</span>
+        "A-HA! Just as I suspected!!!"
+      </div>
+    </div>
+    <div class="vocab-card">
+      <div class="word">
+        <span class="audio-btn" data-text="plastic" onclick="speak(this)">🔊</span>
+        plastic
+      </div>
+      <div class="meaning">adj. 塑料的</div>
+      <div class="example">
+        <span class="audio-btn audio-btn-sm" data-text="Stole every tiny plastic treasure chest" onclick="speak(this)">🔊</span>
+        "Stole every tiny plastic treasure chest"
+      </div>
+    </div>
+    <div class="vocab-card">
+      <div class="word">
+        <span class="audio-btn" data-text="treasure" onclick="speak(this)">🔊</span>
+        treasure
+      </div>
+      <div class="meaning">n. 宝藏，珍宝</div>
+      <div class="example">
+        <span class="audio-btn audio-btn-sm" data-text="plastic treasure chest" onclick="speak(this)">🔊</span>
+        "plastic treasure chest"
+      </div>
+    </div>
+    <div class="vocab-card">
+      <div class="word">
+        <span class="audio-btn" data-text="complaining" onclick="speak(this)">🔊</span>
+        complaining
+      </div>
+      <div class="meaning">n. 抱怨</div>
+      <div class="example">
+        <span class="audio-btn audio-btn-sm" data-text="Hey, it's free—so NO complaining!" onclick="speak(this)">🔊</span>
+        "Hey, it's free—so NO complaining!"
+      </div>
+    </div>
+  </div>
+
+  <!-- Phrases -->
+  <div class="section-title">
+    <span class="icon">🔤</span>
+    <h2>Phrases · 常用短语</h2>
+  </div>
+  <div class="phrases-list">
+    <div class="phrase-item">
+      <div class="phrase">
+        <span class="audio-btn" data-text="total pain" onclick="speak(this)">🔊</span>
+        total pain
+      </div>
+      <div class="meaning">十足的麻烦/讨厌鬼</div>
+      <div class="example">
+        <span class="audio-btn audio-btn-sm" data-text="He was a total pain!!!" onclick="speak(this)">🔊</span>
+        "He was a total pain!!!"
+      </div>
+    </div>
+    <div class="phrase-item">
+      <div class="phrase">
+        <span class="audio-btn" data-text="on sale" onclick="speak(this)">🔊</span>
+        on sale
+      </div>
+      <div class="meaning">打折出售</div>
+      <div class="example">
+        <span class="audio-btn audio-btn-sm" data-text="DOG Bones on sale" onclick="speak(this)">🔊</span>
+        "DOG Bones on sale"
+      </div>
+    </div>
+    <div class="phrase-item">
+      <div class="phrase">
+        <span class="audio-btn" data-text="take over" onclick="speak(this)">🔊</span>
+        take over
+      </div>
+      <div class="meaning">接管，占领</div>
+      <div class="example">
+        <span class="audio-btn audio-btn-sm" data-text="he took over all of the little castles" onclick="speak(this)">🔊</span>
+        "he took over all of the little castles"
+      </div>
+    </div>
+    <div class="phrase-item">
+      <div class="phrase">
+        <span class="audio-btn" data-text="cross one's path" onclick="speak(this)">🔊</span>
+        cross one's path
+      </div>
+      <div class="meaning">与某人作对，挡某人的路</div>
+      <div class="example">
+        <span class="audio-btn audio-btn-sm" data-text="bullied each fish who dared to cross his wretched path" onclick="speak(this)">🔊</span>
+        "bullied each fish who dared to cross his wretched path"
+      </div>
+    </div>
+    <div class="phrase-item">
+      <div class="phrase">
+        <span class="audio-btn" data-text="bucks plus tax" onclick="speak(this)">🔊</span>
+        bucks plus tax
+      </div>
+      <div class="meaning">几块钱加税</div>
+      <div class="example">
+        <span class="audio-btn audio-btn-sm" data-text="That fish costs 5 bucks plus tax!" onclick="speak(this)">🔊</span>
+        "That fish costs 5 bucks plus tax!"
+      </div>
+    </div>
+  </div>
+
+  <!-- Sentences -->
+  <div class="section-title">
+    <span class="icon">💬</span>
+    <h2>Sentences · 经典例句</h2>
+  </div>
+  <table class="sentences-table">
+    <tr><td><div class="num">1</div></td><td>
+      <div class="eng"><span class="audio-btn" data-text="The pet store people did not like Dog Man 'cuz he was a total pain!" onclick="speak(this)">🔊</span> The pet store people did not like Dog Man 'cuz he was a total pain!</div>
+      <div class="cn">宠物店的人不喜欢Dog Man，因为他实在太讨厌了！</div>
+    </td></tr>
+    <tr><td><div class="num">2</div></td><td>
+      <div class="eng"><span class="audio-btn" data-text="She was beautiful. She was fluffy. And she smelled great, too." onclick="speak(this)">🔊</span> She was beautiful. She was fluffy. And she smelled great, too.</div>
+      <div class="cn">她很美。她毛茸茸的。而且闻起来也很香。</div>
+    </td></tr>
+    <tr><td><div class="num">3</div></td><td>
+      <div class="eng"><span class="audio-btn" data-text="It came to our pet shop last Friday the 13th... with a wicked heart and a soul as dark as a thousand midnights!!!" onclick="speak(this)">🔊</span> It came to our pet shop last Friday the 13th... with a wicked heart and a soul as dark as a thousand midnights!!!</div>
+      <div class="cn">它在上个黑色星期五来到我们的宠物店……带着邪恶的心和暗如千夜的灵魂！！！</div>
+    </td></tr>
+    <tr><td><div class="num">4</div></td><td>
+      <div class="eng"><span class="audio-btn" data-text="Look upon the fishy face of EVIL!!!" onclick="speak(this)">🔊</span> Look upon the fishy face of EVIL!!!</div>
+      <div class="cn">看看这张鱼的邪恶面孔！！！</div>
+    </td></tr>
+    <tr><td><div class="num">5</div></td><td>
+      <div class="eng"><span class="audio-btn" data-text="Here you go, Dog Man! Your very own 'Butterfly Fish'! Hey, it's free—so NO complaining!" onclick="speak(this)">🔊</span> Here you go, Dog Man! Your very own 'Butterfly Fish'! Hey, it's free—so NO complaining!</div>
+      <div class="cn">给你，Dog Man！你自己的'蝴蝶鱼'！嘿，免费的——所以别抱怨！</div>
+    </td></tr>
+  </table>
+
+      <div class="section-title">
+        <span class="icon">🎭</span>
+        <h2>Dialogues · 经典对白</h2>
+      </div>
+      <table class="sentences-table">
+        <tr><td><div class="num">1</div></td><td>
+      <div class="eng"><span class="audio-btn" data-text="Oh, NO! It's that dog-headed cop again!" onclick="speak(this)">🔊</span> Oh, NO! It's that dog-headed cop again!</div>
+      <div class="cn">哦不！又是那个狗头警察！</div>
+    </td></tr>
+    <tr><td><div class="num">2</div></td><td>
+      <div class="eng"><span class="audio-btn" data-text="He sampled all of the kibbles... he licked all of the bones... and he played with all of the balls." onclick="speak(this)">🔊</span> He sampled all of the kibbles... he licked all of the bones... and he played with all of the balls.</div>
+      <div class="cn">他尝了所有的狗粮……舔了所有的骨头……还玩了所有的球。</div>
+    </td></tr>
+    <tr><td><div class="num">3</div></td><td>
+      <div class="eng"><span class="audio-btn" data-text="Cut it out, Dog Man! Look at the mess you made! Is that any way for a cop to behave?!?" onclick="speak(this)">🔊</span> Cut it out, Dog Man! Look at the mess you made! Is that any way for a cop to behave?!?</div>
+      <div class="cn">住手，Dog Man！看看你搞的烂摊子！这像一个警察该做的事吗？！？</div>
+    </td></tr>
+    <tr><td><div class="num">4</div></td><td>
+      <div class="eng"><span class="audio-btn" data-text="That one's dead! — Are you sure you wanna buy a dead fish? — Whatever you do, don't buy a dead fish!" onclick="speak(this)">🔊</span> That one's dead! — Are you sure you wanna buy a dead fish? — Whatever you do, don't buy a dead fish!</div>
+      <div class="cn">那条是死的！— 你确定要买条死鱼？— 不管你怎么做，千万别买死鱼！</div>
+    </td></tr>
+    <tr><td><div class="num">5</div></td><td>
+      <div class="eng"><span class="audio-btn" data-text="A-HA! Just as I suspected!!! Dog Man wants to buy a fish, but he ain't got no money!!!" onclick="speak(this)">🔊</span> A-HA! Just as I suspected!!! Dog Man wants to buy a fish, but he ain't got no money!!!</div>
+      <div class="cn">啊哈！正如我所料！！！Dog Man想买鱼，但他没钱！！！</div>
+    </td></tr>
+    <tr><td><div class="num">6</div></td><td>
+      <div class="eng"><span class="audio-btn" data-text="Hey, let's give him that evil fish. — What evil fish? — Follow me!!!" onclick="speak(this)">🔊</span> Hey, let's give him that evil fish. — What evil fish? — Follow me!!!</div>
+      <div class="cn">嘿，我们把那条邪恶的鱼给他吧。— 什么邪恶的鱼？— 跟我来！！！</div>
+    </td></tr>
+    <tr><td><div class="num">7</div></td><td>
+      <div class="eng"><span class="audio-btn" data-text="Look upon the fishy face of EVIL!!! — So we should give him to Dog Man? — Yeah, why not?" onclick="speak(this)">🔊</span> Look upon the fishy face of EVIL!!! — So we should give him to Dog Man? — Yeah, why not?</div>
+      <div class="cn">看看这张鱼的邪恶面孔！！！— 那我们把它给Dog Man？— 好啊，为什么不呢？</div>
+    </td></tr>
+      </table>
+  <!-- Summary -->
+  <div class="summary-box">
+    <h3>🌟 📖 第2章 小结</h3>
+    <p>Dog Man去宠物店买鱼，但他是宠物店的噩梦——尝狗粮、舔骨头、玩球。店员给了他一条邪恶的蝴蝶鱼Flippy！</p>
+    <div class="key-points">
+      <span>📝 10 个核心单词</span>
+      <span>🔤 5 个常用短语</span>
+      <span>💬 5 个经典例句</span>
+      <span>🎭 7 段经典对白</span>
+    </div>
+  </div>
+
+  <div class="page-nav">
+    <a href="../chapter01/index.html">◀ 第1章</a>
+    <a href="../chapter03/index.html">第3章 ▶</a>
+  </div>
+
+</div>
+
+<div class="footer">
+  <p>📚 Dog Man: Unleashed · 英文教学课件 | 使用 PaddleOCR 提取</p>
+</div>
+
+</body>
+</html>

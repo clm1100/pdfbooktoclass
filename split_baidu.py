@@ -36,6 +36,24 @@ BOOKS = {
             ('chapter11', 221, 225),
         ],
     },
+    'dogman2': {
+        'json_file': 'Dog_Man_2_by_PaddleOCR-VL-1.5.json',
+        'pages': [
+            ('foreword',   5, 14),
+            ('chapter01', 15, 26),
+            ('chapter02', 27, 44),
+            ('chapter03', 45, 52),
+            ('chapter04', 53, 64),
+            ('chapter05', 65, 84),
+            ('chapter06', 85, 100),
+            ('chapter07', 101, 121),
+            ('chapter08', 122, 145),
+            ('chapter09', 146, 162),
+            ('chapter10', 163, 182),
+            ('epilogue',  183, 197),
+            ('bonus',     198, 229),
+        ],
+    },
     'dogman6': {
         'json_file': 'Dog_Man_6.pdf_by_PaddleOCR-VL-1.5.json',
         'pages': [

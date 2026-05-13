@@ -1,0 +1,41 @@
+{
+  "chapter02": {
+    "title": "Chapter 2: Penelope's Pets",
+    "pages": "27-44",
+    "vocabulary": [
+      {"word": "kibble", "meaning": "n. (宠物)干粮", "example": "\"He sampled all of the kibbles....\""},
+      {"word": "sample", "meaning": "v. 品尝，试用", "example": "\"He sampled all of the kibbles....\""},
+      {"word": "fluffy", "meaning": "adj. 毛茸茸的", "example": "\"She was fluffy.\""},
+      {"word": "wicked", "meaning": "adj. 邪恶的，坏的", "example": "\"with a wicked heart and a soul as dark as a thousand midnights\""},
+      {"word": "bullied", "meaning": "v. 欺负，霸凌 (bully的过去式)", "example": "\"bullied each fish who dared to cross his wretched path\""},
+      {"word": "wretched", "meaning": "adj. 可怜的，恶劣的", "example": "\"cross his wretched path\""},
+      {"word": "suspect", "meaning": "v. 怀疑，猜想", "example": "\"A-HA! Just as I suspected!!!\""},
+      {"word": "plastic", "meaning": "adj. 塑料的", "example": "\"Stole every tiny plastic treasure chest\""},
+      {"word": "treasure", "meaning": "n. 宝藏，珍宝", "example": "\"plastic treasure chest\""},
+      {"word": "complaining", "meaning": "n. 抱怨", "example": "\"Hey, it's free—so NO complaining!\""}
+    ],
+    "phrases": [
+      {"phrase": "total pain", "meaning": "十足的麻烦/讨厌鬼", "example": "\"He was a total pain!!!\""},
+      {"phrase": "on sale", "meaning": "打折出售", "example": "\"DOG Bones on sale\""},
+      {"phrase": "take over", "meaning": "接管，占领", "example": "\"he took over all of the little castles\""},
+      {"phrase": "cross one's path", "meaning": "与某人作对，挡某人的路", "example": "\"bullied each fish who dared to cross his wretched path\""},
+      {"phrase": "bucks plus tax", "meaning": "几块钱加税", "example": "\"That fish costs 5 bucks plus tax!\""}
+    ],
+    "sentences": [
+      {"english": "The pet store people did not like Dog Man 'cuz he was a total pain!", "chinese": "宠物店的人不喜欢Dog Man，因为他实在太讨厌了！"},
+      {"english": "She was beautiful. She was fluffy. And she smelled great, too.", "chinese": "她很美。她毛茸茸的。而且闻起来也很香。"},
+      {"english": "It came to our pet shop last Friday the 13th... with a wicked heart and a soul as dark as a thousand midnights!!!", "chinese": "它在上个黑色星期五来到我们的宠物店……带着邪恶的心和暗如千夜的灵魂！！！"},
+      {"english": "Look upon the fishy face of EVIL!!!", "chinese": "看看这张鱼的邪恶面孔！！！"},
+      {"english": "Here you go, Dog Man! Your very own 'Butterfly Fish'! Hey, it's free—so NO complaining!", "chinese": "给你，Dog Man！你自己的'蝴蝶鱼'！嘿，免费的——所以别抱怨！"}
+    ],
+    "dialogues": [
+      {"english": "Oh, NO! It's that dog-headed cop again!", "chinese": "哦不！又是那个狗头警察！"},
+      {"english": "He sampled all of the kibbles... he licked all of the bones... and he played with all of the balls.", "chinese": "他尝了所有的狗粮……舔了所有的骨头……还玩了所有的球。"},
+      {"english": "Cut it out, Dog Man! Look at the mess you made! Is that any way for a cop to behave?!?", "chinese": "住手，Dog Man！看看你搞的烂摊子！这像一个警察该做的事吗？！？"},
+      {"english": "That one's dead! — Are you sure you wanna buy a dead fish? — Whatever you do, don't buy a dead fish!", "chinese": "那条是死的！— 你确定要买条死鱼？— 不管你怎么做，千万别买死鱼！"},
+      {"english": "A-HA! Just as I suspected!!! Dog Man wants to buy a fish, but he ain't got no money!!!", "chinese": "啊哈！正如我所料！！！Dog Man想买鱼，但他没钱！！！"},
+      {"english": "Hey, let's give him that evil fish. — What evil fish? — Follow me!!!", "chinese": "嘿，我们把那条邪恶的鱼给他吧。— 什么邪恶的鱼？— 跟我来！！！"},
+      {"english": "Look upon the fishy face of EVIL!!! — So we should give him to Dog Man? — Yeah, why not?", "chinese": "看看这张鱼的邪恶面孔！！！— 那我们把它给Dog Man？— 好啊，为什么不呢？"}
+    ]
+  }
+}
