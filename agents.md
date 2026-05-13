@@ -166,17 +166,17 @@ python split_baidu.py dogman6
 - **对白**: 从对话气泡中提取角色对话交换, 8-15段, 确保中英对照准确
 - **翻译**: 中文翻译要准确自然, 符合学生理解水平
 
-**AI 辅助**: 可用 LLM 自动生成初稿，人工只需校对修改
+**AI 辅助**: 调用本地 mmx CLI 自动生成初稿，人工只需校对修改
 ```bash
-# 方式1: 直接在 Claude Code 对话中说
-#   "读取 ocr_split_baidu4/chapter01.txt，按标准格式生成分析 JSON"
+# 单章
+python ai_draft_materials.py dogman2 chapter05
 
-# 方式2: 用辅助脚本生成 prompt 喂给其他 LLM
-python ai_draft_materials.py dogman4 chapter01
-# → 输出 temp_prompt_*.txt，复制内容给 LLM → JSON → 保存为 chapterXX_data_ai_draft.json
-# → 人工校对后 rename 为 chapterXX_data.json
+# 全书批量
+python ai_draft_materials.py dogman2 --all
 ```
+脚本通过 `mmx text chat` 调用 MiniMax M2.7 模型，自动提取词汇/短语/例句/对白。
 效率提升约 3-5 倍（从零创作 → 校对修改）。
+前提: `npm install -g mmx-cli && mmx auth login`
 
 ### Step 5: 生成HTML课件
 

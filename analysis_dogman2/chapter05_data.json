@@ -1,40 +1,194 @@
 {
   "chapter05": {
-    "title": "Chapter 5: Petey's Big Escape",
-    "pages": "65-84",
+    "title": "Chapter 5: Peteys Big Escape",
+    "pages": "multiple scenes",
     "vocabulary": [
-      {"word": "recognize", "meaning": "v. 认出", "example": "\"Hey, I recognize that guy! That's Petey!!!\""},
-      {"word": "escape", "meaning": "v./n. 逃跑，逃脱", "example": "\"I have to escape!\""},
-      {"word": "impostor", "meaning": "n. 冒充者", "example": "\"somebody is impostoring me!\""},
-      {"word": "cell", "meaning": "n. 牢房", "example": "\"put you right back in that cell where you belong!!!\""},
-      {"word": "bulletin board", "meaning": "n. 公告板", "example": "\"my bulletin board fell on me!!!\""},
-      {"word": "dangerous", "meaning": "adj. 危险的", "example": "\"that's dangerous!!!\""},
-      {"word": "belong", "meaning": "v. 属于，应在(某处)", "example": "\"where you belong\""},
-      {"word": "supplies", "meaning": "n. 用品，物资", "example": "\"Art Supplies\""},
-      {"word": "guard", "meaning": "n. 看守，警卫", "example": "\"OH, GUARD! My bulletin board fell on me!!!\""},
-      {"word": "jail", "meaning": "n. 监狱", "example": "\"I already AM in jail!!!!\""}
+      {
+        "word": "jail",
+        "meaning": "监狱 (noun)",
+        "example": "I'm gonna put you right back in that cell where you belong!!!"
+      },
+      {
+        "word": "escape",
+        "meaning": "逃跑 (verb)",
+        "example": "I have to escape!"
+      },
+      {
+        "word": "recognize",
+        "meaning": "认出 (verb)",
+        "example": "Hey, I recognize that guy!"
+      },
+      {
+        "word": "insist",
+        "meaning": "坚持 (verb)",
+        "example": "if you insist."
+      },
+      {
+        "word": "servant",
+        "meaning": "仆人 (noun)",
+        "example": "You will become my servant!"
+      },
+      {
+        "word": "trapped",
+        "meaning": "被困住的 (adjective)",
+        "example": "You're trapped, Float Petey!"
+      },
+      {
+        "word": "robbery",
+        "meaning": "抢劫 (noun)",
+        "example": "But you robbed a Store Today"
+      },
+      {
+        "word": "impostor",
+        "meaning": "冒名顶替者 (noun)",
+        "example": "Somebody is impostoring me!"
+      },
+      {
+        "word": "surprise",
+        "meaning": "惊喜 (noun)",
+        "example": "Inside of my magic bag, I have many Surprises!!!"
+      },
+      {
+        "word": "spray",
+        "meaning": "喷雾 (noun)",
+        "example": "this spray sometimes makes stuff Turn Evil!"
+      },
+      {
+        "word": "evil",
+        "meaning": "邪恶的 (adjective)",
+        "example": "this spray sometimes makes stuff Turn Evil!"
+      },
+      {
+        "word": "dangerous",
+        "meaning": "危险的 (adjective)",
+        "example": "that's danger-ous!!!"
+      }
     ],
     "phrases": [
-      {"phrase": "get to the bottom of", "meaning": "追查到底，查个水落石出", "example": "\"I'm going to get to the bottom of this...\""},
-      {"phrase": "put someone in jail", "meaning": "把某人关进监狱", "example": "\"Petey, I'm gonna put you in Jail!\""},
-      {"phrase": "too bad", "meaning": "太糟糕了/可惜了", "example": "\"Well, too bad!\""},
-      {"phrase": "escape from jail", "meaning": "越狱", "example": "\"I haven't even escaped from jail yet today!\""},
-      {"phrase": "fall on", "meaning": "砸在……上", "example": "\"my bulletin board fell on me!!!\""}
+      {
+        "phrase": "put you in jail",
+        "meaning": "把你关进监狱",
+        "example": "Petey, I'm gonna put you in Jail!"
+      },
+      {
+        "phrase": "come in handy",
+        "meaning": "派上用场",
+        "example": "Hey! This could come in handy!"
+      },
+      {
+        "phrase": "turn evil",
+        "meaning": "变成邪恶",
+        "example": "this spray sometimes makes stuff Turn Evil!"
+      },
+      {
+        "phrase": "too bad",
+        "meaning": "太糟糕了",
+        "example": "Well, too bad!"
+      },
+      {
+        "phrase": "speak to me",
+        "meaning": "跟我说话",
+        "example": "You Got FLAT! Speak to me!"
+      },
+      {
+        "phrase": "go to the bottom of",
+        "meaning": "彻底查明",
+        "example": "I'm going to get to the bottom of this..."
+      },
+      {
+        "phrase": "act fast",
+        "meaning": "快速行动",
+        "example": "and flat Petey had to act Fast!"
+      },
+      {
+        "phrase": "here goes nothin'",
+        "meaning": "我来了（俚语）",
+        "example": "Ok, here goes nothin'!!!"
+      }
     ],
     "sentences": [
-      {"english": "Somebody is impostoring me! I'm going to get to the bottom of this... but first, I have to escape!", "chinese": "有人在冒充我！我要追查到底……但首先，我得逃出去！"},
-      {"english": "Petey, I'm gonna put you in Jail! — I already AM in jail!!!!", "chinese": "Petey，我要把你关进监狱！— 我已经在监狱里了！！！"},
-      {"english": "I haven't even escaped from jail yet today!", "chinese": "我今天还没越狱呢！"},
-      {"english": "When I catch you, I'm gonna put you right back in that cell where you belong!!!", "chinese": "等我抓到你，我会把你关回你该待的牢房！！！"},
-      {"english": "I saw this in a book once! tee-hee!", "chinese": "我曾在书里看过这个！嘻嘻！"},
-      {"english": "OH, GUARD! My bulletin board fell on me!!! That's dangerous!!!", "chinese": "哦，看守！我的公告板砸到我了！！！这很危险！！！"}
+      {
+        "english": "I'm gonna put you right back in that cell where you belong!",
+        "chinese": "我要把你关回你该待的牢房里！"
+      },
+      {
+        "english": "Somebody is impostoring me!",
+        "chinese": "有人在冒充我！"
+      },
+      {
+        "english": "I'm gonna call 9-1-1!!!",
+        "chinese": "我要打9-1-1报警！"
+      },
+      {
+        "english": "Locked doors can't stop me!",
+        "chinese": "锁着的门挡不住我！"
+      },
+      {
+        "english": "This spray sometimes makes stuff Turn Evil!",
+        "chinese": "这种喷雾有时会让东西变坏！"
+      },
+      {
+        "english": "You will become my servant!",
+        "chinese": "你将成为我的仆人！"
+      },
+      {
+        "english": "Inside of my magic bag, I have many Surprises!!!",
+        "chinese": "我的魔法袋里有很多惊喜！！！"
+      }
     ],
     "dialogues": [
-      {"english": "Hey, I recognize that guy! That's Petey!!! — Petey, I'm gonna put you in Jail! — I already AM in jail!!!!", "chinese": "嘿，我认出那个人了！那是Petey！！！— Petey，我要把你关进监狱！— 我已经在监狱里了！！！"},
-      {"english": "But you robbed a store today! — I haven't even escaped from jail yet today! — Well, too bad! 'Cuz when I catch you... I'm gonna put you right back in that cell where you belong!!!", "chinese": "但你今天抢了一家店！— 我今天还没越狱呢！— 好吧，太可惜了！因为等我抓到你……我会把你关回你该待的牢房！！！"},
-      {"english": "Hmmm... somebody is impostoring me! I'm going to get to the bottom of this... but first, I have to escape!", "chinese": "嗯……有人在冒充我！我要追查到底……但首先，我得逃出去！"},
-      {"english": "I saw this in a book once! Tee-hee! — OH, GUARD! My bulletin board fell on me!!! — That's dangerous!!! — Petey, NO!", "chinese": "我曾在书里看过这个！嘻嘻！— 哦，看守！我的公告板砸到我了！！！— 这很危险！！！— Petey，不！"},
-      {"english": "One hour later at cat jail... Hey, I recognize that guy! That's Petey!!! — Petey, I'm gonna put you in Jail! — I already AM in jail!!!! — But you robbed a store today! — I haven't even escaped from jail yet today!", "chinese": "一小时后在猫监狱……嘿，我认出那个人了！那是Petey！！！— Petey，我要把你关进监狱！— 我已经在监狱里了！！！— 但你今天抢了一家店！— 我今天还没越狱呢！"}
+      {
+        "english": "Hey, I recognize that guy! That's Petey!!!",
+        "chinese": "嘿，我认出那个人了！那是皮蒂！！！"
+      },
+      {
+        "english": "I haven't even escaped from Jail yet, today!",
+        "chinese": "我今天还没逃出监狱呢！"
+      },
+      {
+        "english": "Somebody is impostoring me! I'm going to get to the bottom of this... but first, I have to escape!",
+        "chinese": "有人在冒充我！我要彻底查清楚这件事……但首先，我得逃跑！"
+      },
+      {
+        "english": "OH, GUARD! my bulletin board fell on me!!! that's danger-ous!!!",
+        "chinese": "哦，警卫！我的公告板砸到我身上了！！！太危险了！！！"
+      },
+      {
+        "english": "You Got FLAT! Speak to me! Why was I So mean to you??",
+        "chinese": "你变扁平了！跟我说话！为什么我对你这么凶？？"
+      },
+      {
+        "english": "Wee-ooo-Wee-ooo — Help him! Help him! — which doctor should we take him to?",
+        "chinese": "呜呜呜——救救他！救救他！——我们应该带他去看哪个医生？"
+      },
+      {
+        "english": "Can you bring him back to life, Doc? — Sure---I have just the thing! but I gotta warn ya---this spray sometimes makes stuff Turn Evil!",
+        "chinese": "医生，你能把他救活吗？——当然——我正好有办法！但我得警告你——这种喷雾有时会让东西变坏！"
+      },
+      {
+        "english": "Hey! This could come in handy! — Not so fast, Flat Petey!!!",
+        "chinese": "嘿！这可能派上用场！——没那么快，扁平皮蒂！！！"
+      },
+      {
+        "english": "I'm Locking the door so you can't escape us!! — Hah! Locked doors can't stop me! I'll slide under!!!",
+        "chinese": "我把门锁上这样你就跑不掉了！！——哈！锁着的门挡不住我！我要从下面滑出去！！！"
+      },
+      {
+        "english": "Tell me: have you ever played 'Rock, Paper, Scissors'? — Yeah! — Paper always beats Rock!!! — HawHaw!!!",
+        "chinese": "告诉我：你玩过石头、剪刀、布吗？——玩过！——布永远赢石头！！！——哈哈哈！！！"
+      },
+      {
+        "english": "Stop!!! I'm not done with you!! — Inside of my magic bag, I have many Surprises!!! — aah, here it is!",
+        "chinese": "停！！！我还没对付完你呢！！——我的魔法袋里有很多惊喜！！！——啊，找到了！"
+      },
+      {
+        "english": "When I spray you with this stuff... You will become my servant! — The cloud of Spray got closer... and flat Petey had to act Fast!",
+        "chinese": "当我把这种东西喷到你身上……你将成为我的仆人！——喷雾的云越来越近……扁平皮蒂必须快速行动！"
+      },
+      {
+        "english": "Quickly, he folded his face... into the shape of a fan. — Flip Like the wind!",
+        "chinese": "他迅速把脸折叠成扇子的形状。——像风一样翻转！"
+      }
     ]
   }
 }
