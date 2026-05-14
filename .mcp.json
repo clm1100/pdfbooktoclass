@@ -1,0 +1,16 @@
+{
+  "mcpServers": {
+    "playwright": {
+      "command": "npx",
+      "args": [
+        "@playwright/mcp@latest",
+        "--browser", "chrome",
+        "--allow-unrestricted-file-access"
+      ]
+    },
+    "playwriter": {
+      "command": "npx",
+      "args": ["playwriter@latest"]
+    }
+  }
+}
