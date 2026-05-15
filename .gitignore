@@ -30,6 +30,9 @@ homepage-snapshot.yml
 chapter_screenshots/
 extracted_text/
 
+# === Config with secrets ===
+config.json
+
 # === Claude / Agent / MCP (runtime data) ===
 .claude/settings.local.json
 .minimax/

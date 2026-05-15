@@ -1,0 +1,13 @@
+{
+  "baidu_ocr": {
+    "token": "your-baidu-api-token-here",
+    "api_url": "https://paddleocr.aistudio-app.com/api/v2/ocr/jobs",
+    "model": "PaddleOCR-VL-1.5"
+  },
+  "mmx": {
+    "cli_path": "mmx"
+  },
+  "project": {
+    "base_dir": "."
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "chapter01": {
+    "title": "Chapter 1: Title Here",
+    "pages": "13-28",
+    "vocabulary": [
+      {"word": "sitter", "meaning": "n. 临时保姆；照顾者", "example": "\"I'm the kitty sitter!\""},
+      {"word": "invisible", "meaning": "adj. 隐形的；看不见的", "example": "\"He's totally invisible!\""},
+      {"word": "delivery", "meaning": "n. 递送；投递", "example": "\"Special Delivery for Chief!\""},
+      {"word": "villain", "meaning": "n. 反派；坏人", "example": "\"The villain escaped again.\""},
+      {"word": "rescue", "meaning": "v. 营救；救援", "example": "\"Dog Man will rescue us!\""},
+      {"word": "mayor", "meaning": "n. 市长", "example": "\"The mayor is in danger.\""},
+      {"word": "secret", "meaning": "adj. 秘密的 / n. 秘密", "example": "\"It's a secret meeting.\""},
+      {"word": "escape", "meaning": "v. 逃跑；逃脱", "example": "\"Petey tried to escape.\""},
+      {"word": "brave", "meaning": "adj. 勇敢的", "example": "\"You're so brave!\""},
+      {"word": "genius", "meaning": "n. 天才", "example": "\"I'm a genius!\""}
+    ],
+    "phrases": [
+      {"phrase": "special delivery", "meaning": "专递；特快专递", "example": "\"Special Delivery for Chief!\""},
+      {"phrase": "in danger", "meaning": "处于危险中", "example": "\"The city is in danger.\""},
+      {"phrase": "get rid of", "meaning": "摆脱；除掉", "example": "\"We need to get rid of him.\""},
+      {"phrase": "look out", "meaning": "小心；当心", "example": "\"Look out! He's behind you!\""},
+      {"phrase": "no way", "meaning": "不可能；没门", "example": "\"No way! That's amazing!\""}
+    ],
+    "sentences": [
+      {"english": "This is the best day ever!", "chinese": "这是有史以来最棒的一天！"},
+      {"english": "I can't believe this is happening.", "chinese": "我无法相信这一切正在发生。"},
+      {"english": "We have to stop him before it's too late.", "chinese": "我们必须在为时已晚之前阻止他。"},
+      {"english": "You're the only one who can save us now.", "chinese": "你是现在唯一能救我们的人了。"},
+      {"english": "What's the big idea?", "chinese": "这是什么意思？/你想干什么？"}
+    ],
+    "dialogues": [
+      {"english": "\"Who goes there?\" — \"It's just me!\"", "chinese": "「谁在那儿？」——「只是我！」"},
+      {"english": "\"Are you okay?\" — \"I'm fine, thanks to you.\"", "chinese": "「你没事吧？」——「我没事，多亏了你。」"},
+      {"english": "\"What are we going to do now?\" — \"I have a plan.\"", "chinese": "「我们现在怎么办？」——「我有个计划。」"},
+      {"english": "\"You'll never get away with this!\" — \"Watch me.\"", "chinese": "「你逃不掉的！」——「走着瞧。」"},
+      {"english": "\"Is that a...?\" — \"Yes. Yes it is.\"", "chinese": "「那是……？」——「是的，没错。」"}
+    ]
+  }
+}

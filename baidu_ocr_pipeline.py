@@ -20,12 +20,34 @@ import argparse
 from pathlib import Path
 
 # ─── 配置 ───────────────────────────────────────────
-API_URL = "https://paddleocr.aistudio-app.com/api/v2/ocr/jobs"
-TOKEN = "bd1f932f223ef0d26024f601e2fdcc9fa7c70d6e"
-MODEL = "PaddleOCR-VL-1.5"
 
 BASE_DIR = Path(__file__).parent
 BAIDU_DIR = BASE_DIR / "baidu"
+
+
+def _load_config():
+    config_path = BASE_DIR / "config.json"
+    if config_path.exists():
+        with open(config_path, encoding="utf-8") as f:
+            return json.load(f)
+    return {}
+
+
+_config = _load_config()
+_baidu = _config.get("baidu_ocr", {})
+
+API_URL = _baidu.get("api_url", "https://paddleocr.aistudio-app.com/api/v2/ocr/jobs")
+TOKEN = _baidu.get("token") or os.environ.get("BAIDU_OCR_TOKEN", "")
+MODEL = _baidu.get("model", "PaddleOCR-VL-1.5")
+
+
+def _check_token():
+    if not TOKEN:
+        print("[ERROR] 未找到百度OCR API Token！请按以下步骤配置：")
+        print("  1. cp config.example.json config.json")
+        print("  2. 编辑 config.json，将 baidu_ocr.token 替换为你的 API key")
+        print("  或设置环境变量: BAIDU_OCR_TOKEN=你的key")
+        sys.exit(1)
 
 
 def ocr_submit(pdf_path: str) -> str:
@@ -135,6 +157,8 @@ def main():
     parser.add_argument("pdf", nargs="?", default="Dog_Man_4.pdf", help="PDF文件名 (默认: Dog_Man_4.pdf)")
     parser.add_argument("--force", action="store_true", help="强制重新提交 (即使已有结果)")
     args = parser.parse_args()
+
+    _check_token()
 
     pdf_path = BASE_DIR / args.pdf
     if not pdf_path.exists():
